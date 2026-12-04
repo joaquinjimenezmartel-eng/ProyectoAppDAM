@@ -8,9 +8,9 @@ const WEB_ROOT = path.join(PROJECT_ROOT, "www");
 const INDEX_PATH = path.join(WEB_ROOT, "index.html");
 const MANIFEST_PATH = path.join(WEB_ROOT, "manifest.webmanifest");
 // Actualizar únicamente cuando se autorice expresamente un cambio en el banco de test.
-// 2026-10-27: alta autorizada de multimediaMoviles, U12, IDs 151–160 y correcciones ortográficas aprobadas.
-// test-new-subject.js conserva además las huellas de las incorporaciones anteriores, incluidas las 1170 preguntas previas a esta U12.
-const HUELLA_CONTENIDO_EVALUABLE = "ba8d3406d00e2ce5f301c55bbb5894250730c2e05424c0b39f13cb5a27ef4b5a";
+// 2026-12-04: alta del examen final de serviciosProcesos, IDs 1–40.
+// test-new-subject.js conserva las huellas anteriores, incluida la de las 1220 preguntas previas a esta incorporación.
+const HUELLA_CONTENIDO_EVALUABLE = "cde6e57f895e3b2113c42cb19ace39bd5cf3e914da027cdd06d3d814c2618128";
 // Una explicación breve puede ser correcta, pero por debajo de este umbral no suele
 // haber espacio para justificar el concepto y diferenciarlo de alternativas próximas.
 const LONGITUD_MINIMA_EXPLICACION = 140;

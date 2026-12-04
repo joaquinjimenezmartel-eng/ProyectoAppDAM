@@ -1,0 +1,567 @@
+{
+  "version": 1,
+  "asignaturaId": "multimediaMoviles",
+  "testId": "examen-final",
+  "fuente": "Examen Final.pdf",
+  "tipo": "examen-final",
+  "notasRevision": [
+    {
+      "numeroOriginal": 12,
+      "id": 12,
+      "incidencia": "La corrección de la plataforma marca D. En LinearLayout, la documentación de Android respalda la descripción de la opción C. Se mantiene la solución de origen y se explica el uso real."
+    },
+    {
+      "numeroOriginal": 20,
+      "id": 20,
+      "incidencia": "Params, Progress y Result son tipos genéricos; la explicación distingue estos parámetros de los métodos de la clase."
+    },
+    {
+      "numeroOriginal": 30,
+      "id": 30,
+      "incidencia": "Se conserva la clasificación de origen. La API identifica layout_height como parámetro de disposición que determina el tamaño solicitado."
+    }
+  ],
+  "referenciasExplicaciones": [
+    "https://developer.android.com/guide/topics/manifest/manifest-intro",
+    "https://developer.android.com/develop/background-work/services",
+    "https://developer.android.com/guide/components/intents-filters",
+    "https://developer.android.com/develop/sensors-and-location/sensors/sensors_position",
+    "https://developer.android.com/about/versions/marshmallow/android-6.0-changes",
+    "https://developer.android.com/develop/ui/views/animations/drawable-animation",
+    "https://developer.android.com/guide/components/activities/activity-lifecycle",
+    "https://developer.android.com/reference/android/widget/GridView",
+    "https://developer.android.com/reference/android/widget/GridLayout.LayoutParams",
+    "https://developer.android.com/reference/android/widget/LinearLayout",
+    "https://developer.android.com/reference/android/widget/RelativeLayout.LayoutParams",
+    "https://developer.android.com/reference/java/net/URLConnection",
+    "https://developer.android.com/reference/android/os/AsyncTask",
+    "https://developer.android.com/reference/android/widget/FrameLayout",
+    "https://developer.android.com/studio/write/create-app-icons",
+    "https://registry.khronos.org/OpenGL-Refpages/es3.0/html/glDrawArrays.xhtml",
+    "https://developer.android.com/reference/android/view/ViewGroup.LayoutParams",
+    "https://developer.android.com/reference/android/app/Notification.Builder",
+    "https://developer.android.com/guide/components/processes-and-threads"
+  ],
+  "preguntas": [
+    {
+      "numeroOriginal": 1,
+      "id": 1,
+      "pregunta": "¿Cuál de estas frases sobre el archivo Manifest es verdadera?",
+      "opciones": [
+        "A. El archivo Manifest es necesario para que se pueda ejecutar el código de la aplicación.",
+        "B. El archivo Manifest contiene las variables estáticas en las que se identifica el tipo de recurso.",
+        "C. El archivo Manifest es un archivo de tipo .html",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "A. El archivo Manifest es necesario para que se pueda ejecutar el código de la aplicación.",
+      "explicacion": "`AndroidManifest.xml` describe la aplicación al sistema Android. Por ejemplo, declara la actividad de inicio, los servicios y los permisos solicitados. El sistema usa esta información para instalar la aplicación e iniciar sus componentes. Los identificadores de los recursos se generan en la clase `R`."
+    },
+    {
+      "numeroOriginal": 2,
+      "id": 2,
+      "pregunta": "¿Cuál de los componentes funcionan de fondo con el objetivo de realizar operaciones de larga duración o trabajo en procesos remotos?",
+      "opciones": [
+        "A. Activity",
+        "B. Service.",
+        "C. Content Provider.",
+        "D. Broadcast Receiver.."
+      ],
+      "respuesta_correcta": "B. Service.",
+      "explicacion": "Un `Service` realiza trabajo sin una pantalla propia. Por ejemplo, un servicio en primer plano puede mantener la reproducción de audio mientras el usuario usa otra app, con una notificación visible. Un servicio no crea por sí solo un hilo aparte y Android limita el trabajo que puede iniciarse en segundo plano."
+    },
+    {
+      "numeroOriginal": 3,
+      "id": 3,
+      "pregunta": "¿Cuál de los siguientes no es un uso habitual de un Intent?",
+      "opciones": [
+        "A. Comenzar una actividad",
+        "B. Comenzar un servicio",
+        "C. Almacenar un dato",
+        "D. Entregar un mensaje"
+      ],
+      "respuesta_correcta": "C. Almacenar un dato",
+      "explicacion": "Un `Intent` comunica una acción a otro componente. Puede abrir una actividad, iniciar un servicio cuando el sistema lo permite o enviar un mensaje difundido. Sus datos extra viajan con la petición. Para conservarlos después, guárdalos en un archivo, una base de datos u otro medio persistente."
+    },
+    {
+      "numeroOriginal": 4,
+      "id": 4,
+      "pregunta": "¿Cuál de los siguientes sensores mide la orientación del dispositivo?",
+      "opciones": [
+        "A. Acelerómetro",
+        "B. Giroscopio",
+        "C. Orientación.",
+        "D. Iluminación"
+      ],
+      "respuesta_correcta": "C. Orientación.",
+      "explicacion": "La orientación describe hacia dónde apunta el dispositivo y cómo está inclinado. El giroscopio mide la velocidad de giro y el acelerómetro mide aceleración. El sensor de orientación clásico de Android está obsoleto. Para obtener orientación en código nuevo se suele partir del vector de rotación."
+    },
+    {
+      "numeroOriginal": 5,
+      "id": 5,
+      "pregunta": "¿En cuál de las siguientes fases de un juego se debe elaborar el UX o User Experience?",
+      "opciones": [
+        "A. Post mortem",
+        "B. Postproducción",
+        "C. Producción",
+        "D. Preproducción"
+      ],
+      "respuesta_correcta": "C. Producción",
+      "explicacion": "Durante la producción se implementa y ajusta la experiencia de usuario: controles, menús y señales que indican qué ha ocurrido. Por ejemplo, se prueba si el jugador entiende cuándo recibe daño. La UX también puede plantearse en preproducción mediante prototipos y seguir mejorándose después del lanzamiento."
+    },
+    {
+      "numeroOriginal": 6,
+      "id": 6,
+      "pregunta": "¿La versión de Android que añadió un nuevo administrador de permisos es?",
+      "opciones": [
+        "A. Jelly Bean.",
+        "B. Lollipop",
+        "C. Marshmellow",
+        "D. Oreo."
+      ],
+      "respuesta_correcta": "C. Marshmellow",
+      "explicacion": "Android 6.0 Marshmallow (API 23) introdujo el nuevo modelo de permisos en tiempo de ejecución. Por ejemplo, una app que necesita la cámara puede solicitar ese permiso cuando el usuario intenta tomar una foto. Declararlo en el manifiesto por sí solo no concede un permiso sujeto a aprobación."
+    },
+    {
+      "numeroOriginal": 7,
+      "id": 7,
+      "pregunta": "¿Qué herramienta permite en Android animar drawables basados en mapas de bits?",
+      "opciones": [
+        "A. AnimatedVectorDrawable",
+        "B. AnimationDrawable",
+        "C. AnimatedDrawable",
+        "D. Todas son incorrectas."
+      ],
+      "respuesta_correcta": "B. AnimationDrawable",
+      "explicacion": "`AnimationDrawable` presenta varios recursos gráficos como fotogramas, cada uno durante el tiempo indicado. Por ejemplo, puede mostrar cuatro imágenes PNG sucesivas para simular una llama. `AnimatedVectorDrawable` anima propiedades de un recurso vectorial, como sus grupos o trazados."
+    },
+    {
+      "numeroOriginal": 8,
+      "id": 8,
+      "pregunta": "¿Qué método no se incluye en el ciclo de vida visible?",
+      "opciones": [
+        "A. onCreate()",
+        "B. onStart()",
+        "C. onResume()",
+        "D. onPause()"
+      ],
+      "respuesta_correcta": "A. onCreate()",
+      "explicacion": "`onCreate()` prepara la actividad antes de que se haga visible. El intervalo visible comienza con `onStart()` y termina con `onStop()`. `onResume()` señala que puede interactuar con el usuario y `onPause()` puede producirse mientras parte de la pantalla todavía se ve."
+    },
+    {
+      "numeroOriginal": 9,
+      "id": 9,
+      "pregunta": "android:fontFamily en Textview permite:",
+      "opciones": [
+        "A. Establecer el fondo",
+        "B. Definir el estilo de texto.",
+        "C. Establecer el tipo de letra.",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "C. Establecer el tipo de letra.",
+      "explicacion": "En un `TextView`, `android:fontFamily` selecciona la familia tipográfica, por ejemplo `sans-serif` o una fuente empaquetada como `@font/inter`. `android:textStyle` indica variantes como negrita o cursiva y `android:background` configura el fondo de la vista."
+    },
+    {
+      "numeroOriginal": 10,
+      "id": 10,
+      "pregunta": "android:gravity de GridView permite:",
+      "opciones": [
+        "A. La introducción de múltiples líneas en una fila.",
+        "B. Definir el modo en que se extenderán las columnas.",
+        "C. Definir la separación vertical entre las filas del GridView.",
+        "D. Definir el posicionamiento del contenido en cada celda."
+      ],
+      "respuesta_correcta": "D. Definir el posicionamiento del contenido en cada celda.",
+      "explicacion": "`android:gravity` establece cómo se alinea el elemento dentro del espacio que ocupa su celda. Por ejemplo, `center` lo centra si queda espacio libre. La ampliación de columnas se decide con `stretchMode` y la distancia entre filas, con `verticalSpacing`."
+    },
+    {
+      "numeroOriginal": 11,
+      "id": 11,
+      "pregunta": "android:layout_columnSpan pertenece a:",
+      "opciones": [
+        "A. RelativeLayout.",
+        "B. ConstrainLayout.",
+        "C. GridLayout.",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "C. GridLayout.",
+      "explicacion": "En `GridLayout`, el parámetro `android:layout_columnSpan` indica cuántas columnas abarca una vista hija. Un valor de `2` permite que una vista ocupe dos columnas consecutivas. `android:layout_column` establece desde qué columna empieza."
+    },
+    {
+      "numeroOriginal": 12,
+      "id": 12,
+      "pregunta": "android:orientation nos permite:",
+      "opciones": [
+        "A. Redimensionar la pantalla cuando esta gira.",
+        "B. Girar un elemento sobre sí mismo los grados deseados para modificar orientación.",
+        "C. Apilar elementos, tanto en vertical como horizontal.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "D. Ninguna de las anteriores.",
+      "explicacion": "La pregunta no especifica el contenedor. En un `LinearLayout`, `android:orientation=\"vertical\"` coloca las vistas hijas una debajo de otra y `horizontal` las dispone en fila. Así, la opción C sí describe un uso real en ese contexto. El atributo no gira ni redimensiona la pantalla."
+    },
+    {
+      "numeroOriginal": 13,
+      "id": 13,
+      "pregunta": "Androis:layout_alignLeft determina la posición relativa con respecto a:",
+      "opciones": [
+        "A. Posición relativa al control.",
+        "B. Alineación con respecto al control.",
+        "C. Posición relativa al layout padre.",
+        "D. Todas las anteriores son correctas."
+      ],
+      "respuesta_correcta": "B. Alineación con respecto al control.",
+      "explicacion": "En un `RelativeLayout`, `android:layout_alignLeft` alinea el borde izquierdo de una vista con el de otra vista del mismo contenedor, identificada por su ID. Para alinearla con el borde izquierdo del contenedor se usa `android:layout_alignParentLeft`."
+    },
+    {
+      "numeroOriginal": 14,
+      "id": 14,
+      "pregunta": "cardCornerRadius determina:",
+      "opciones": [
+        "A. El color de fondo de la tarjeta.",
+        "B. El radio de la esquina de la card.",
+        "C. La elevación de la tarjeta.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "B. El radio de la esquina de la card.",
+      "explicacion": "`cardCornerRadius` determina cuánto se redondean las esquinas de una `CardView`. Por ejemplo, un radio de `16dp` produce una curva más pronunciada que uno de `4dp`. La elevación y el color de fondo son propiedades independientes."
+    },
+    {
+      "numeroOriginal": 15,
+      "id": 15,
+      "pregunta": "Como definimos al menú que se encuentra dentro de otro menú:",
+      "opciones": [
+        "A. OptionsMenu",
+        "B. SubMenú.",
+        "C. Menú contextual.",
+        "D. Todas las anteriores son correctas."
+      ],
+      "respuesta_correcta": "B. SubMenú.",
+      "explicacion": "Un submenú agrupa acciones dentro de una opción de otro menú. Por ejemplo, al seleccionar «Ordenar por» se puede desplegar un submenú con «Nombre» y «Fecha». Un menú contextual aparece asociado a un elemento o selección concreta, como al mantener pulsado un archivo."
+    },
+    {
+      "numeroOriginal": 16,
+      "id": 16,
+      "pregunta": "Cuál de estas características es fundamentales en un dispositivo móvil.",
+      "opciones": [
+        "A. Capacidad de procesado",
+        "B. Tamaño y movilidad",
+        "C. Conectividad.",
+        "D. Todas son correctas."
+      ],
+      "respuesta_correcta": "D. Todas son correctas.",
+      "explicacion": "Un dispositivo móvil combina capacidad de procesamiento para ejecutar aplicaciones, un formato que permite transportarlo y conectividad para intercambiar datos. Por ejemplo, un teléfono procesa fotos, cabe en un bolsillo y puede enviar imágenes mediante Wi-Fi o datos móviles."
+    },
+    {
+      "numeroOriginal": 17,
+      "id": 17,
+      "pregunta": "Cual de estos métodos de geolocalización es más efectivo en lugares al aire libre",
+      "opciones": [
+        "A. GPS",
+        "B. NETWORK",
+        "C. PASSIVE",
+        "D. TRACKING"
+      ],
+      "respuesta_correcta": "A. GPS",
+      "explicacion": "El GPS calcula la posición a partir de señales de satélites y suele ofrecer buena precisión al aire libre con cielo despejado. El proveedor de red se apoya en señales como Wi-Fi y telefonía. El proveedor pasivo recibe ubicaciones calculadas para otras solicitudes, sin generar una medición propia."
+    },
+    {
+      "numeroOriginal": 18,
+      "id": 18,
+      "pregunta": "Cuál de los siguientes métodos de HttpUrlConnection permite informar al servidor del cliente utilizado:",
+      "opciones": [
+        "A. setRequestProperty()",
+        "B. setDoOutput()",
+        "C. getResponseCode()",
+        "D. setRequestMethod()"
+      ],
+      "respuesta_correcta": "A. setRequestProperty()",
+      "explicacion": "`setRequestProperty()` establece una cabecera de la petición HTTP antes de conectar, como `User-Agent` para identificar el software cliente. `setRequestMethod()` elige el verbo HTTP, `getResponseCode()` obtiene el código devuelto por el servidor y `setDoOutput()` habilita el envío de contenido."
+    },
+    {
+      "numeroOriginal": 19,
+      "id": 19,
+      "pregunta": "Cuál es el dispositivo denominado como teléfono inteligente",
+      "opciones": [
+        "A. PDA.",
+        "B. Tablet",
+        "C. Smartphone.",
+        "D. Netbook"
+      ],
+      "respuesta_correcta": "C. Smartphone.",
+      "explicacion": "Un smartphone es un teléfono móvil con un sistema operativo capaz de ejecutar aplicaciones, conectarse a Internet y usar funciones como cámara o ubicación. Una tablet comparte muchas de esas funciones, pero se distingue por su formato. Un netbook es un portátil pequeño."
+    },
+    {
+      "numeroOriginal": 20,
+      "id": 20,
+      "pregunta": "Cuáles son los tres métodos que necesita AsyncTask para crearse y su orden,",
+      "opciones": [
+        "A. Params, Data, Result",
+        "B. Progress, Result, Data",
+        "C. Data, Progress. Result.",
+        "D. Params, Progress, Result,"
+      ],
+      "respuesta_correcta": "D. Params, Progress, Result,",
+      "explicacion": "`AsyncTask<Params, Progress, Result>` declara tres tipos genéricos en ese orden: datos de entrada, actualizaciones de progreso y resultado. Por ejemplo, `AsyncTask<String, Integer, Boolean>` puede recibir una ruta, comunicar un porcentaje y devolver si la operación terminó bien. La clase está obsoleta desde la API 30."
+    },
+    {
+      "numeroOriginal": 21,
+      "id": 21,
+      "pregunta": "El método onSaveInstanceState se utiliza....",
+      "opciones": [
+        "A. Cuando queremos hacer visible una actividad",
+        "B. Cuando queremos crear una actividad",
+        "C. Cuando queremos guardar el estado de una actividad antes de cerrarla",
+        "D. Cuando queremos destruir una aplicación."
+      ],
+      "respuesta_correcta": "C. Cuando queremos guardar el estado de una actividad antes de cerrarla",
+      "explicacion": "`onSaveInstanceState()` permite guardar estado transitorio en un `Bundle` para restaurarlo si Android recrea la actividad, por ejemplo tras girar el dispositivo. Sirve para recuperar detalles como la pestaña seleccionada. No se garantiza al cerrar voluntariamente una actividad y no sustituye al almacenamiento persistente."
+    },
+    {
+      "numeroOriginal": 22,
+      "id": 22,
+      "pregunta": "Es un tipo de menú:",
+      "opciones": [
+        "A. POJO.",
+        "B. Action Bar.",
+        "C. Dirty View.",
+        "D. ScrapViews."
+      ],
+      "respuesta_correcta": "B. Action Bar.",
+      "explicacion": "La `Action Bar` es la barra superior que da acceso a acciones del menú de la actividad. Por ejemplo, puede mostrar «Buscar» como icono y dejar otras opciones en el menú de desbordamiento. La barra aloja el menú y también puede incluir el título y la navegación."
+    },
+    {
+      "numeroOriginal": 23,
+      "id": 23,
+      "pregunta": "Este formato de color #134C8F pertenece al código:",
+      "opciones": [
+        "A. Hexadecimal",
+        "B. ARGB",
+        "C. RGB",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "A. Hexadecimal",
+      "explicacion": "`#134C8F` se escribe en hexadecimal y codifica tres canales RGB, con dos dígitos por canal: `13` para rojo, `4C` para verde y `8F` para azul. «Hexadecimal» describe la notación y «RGB» describe los canales. Un color ARGB de ocho dígitos añade el canal alfa delante."
+    },
+    {
+      "numeroOriginal": 24,
+      "id": 24,
+      "pregunta": "Este tipo de opción solo tiene dos estados posibles, activado o desactivado:",
+      "opciones": [
+        "A. CheckBoxPreference.",
+        "B. EditTextPreference.",
+        "C. ListPreference.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "A. CheckBoxPreference.",
+      "explicacion": "`CheckBoxPreference` guarda un valor booleano y permite activarlo o desactivarlo mediante una casilla. Por ejemplo, puede controlar si se reproduce un sonido al responder. `EditTextPreference` recoge un texto y `ListPreference` elige un valor entre varias opciones."
+    },
+    {
+      "numeroOriginal": 25,
+      "id": 25,
+      "pregunta": "FrameLayout:",
+      "opciones": [
+        "A. Permite apilar elementos hijos uno detrás de otro de manera vertical o horizontal.",
+        "B. Permite asignar coordenadas absolutas en la pantalla (x e y).",
+        "C. Permite controlar a todos los demás hijos de forma alineada con la esquina superior izquierda,",
+        "D. Permite distribuir los elementos hijos en forma de tabla."
+      ],
+      "respuesta_correcta": "C. Permite controlar a todos los demás hijos de forma alineada con la esquina superior izquierda,",
+      "explicacion": "`FrameLayout` permite superponer vistas hijas y, en un diseño de izquierda a derecha, su posición inicial suele ser la esquina superior izquierda. Puedes cambiar la alineación de cada vista con `android:layout_gravity`, por ejemplo para centrar un indicador encima de una imagen."
+    },
+    {
+      "numeroOriginal": 26,
+      "id": 26,
+      "pregunta": "Image Asset Studio nos permite:",
+      "opciones": [
+        "A. Crear notificaciones.",
+        "B. Crear toast.",
+        "C. Crear preferencias.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "D. Ninguna de las anteriores.",
+      "explicacion": "Image Asset Studio genera los recursos gráficos de iconos para distintas densidades, como el icono de inicio o el icono que acompaña a una notificación. Crear ese icono solo proporciona una imagen. El código de la aplicación sigue siendo el que construye y publica la notificación."
+    },
+    {
+      "numeroOriginal": 27,
+      "id": 27,
+      "pregunta": "Indica cuál de los siguientes es un modo de trazado de OpenGL:",
+      "opciones": [
+        "A. GL_LINE_LOOP",
+        "B. GL_LINE_FAN",
+        "C. GL_TRIANGLES_LOOP",
+        "D. GL_PRINT_STRIP"
+      ],
+      "respuesta_correcta": "A. GL_LINE_LOOP",
+      "explicacion": "`GL_LINE_LOOP` une cada vértice con el siguiente y añade un segmento entre el último y el primero. Por ejemplo, cuatro vértices ordenados alrededor de un rectángulo dibujan su contorno cerrado. `GL_LINE_STRIP` dibujaría la misma cadena sin añadir ese cierre."
+    },
+    {
+      "numeroOriginal": 28,
+      "id": 28,
+      "pregunta": "Indica de lo mostrado, qué debemos de tener en cuenta para que el juego en Android sea de la mayor calidad posible",
+      "opciones": [
+        "A. El uso de texturas",
+        "B. Las colisiones",
+        "C. El control de luces y sombras",
+        "D. Todas se deben de tener en cuenta"
+      ],
+      "respuesta_correcta": "D. Todas se deben de tener en cuenta",
+      "explicacion": "Las texturas dan detalle a las superficies, las colisiones determinan cómo interactúan los objetos y las luces y sombras ayudan a percibir el volumen. En un móvil, la calidad también depende de su coste: por ejemplo, se pueden comprimir las texturas y simplificar la iluminación para mantener una animación fluida."
+    },
+    {
+      "numeroOriginal": 29,
+      "id": 29,
+      "pregunta": "La persistencia mixta:",
+      "opciones": [
+        "A. Es la combinación de memoria interna y en base de datos",
+        "B. Es en la combinación de memoria interna y externa.",
+        "C. Es la combinación de memoria o base de datos con almacenamiento en red",
+        "D. Puede no utilizar almacenamiento en red."
+      ],
+      "respuesta_correcta": "C. Es la combinación de memoria o base de datos con almacenamiento en red",
+      "explicacion": "Un esquema de persistencia mixta combina almacenamiento local y almacenamiento remoto. Por ejemplo, una app guarda notas en SQLite para poder leerlas sin conexión y sincroniza los cambios con un servidor cuando vuelve la red. Usar dos almacenes locales por sí solo no aporta esa sincronización."
+    },
+    {
+      "numeroOriginal": 30,
+      "id": 30,
+      "pregunta": "Layout_height es un tipo de atributo:",
+      "opciones": [
+        "A. De posición.",
+        "B. Para los márgenes.",
+        "C. Para el espaciado.",
+        "D. Ninguna de las anteriores"
+      ],
+      "respuesta_correcta": "A. De posición.",
+      "explicacion": "`android:layout_height` es un parámetro de disposición que controla la altura que solicita una vista dentro de su contenedor. Por ejemplo, `wrap_content` pide ajustarse al contenido. En la API es un atributo de tamaño: no establece coordenadas, márgenes ni relleno."
+    },
+    {
+      "numeroOriginal": 31,
+      "id": 31,
+      "pregunta": "Permite seleccionar varias opciones de una lista:",
+      "opciones": [
+        "A. CheckBox.",
+        "B. Spinner.",
+        "C. RadioButton.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "A. CheckBox.",
+      "explicacion": "Cada `CheckBox` tiene un estado independiente. Si una lista incluye casillas para correo y SMS, el usuario puede marcar ambas. Un `Spinner` suele elegir un único elemento, y un `RadioGroup` organiza botones de radio de modo que quede una sola opción activa."
+    },
+    {
+      "numeroOriginal": 32,
+      "id": 32,
+      "pregunta": "Que es una tarea asíncrona",
+      "opciones": [
+        "A. La que realiza varios procesos de forma simultanea",
+        "B. Aquellos procesos que son independientes del resto de procesos",
+        "C. Es aquel proceso que necesita esperar resultados y/o pausa el proceso que lo invocó",
+        "D. Proceso que puede sincronizar todas la demás tareas o procesos."
+      ],
+      "respuesta_correcta": "B. Aquellos procesos que son independientes del resto de procesos",
+      "explicacion": "Una tarea asíncrona permite que quien la inicia continúe sin bloquearse hasta recibir el resultado. Una app puede iniciar una descarga y seguir respondiendo a los toques. La asincronía no exige que las tareas se ejecuten en paralelo ni que sean independientes en todos los sentidos."
+    },
+    {
+      "numeroOriginal": 33,
+      "id": 33,
+      "pregunta": "Qué modo de acceso utilizamos si queremos almacenar en la memoria interna del dispositivo",
+      "opciones": [
+        "A. MODE_PUBLIC",
+        "B. MODE_PRIVATE.",
+        "C. MODE_READABLE.",
+        "D. MODE_WRITEABLE."
+      ],
+      "respuesta_correcta": "B. MODE_PRIVATE.",
+      "explicacion": "Cuando se guarda un archivo en el almacenamiento interno de la aplicación mediante `openFileOutput()`, `MODE_PRIVATE` limita su acceso a la app propietaria en condiciones normales. Por ejemplo, sirve para un fichero local de configuración que otras aplicaciones no necesitan leer."
+    },
+    {
+      "numeroOriginal": 34,
+      "id": 34,
+      "pregunta": "Qué unidades de medida en Android se basa en los pixeles de la pantalla.",
+      "opciones": [
+        "A. px",
+        "B. pt",
+        "C. dp",
+        "D. sp"
+      ],
+      "respuesta_correcta": "A. px",
+      "explicacion": "`px` representa píxeles físicos de la pantalla. `dp` ajusta las dimensiones a la densidad para mantener tamaños visuales similares entre dispositivos. `sp` aplica además la escala de texto del usuario, por lo que suele usarse para fuentes y `dp` para elementos de la interfaz."
+    },
+    {
+      "numeroOriginal": 35,
+      "id": 35,
+      "pregunta": "Si queremos que nuestra aplicación saque el máximo rendimiento con una gran flexibilidad optaremos por el desarrollo en:",
+      "opciones": [
+        "A. Lenguaje nativo",
+        "B. Lenguaje multiplataforma",
+        "C. Lenguaje multiplataforma basado en HTML5",
+        "D. Todas las anteriores son incorrectas."
+      ],
+      "respuesta_correcta": "A. Lenguaje nativo",
+      "explicacion": "El desarrollo nativo permite trabajar directamente con las API y las herramientas de optimización de la plataforma, por ejemplo para controlar la cámara o ajustar el renderizado. Esto da margen de optimización. El rendimiento real depende también del diseño, las bibliotecas y las mediciones de la aplicación."
+    },
+    {
+      "numeroOriginal": 36,
+      "id": 36,
+      "pregunta": "Si un elemento posee sombra indica:",
+      "opciones": [
+        "A. Que está por encima y puede ser más importante en ese momento..",
+        "B. Que emplea una gama de colores.",
+        "C. Que emplea animaciones adecuadas.",
+        "D. Todas las anteriores son correctas."
+      ],
+      "respuesta_correcta": "A. Que está por encima y puede ser más importante en ese momento..",
+      "explicacion": "La sombra comunica elevación visual: hace que un elemento parezca situado por encima de otra superficie. Por ejemplo, un botón flotante proyecta sombra sobre una lista y se distingue de ella. La elevación puede apoyar la jerarquía, pero el contexto de la interfaz determina su importancia."
+    },
+    {
+      "numeroOriginal": 37,
+      "id": 37,
+      "pregunta": "Son mensajes que se muestran en la parte superior de la pantalla:",
+      "opciones": [
+        "A. Notificaciones.",
+        "B. Toast",
+        "C. Diálogos.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "A. Notificaciones.",
+      "explicacion": "Android puede anunciar una notificación con un icono en la barra superior o con un aviso emergente en la parte alta de la pantalla. La presentación depende de su importancia y de los ajustes del sistema. Un `Toast` muestra un aviso breve y un diálogo aparece dentro de la interacción de la app."
+    },
+    {
+      "numeroOriginal": 38,
+      "id": 38,
+      "pregunta": "Tipo de mensaje que siempre contiene una marca temporal:",
+      "opciones": [
+        "A. Diálogos.",
+        "B. Toast.",
+        "C. Preferencias.",
+        "D. Notificación."
+      ],
+      "respuesta_correcta": "D. Notificación.",
+      "explicacion": "Una notificación de Android puede asociar una hora al hecho que comunica, por ejemplo, al momento en que llegó un mensaje. `setWhen()` permite indicar esa hora y `setShowWhen()` controla si aparece en pantalla. El dato y su visibilidad son cuestiones distintas."
+    },
+    {
+      "numeroOriginal": 39,
+      "id": 39,
+      "pregunta": "Utilizamos los threads o hilos secundarios para...",
+      "opciones": [
+        "A. Aliviar la carga del hilo principal para evitar ralentizaciones o bloqueos en este.",
+        "B. Realizar solamente tareas síncronas.",
+        "C. Ejecutar una copia del hilo principal para que este no se quede bloqueado.",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "A. Aliviar la carga del hilo principal para evitar ralentizaciones o bloqueos en este.",
+      "explicacion": "El hilo principal atiende la interfaz y las interacciones. Un hilo secundario puede encargarse de leer un archivo grande o procesar una imagen para que la pantalla siga respondiendo. Cuando el trabajo acaba, el resultado se entrega al hilo principal si hay que actualizar una vista."
+    },
+    {
+      "numeroOriginal": 40,
+      "id": 40,
+      "pregunta": "Visualizaciones fuera de la pantalla a la espera de su eliminación o restauración:",
+      "opciones": [
+        "A. CardView.",
+        "B. Palette.",
+        "C. Pattern.",
+        "D. Scrapped."
+      ],
+      "respuesta_correcta": "D. Scrapped.",
+      "explicacion": "En listas clásicas como `ListView`, las vistas de una fila que sale de pantalla pueden pasar a una reserva de vistas reutilizables, llamada `scrap`. Cuando aparece otra fila, el adaptador puede actualizar una de esas vistas con los datos nuevos en vez de construirla de cero."
+    }
+  ]
+}

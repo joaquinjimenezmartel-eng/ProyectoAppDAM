@@ -5,7 +5,13 @@ const vm = require("node:vm");
 const { cargarContenido, calcularHuellaContenidoEvaluable } = require("./validate-content.js");
 const root = path.resolve(__dirname, "..");
 const { catalogo, bancoDePreguntas } = cargarContenido();
-const catalogoAntesMultimediaU12 = catalogo.map((asignatura) => asignatura.id === "multimediaMoviles"
+const catalogoAntesExamenServicios = catalogo.map((asignatura) => asignatura.id === "serviciosProcesos"
+  ? { ...asignatura, preguntas: asignatura.preguntas.filter(pregunta => pregunta.id > 40) }
+  : asignatura);
+const catalogoAntesExamenMultimedia = catalogoAntesExamenServicios.map((asignatura) => asignatura.id === "multimediaMoviles"
+  ? { ...asignatura, preguntas: asignatura.preguntas.filter(pregunta => pregunta.id > 40) }
+  : asignatura);
+const catalogoAntesMultimediaU12 = catalogoAntesExamenMultimedia.map((asignatura) => asignatura.id === "multimediaMoviles"
   ? { ...asignatura, preguntas: asignatura.preguntas.filter(pregunta => pregunta.id <= 150) }
   : asignatura);
 const catalogoAntesMultimediaU11 = catalogoAntesMultimediaU12.map((asignatura) => asignatura.id === "multimediaMoviles"
@@ -123,6 +129,12 @@ const catalogoAntesAccesoU2 = catalogoAntesMultimediaU3.map((asignatura) =>
 const catalogoAntesGestionU2 = catalogoAntesMultimediaU3.map((asignatura) => asignatura.id === "sistemasGestionEmpresarial"
   ? { ...asignatura, preguntas: asignatura.preguntas.filter(pregunta => pregunta.id <= 50) }
   : asignatura);
+// El examen final de Servicios y Procesos conserva las 1220 preguntas ya existentes.
+assert.equal(calcularHuellaContenidoEvaluable(catalogoAntesExamenServicios),
+  "82244b064d4cde07a8dab518145d3527eaabc8d7cadb01a0aa6992970bfdd947");
+// El examen final de Multimedia conserva las 1180 preguntas ya existentes.
+assert.equal(calcularHuellaContenidoEvaluable(catalogoAntesExamenMultimedia),
+  "ba8d3406d00e2ce5f301c55bbb5894250730c2e05424c0b39f13cb5a27ef4b5a");
 // La U12 de Multimedia no puede modificar las 1170 preguntas ya existentes.
 assert.equal(calcularHuellaContenidoEvaluable(catalogoAntesMultimediaU12),
   "a39d26671030cbef0e8fb13e81a6db426e4fdf076face034b6750d8121bead62");
@@ -251,13 +263,22 @@ assert.equal(calcularHuellaContenidoEvaluable(catalogoAntesGestionU2),
   "4476aa403fb0bfa6d2f2d437b9ef1908941d33d82d7d4084569d35c05032d238");
 const testsServicios = ["u1-test1.json", "u2-test1.json", "u3-test1.json", "u4-test1.json", "u5-test1.json"].flatMap((nombre) =>
   JSON.parse(fs.readFileSync(path.join(root, "contenido/tests/serviciosProcesos", nombre), "utf8")).preguntas);
+const examenServicios = JSON.parse(fs.readFileSync(path.join(root, "contenido/tests/serviciosProcesos/examen-final.json"), "utf8"));
 const servicios = catalogo.find(a => a.id === "serviciosProcesos");
-assert.deepEqual(servicios.preguntas, testsServicios.map(({ numeroOriginal, ...p }) => p));
-assert.deepEqual(servicios.preguntas.map(p => p.id), Array.from({ length: 50 }, (_, i) => 41 + i));
-assert.deepEqual(bancoDePreguntas.serviciosProcesos.map(p => p.correcta),
+assert.equal(examenServicios.tipo, "examen-final");
+const idsExamenServicios = Array.from({ length: 40 }, (_, i) => i + 1);
+assert.deepEqual(examenServicios.preguntas.map(p => p.numeroOriginal), idsExamenServicios);
+assert.deepEqual(servicios.preguntas, [...examenServicios.preguntas, ...testsServicios].map(({ numeroOriginal, ...p }) => p));
+assert.deepEqual(servicios.preguntas.map(p => p.id), Array.from({ length: 90 }, (_, i) => i + 1));
+assert.deepEqual(bancoDePreguntas.serviciosProcesos.filter(p => p.id <= 40).map(p => p.correcta), [
+  1, 0, 0, 3, 0, 3, 3, 2, 1, 2, 1, 1, 2, 0, 2, 0, 3, 3, 3, 1,
+  0, 1, 2, 2, 3, 0, 2, 2, 1, 0, 0, 3, 1, 1, 0, 1, 3, 3, 0, 3
+]);
+assert.equal(servicios.preguntas.find(p => p.id === 19).imagen, "images/servicios-procesos/pregunta19.png");
+assert.deepEqual(bancoDePreguntas.serviciosProcesos.filter(p => p.id > 40).map(p => p.correcta),
   [0, 0, 0, 2, 3, 1, 1, 1, 3, 0, 1, 3, 3, 3, 1, 0, 1, 0, 2, 3, 2, 0, 2, 2, 3, 3, 1, 0, 0, 3, 3, 1, 1, 2, 1, 3, 1, 2, 0, 3, 3, 0, 0, 2, 0, 2, 2, 3, 1, 0]);
-assert.ok(servicios.preguntas[0].opciones.slice(0, 3).every(opcion => opcion.includes("a la secundaria")));
-assert.ok(servicios.preguntas[7].opciones[0].includes("a medida que"));
+assert.ok(servicios.preguntas.find(p => p.id === 41).opciones.slice(0, 3).every(opcion => opcion.includes("a la secundaria")));
+assert.ok(servicios.preguntas.find(p => p.id === 48).opciones[0].includes("a medida que"));
 assert.equal(servicios.preguntas.find(p => p.id === 53).respuesta_correcta, "D. Todas las opciones anteriores son correctas.");
 assert.equal(servicios.preguntas.find(p => p.id === 54).pregunta, "¿Cuándo utilizaremos notifyAll() y cuándo notify()?");
 assert.ok(servicios.preguntas.find(p => p.id === 56).opciones[2].includes("finalizará"));
@@ -283,10 +304,18 @@ assert.equal(calcularHuellaContenidoEvaluable(catalogo.filter(a => anteriores.in
   "339c3bcc2e35d4fad7909677446f215ccbd170151184424668498d091c933ba1");
 const testsMultimedia = ["u1-test1.json", "u2-test1.json", "u3-test1.json", "u4-test1.json", "u5-test1.json", "u6-test1.json", "u7-test1.json", "u8-test1.json", "u9-test1.json", "u10-test1.json", "u11-test1.json", "u12-test1.json"].flatMap((nombre) =>
   JSON.parse(fs.readFileSync(path.join(root, "contenido/tests/multimediaMoviles", nombre), "utf8")).preguntas);
+const examenMultimedia = JSON.parse(fs.readFileSync(path.join(root, "contenido/tests/multimediaMoviles/examen-final.json"), "utf8"));
 const nueva = catalogo.find(a => a.id === "multimediaMoviles");
-assert.deepEqual(nueva.preguntas, testsMultimedia.map(({ numeroOriginal, ...p }) => p));
-assert.deepEqual(nueva.preguntas.map(p => p.id), Array.from({ length: 120 }, (_, i) => 41 + i));
-assert.deepEqual(bancoDePreguntas.multimediaMoviles.map(p => p.correcta),
+assert.equal(examenMultimedia.tipo, "examen-final");
+const idsExamenMultimedia = Array.from({ length: 40 }, (_, i) => i + 1);
+assert.deepEqual(examenMultimedia.preguntas.map(p => p.numeroOriginal), idsExamenMultimedia);
+assert.deepEqual(nueva.preguntas, [...examenMultimedia.preguntas, ...testsMultimedia].map(({ numeroOriginal, ...p }) => p));
+assert.deepEqual(nueva.preguntas.map(p => p.id), Array.from({ length: 160 }, (_, i) => i + 1));
+assert.deepEqual(bancoDePreguntas.multimediaMoviles.filter(p => p.id <= 40).map(p => p.correcta), [
+  0, 1, 2, 2, 2, 2, 1, 0, 2, 3, 2, 3, 1, 1, 1, 3, 0, 0, 2, 3,
+  2, 1, 0, 0, 2, 3, 0, 3, 2, 0, 0, 1, 1, 0, 0, 0, 0, 3, 0, 3
+]);
+assert.deepEqual(bancoDePreguntas.multimediaMoviles.filter(p => p.id > 40).map(p => p.correcta),
   [2, 3, 1, 1, 2, 2, 3, 0, 2, 0, 2, 2, 0, 0, 1, 1, 1, 3, 3, 2, 0, 2, 3, 0, 1, 0, 3, 2, 1, 2, 2, 3, 1, 2, 1, 2, 0, 3, 0, 3, 0, 2, 1, 3, 1, 3, 0, 2, 0, 2, 3, 1, 0, 0, 1, 1, 1, 2, 3, 2, 3, 0, 3, 0, 3, 1, 0, 3, 1, 3, 1, 3, 3, 1, 1, 2, 0, 0, 1, 3, 0, 1, 3, 3, 2, 3, 3, 2, 2, 0, 3, 2, 2, 1, 3, 0, 2, 2, 3, 1, 2, 1, 3, 0, 3, 2, 2, 2, 0, 2, 2, 2, 3, 3, 1, 0, 0, 2, 2, 0]);
 assert.ok(nueva.preguntas.find(p => p.id === 49).pregunta.includes("UMTS"));
 assert.equal(nueva.preguntas.find(p => p.id === 51).respuesta_correcta, "C. Marshmallow.");
@@ -541,7 +570,7 @@ const context = {
 vm.createContext(context);
 vm.runInContext(fs.readFileSync(path.join(root, "www/asignaturas.js"), "utf8"), context);
 vm.runInContext(fs.readFileSync(path.join(root, "www/script.js"), "utf8"), context);
-assert.equal(context.estaExamenDisponible("multimediaMoviles"), false);
+assert.equal(context.estaExamenDisponible("multimediaMoviles"), true);
 for (const id of anteriores) assert.equal(context.estaExamenDisponible(id), true);
 vm.runInContext(`
   resaltarAsignaturaSeleccionada = () => {};
@@ -553,18 +582,17 @@ vm.runInContext(`
   cargarPregunta = () => {};
   seleccionarAsignatura("multimediaMoviles");
 `, context);
-assert.equal(element("btn-modo-examen").disabled, true);
-context.abrirModalConfig("examen");
+assert.equal(element("btn-modo-examen").disabled, false);
+vm.runInContext("config.mezclarPreguntas = false;", context);
 context.iniciarTest("multimediaMoviles", "examen");
-assert.equal(vm.runInContext("preguntasActuales.length", context), 0);
-context.iniciarTest("multimediaMoviles", "estudio");
-assert.equal(vm.runInContext("preguntasActuales.length", context), 120);
-assert.ok(vm.runInContext("preguntasActuales.every(p => p.id >= 41 && p.id <= 160)", context));
+assert.deepEqual(Array.from(vm.runInContext("preguntasActuales.map(p => p.id)", context)), idsExamenMultimedia);
+vm.runInContext('config.extras = 2; iniciarTest("multimediaMoviles", "examen");', context);
+assert.deepEqual(Array.from(vm.runInContext("preguntasActuales.map(p => p.id)", context)), [...idsExamenMultimedia, 41, 42]);
 vm.runInContext(`
+  config.extras = 0;
   config.usarRango = true;
-  config.rangoDesde = 111;
-  config.rangoHasta = 120;
-  config.mezclarPreguntas = false;
+  config.rangoDesde = 151;
+  config.rangoHasta = 160;
   iniciarTest("multimediaMoviles", "estudio");
 `, context);
 assert.equal(vm.runInContext("preguntasActuales.length", context), 10);
@@ -580,35 +608,33 @@ vm.runInContext(`
   seleccionarAsignatura("sistemas");
 `, context);
 assert.equal(element("btn-modo-examen").disabled, false);
-// Simulación aislada: ningún ID ficticio se escribe en el contenido de la app.
+// Simulación aislada de un bloque al que aún le falta el ID 40.
 vm.runInContext(`
   const asignaturaPrueba = obtenerAsignatura("multimediaMoviles");
-  asignaturaPrueba.preguntas = [...asignaturaPrueba.preguntas, ...Array.from({length:39}, (_, i) => ({id: i + 1}))];
+  const examenCompleto = asignaturaPrueba.preguntas;
+  asignaturaPrueba.preguntas = examenCompleto.filter(p => p.id !== 40);
 `, context);
 assert.equal(context.estaExamenDisponible("multimediaMoviles"), false);
-vm.runInContext('asignaturaPrueba.preguntas.push({id: 40});', context);
+vm.runInContext('asignaturaPrueba.preguntas = examenCompleto;', context);
 assert.equal(context.estaExamenDisponible("multimediaMoviles"), true);
-console.log("Multimedia: 120 preguntas, soluciones, estudio y bloqueo/reactivación del examen verificados. Bancos anteriores intactos.");
+console.log("Multimedia: 40 preguntas de examen y 120 de apoyo. Soluciones, examen con y sin extras y estudio verificados.");
 
 vm.runInContext(`
   preguntasActuales = [];
   seleccionarAsignatura("serviciosProcesos");
   modoPendiente = "estudio";
 `, context);
-assert.equal(element("btn-modo-examen").disabled, true);
-assert.equal(context.estaExamenDisponible("serviciosProcesos"), false);
-context.abrirModalConfig("examen");
+assert.equal(element("btn-modo-examen").disabled, false);
+assert.equal(context.estaExamenDisponible("serviciosProcesos"), true);
 context.iniciarTest("serviciosProcesos", "examen");
-assert.equal(vm.runInContext("preguntasActuales.length", context), 0);
-vm.runInContext('modoPendiente = "examen"; continuarSesionGuardada();', context);
-assert.equal(vm.runInContext("preguntasActuales.length", context), 0);
-vm.runInContext('config.usarRango = false; iniciarTest("serviciosProcesos", "estudio");', context);
-assert.equal(vm.runInContext("preguntasActuales.length", context), 50);
-assert.ok(vm.runInContext("preguntasActuales.every(p => p.id >= 41 && p.id <= 90)", context));
+assert.deepEqual(Array.from(vm.runInContext("preguntasActuales.map(p => p.id)", context)), idsExamenServicios);
+vm.runInContext('config.extras = 2; iniciarTest("serviciosProcesos", "examen");', context);
+assert.deepEqual(Array.from(vm.runInContext("preguntasActuales.map(p => p.id)", context)), [...idsExamenServicios, 41, 42]);
 vm.runInContext(`
+  config.extras = 0;
   config.usarRango = true;
-  config.rangoDesde = 41;
-  config.rangoHasta = 50;
+  config.rangoDesde = 81;
+  config.rangoHasta = 90;
   config.mezclarPreguntas = false;
   iniciarTest("serviciosProcesos", "estudio");
 `, context);
@@ -621,12 +647,13 @@ for (const p of servicios.preguntas) {
 }
 vm.runInContext(`
   const serviciosPrueba = obtenerAsignatura("serviciosProcesos");
-  serviciosPrueba.preguntas = [...serviciosPrueba.preguntas, ...Array.from({length:39}, (_, i) => ({id: i + 1}))];
+  const examenServiciosCompleto = serviciosPrueba.preguntas;
+  serviciosPrueba.preguntas = examenServiciosCompleto.filter(p => p.id !== 40);
 `, context);
 assert.equal(context.estaExamenDisponible("serviciosProcesos"), false);
-vm.runInContext('serviciosPrueba.preguntas.push({id: 40});', context);
+vm.runInContext('serviciosPrueba.preguntas = examenServiciosCompleto;', context);
 assert.equal(context.estaExamenDisponible("serviciosProcesos"), true);
-console.log("Servicios y procesos: 50 preguntas, soluciones, imagen, estudio y examen condicionado verificados.");
+console.log("Servicios y procesos: 40 preguntas de examen y 50 de apoyo. Soluciones, imagen, examen con y sin extras y estudio verificados.");
 
 vm.runInContext(`
   preguntasActuales = [];

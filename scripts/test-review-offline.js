@@ -104,7 +104,7 @@ async function testOffline() {
   assert.ok(context.self.OFFLINE_ASSETS.every(name => name.split("/").every(part => !part.startsWith("."))), "El manifiesto no debe descargar archivos ocultos que GitHub Pages omite");
   for (const name of ["index.html", "script.js", "progreso.js", "style.css", "images/programacion/pregunta88.png"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));
   for (const name of ["preguntas/preguntas-multimedia-moviles.js", "resumenes/resumen-multimedia-moviles.js"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));
-  for (const name of ["preguntas/preguntas-servicios-procesos.js", "resumenes/resumen-servicios-procesos.js"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));
+  for (const name of ["preguntas/preguntas-servicios-procesos.js", "resumenes/resumen-servicios-procesos.js", "images/servicios-procesos/pregunta19.png"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));
   for (const name of ["preguntas/preguntas-desarrollo-interfaces.js", "resumenes/resumen-desarrollo-interfaces.js"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));
   for (const name of ["preguntas/preguntas-acceso-datos.js", "resumenes/resumen-acceso-datos.js"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));
   for (const name of ["preguntas/preguntas-sistemas-gestion-empresarial.js", "resumenes/resumen-sistemas-gestion-empresarial.js"]) assert.ok(context.self.OFFLINE_ASSETS.includes(name));

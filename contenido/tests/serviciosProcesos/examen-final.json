@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "asignaturaId": "serviciosProcesos",
+  "testId": "examen-final",
+  "fuente": "Examen Final.pdf",
+  "tipo": "examen-final",
+  "notasRevision": [
+    {
+      "numeroOriginal": 1,
+      "id": 1,
+      "incidencia": "La revisión marca B. En Java, sleep() y wait() suspenden temporalmente la ejecución y son interrumpibles. Thread.interrupt() solicita la interrupción."
+    },
+    {
+      "numeroOriginal": 4,
+      "id": 4,
+      "respuestaSeleccionadaIncorrecta": "C. 216",
+      "respuestaCorrectaIndicada": "D. Todas las anteriores son incorrectas.",
+      "incidencia": "El PDF muestra los números en la misma línea base. El test de apoyo ID 61 conserva su propia solución."
+    },
+    {
+      "numeroOriginal": 19,
+      "id": 19,
+      "incidencia": "Se incorpora la imagen incrustada. El código devuelve SecretKey; se conserva D y la explicación distingue clave secreta de clave privada asimétrica."
+    },
+    {
+      "numeroOriginal": 25,
+      "id": 25,
+      "incidencia": "Se conserva D. La equivalencia jurídica con la firma manuscrita corresponde a la firma electrónica cualificada conforme al artículo 25 de eIDAS."
+    }
+  ],
+  "referenciasExplicaciones": [
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Process.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/DatagramPacket.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/javax/crypto/KeyGenerator.html",
+    "https://docs.oracle.com/en/java/javase/25/security/java-cryptography-architecture-jca-reference-guide.html",
+    "https://csrc.nist.gov/pubs/fips/197/final",
+    "https://csrc.nist.gov/pubs/fips/186-5/final",
+    "https://www.rfc-editor.org/rfc/rfc768.html",
+    "https://www.rfc-editor.org/rfc/rfc791.html",
+    "https://www.rfc-editor.org/rfc/rfc9293.html",
+    "https://www.rfc-editor.org/rfc/rfc4251.html",
+    "https://www.rfc-editor.org/rfc/rfc8446.html",
+    "https://www.rfc-editor.org/rfc/rfc1939.html",
+    "https://www.rfc-editor.org/rfc/rfc5321.html",
+    "https://www.rfc-editor.org/rfc/rfc9051.html",
+    "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "https://eur-lex.europa.eu/eli/reg/2014/910/2024-05-20"
+  ],
+  "preguntas": [
+    {
+      "numeroOriginal": 1,
+      "id": 1,
+      "pregunta": "¿Con qué método podemos interrumpir un hilo?",
+      "opciones": [
+        "A. Cuando otro hilo lo interrumpe.",
+        "B. Con sleep y wait.",
+        "C. Con el método pause.",
+        "D. Ninguna es verdadera"
+      ],
+      "respuesta_correcta": "B. Con sleep y wait.",
+      "explicacion": "`Thread.sleep()` pausa durante un tiempo el hilo que lo llama. `Object.wait()` lo deja a la espera y libera el monitor de ese objeto. Ambas operaciones son interrumpibles. En Java, si otro hilo quiere solicitar la interrupción, invoca `interrupt()` sobre el hilo de destino."
+    },
+    {
+      "numeroOriginal": 2,
+      "id": 2,
+      "pregunta": "¿Cuál es el algoritmo simétrico de cifrado más usado actualmente?",
+      "opciones": [
+        "A. AES",
+        "B. Blowfish",
+        "C. DES",
+        "D. TDES"
+      ],
+      "respuesta_correcta": "A. AES",
+      "explicacion": "AES es un estándar de cifrado simétrico. Las partes usan una misma clave secreta para cifrar y descifrar. Por ejemplo, puede proteger el contenido de una copia de seguridad. AES trabaja con bloques de 128 bits y admite claves de 128, 192 o 256 bits."
+    },
+    {
+      "numeroOriginal": 3,
+      "id": 3,
+      "pregunta": "¿Cuál es la fase dos de un ataque informático?",
+      "opciones": [
+        "A. Escaneo",
+        "B. Reconocimiento",
+        "C. Obtención de acceso",
+        "D. Borrado de huellas"
+      ],
+      "respuesta_correcta": "A. Escaneo",
+      "explicacion": "En la clasificación clásica de fases, el escaneo se sitúa después del reconocimiento general y antes de un intento de acceso. La distinción ayuda a interpretar alertas defensivas: el reconocimiento reúne contexto y el escaneo indica que se está comprobando la exposición de sistemas."
+    },
+    {
+      "numeroOriginal": 4,
+      "id": 4,
+      "pregunta": "¿Cuál puede ser el tamaño máximo de un datagrama UDP?",
+      "opciones": [
+        "A. 28",
+        "B. 232",
+        "C. 216",
+        "D. Todas las anteriores son incorrectas."
+      ],
+      "respuesta_correcta": "D. Todas las anteriores son incorrectas.",
+      "explicacion": "El campo de longitud de UDP tiene 16 bits, por lo que su mayor valor ordinario es 65.535 bytes, incluidos los 8 de cabecera UDP. Con IPv4 y una cabecera IP de 20 bytes, la carga útil máxima es de 65.507 bytes: 65.535 − 20 − 8. Ninguna de las cifras ofrecidas coincide."
+    },
+    {
+      "numeroOriginal": 5,
+      "id": 5,
+      "pregunta": "¿Cuáles son los dos protocolos principales a nivel de transporte?",
+      "opciones": [
+        "A. UDP y TCP",
+        "B. UDP e IP",
+        "C. IP y TCP",
+        "D. Son tres: IP, UDP y TCP"
+      ],
+      "respuesta_correcta": "A. UDP y TCP",
+      "explicacion": "TCP y UDP son protocolos de transporte y usan puertos para distinguir aplicaciones. TCP ofrece un flujo de bytes fiable y ordenado. UDP envía datagramas sin garantizar su entrega ni su orden. IP pertenece a la capa de red y se encarga de direccionar y transportar paquetes entre equipos."
+    },
+    {
+      "numeroOriginal": 6,
+      "id": 6,
+      "pregunta": "¿Cuándo podemos afirmar que existe un interbloqueo?",
+      "opciones": [
+        "A. No se pueden producir.",
+        "B. Cuando todos los hilos del proceso se bloquean.",
+        "C. Son de carácter transitorio siempre.",
+        "D. Ninguna de las opciones es correcta."
+      ],
+      "respuesta_correcta": "D. Ninguna de las opciones es correcta.",
+      "explicacion": "Hay interbloqueo cuando dos o más hilos esperan recursos retenidos entre sí y ninguno puede avanzar. Por ejemplo, un hilo posee el bloqueo A y espera B mientras otro posee B y espera A. El resto de los hilos del proceso puede seguir trabajando, de modo que no hace falta que se bloquee todo el proceso."
+    },
+    {
+      "numeroOriginal": 7,
+      "id": 7,
+      "pregunta": "¿Cuándo utilizaremos notifyAll() y cuando notify()?",
+      "opciones": [
+        "A. Si se quiere que continúen todos los hilos: notifyAll().",
+        "B. Si se quiere que continue solo un hilo: notify().",
+        "C. Si se quiere que continue solo un hilo: notifyAll().",
+        "D. A y B son correctas."
+      ],
+      "respuesta_correcta": "D. A y B son correctas.",
+      "explicacion": "`notify()` despierta a un hilo que espera en el monitor de un objeto, sin garantizar cuál. `notifyAll()` despierta a todos los que esperan en ese mismo monitor. Cada hilo debe volver a adquirir el bloqueo y comprobar su condición antes de seguir, por ejemplo si ya hay datos en una cola."
+    },
+    {
+      "numeroOriginal": 8,
+      "id": 8,
+      "pregunta": "¿Qué comunicación es posible gracias a los sockets de comunicación?",
+      "opciones": [
+        "A. La comunicación Dúplex",
+        "B. La comunicación semidúplex",
+        "C. La comunicación full dúplex",
+        "D. A y B son correctas"
+      ],
+      "respuesta_correcta": "C. La comunicación full dúplex",
+      "explicacion": "Una conexión TCP puede funcionar en dúplex completo: ambos extremos pueden enviar y recibir datos simultáneamente. Por ejemplo, un cliente puede enviar información mientras el servidor sigue transmitiendo una respuesta. En semidúplex existen ambos sentidos, pero se usan por turnos."
+    },
+    {
+      "numeroOriginal": 9,
+      "id": 9,
+      "pregunta": "¿Qué es lo mejor para ejecutar sesiones remotas de Shell?",
+      "opciones": [
+        "A. TELNET",
+        "B. SSH",
+        "C. TCP",
+        "D. FTP"
+      ],
+      "respuesta_correcta": "B. SSH",
+      "explicacion": "SSH permite iniciar una sesión de consola en un equipo remoto mediante un canal cifrado y autenticado. Así se protege el intercambio de datos frente a la lectura o manipulación en tránsito. Telnet carece de ese cifrado por defecto y FTP está pensado para transferir archivos."
+    },
+    {
+      "numeroOriginal": 10,
+      "id": 10,
+      "pregunta": "¿Qué es TLS/SSL?",
+      "opciones": [
+        "A. Un protocolo que puede funcionar con UDP y TCP",
+        "B. Un protocolo que requiere que se hagan cambios sobre los protocolos de aplicación para poder trabajar sobre estos",
+        "C. Un protocolo del nivel de aplicación para la encriptación de los datos",
+        "D. Un protocolo de transporte seguro"
+      ],
+      "respuesta_correcta": "C. Un protocolo del nivel de aplicación para la encriptación de los datos",
+      "explicacion": "TLS establece un canal con confidencialidad, integridad y autenticación para protocolos como HTTP. Normalmente se apoya en un transporte fiable como TCP y se sitúa entre ese transporte y la aplicación. HTTPS, por ejemplo, envía mensajes HTTP a través de TLS. SSL fue su predecesor."
+    },
+    {
+      "numeroOriginal": 11,
+      "id": 11,
+      "pregunta": "¿Qué es un MUA?",
+      "opciones": [
+        "A. La consulta de un cliente a sus mensajes alojados en un servidor de correo",
+        "B. El agente de usuario de correo",
+        "C. Simple Mail Transfer Protocol",
+        "D. Una norma de ámbito informático"
+      ],
+      "respuesta_correcta": "B. El agente de usuario de correo",
+      "explicacion": "Un MUA, o agente de usuario de correo, es el cliente con el que una persona redacta, lee y organiza sus mensajes. Un programa como Thunderbird cumple ese papel. SMTP es un protocolo de envío que el cliente puede usar, mientras que IMAP le permite consultar el buzón."
+    },
+    {
+      "numeroOriginal": 12,
+      "id": 12,
+      "pregunta": "¿Qué método se usa para interrumpir la ejecución del hilo actual?",
+      "opciones": [
+        "A. break()",
+        "B. wait()",
+        "C. block()",
+        "D. stop()"
+      ],
+      "respuesta_correcta": "B. wait()",
+      "explicacion": "`Object.wait()` suspende temporalmente al hilo que posee el monitor de ese objeto y libera ese monitor mientras espera. Por ejemplo, un consumidor puede esperar así a que se añada un elemento a una cola. La solicitud de interrupción de Java es una operación distinta y se hace con `Thread.interrupt()`."
+    },
+    {
+      "numeroOriginal": 13,
+      "id": 13,
+      "pregunta": "¿Qué método se utiliza para obtener los recursos de un sitio web?",
+      "opciones": [
+        "A. URL",
+        "B. URL_class",
+        "C. GET",
+        "D. POST"
+      ],
+      "respuesta_correcta": "C. GET",
+      "explicacion": "`GET` solicita una representación de un recurso, como una página o los datos de un catálogo. La URL identifica el recurso, mientras que `GET` expresa la acción HTTP. `POST` se utiliza cuando se quiere enviar contenido para que el servidor lo procese, como los datos de un formulario."
+    },
+    {
+      "numeroOriginal": 14,
+      "id": 14,
+      "pregunta": "¿Qué sucede si el hilo principal no ejecuta el método join sobre el resto de los hilos?",
+      "opciones": [
+        "A. El hilo principal podría finalizar antes que algún otro hilo.",
+        "B. Se pueden interrumpir todos a la vez.",
+        "C. El proceso finalizara con un error.",
+        "D. Los hilos secundarios no finalizaran nunca."
+      ],
+      "respuesta_correcta": "A. El hilo principal podría finalizar antes que algún otro hilo.",
+      "explicacion": "`join()` hace que el hilo que lo llama espere a que termine el hilo sobre el que se invoca. Sin esa espera, `main` puede terminar antes que uno de los trabajadores. Eso no implica que la JVM se cierre inmediatamente: un hilo no demonio que sigue vivo puede mantenerla en ejecución."
+    },
+    {
+      "numeroOriginal": 15,
+      "id": 15,
+      "pregunta": "A la hora de recibir un datagrama de UDP, ¿cómo puede un programa saber la dirección IP y el puerto del emisor?",
+      "opciones": [
+        "A. Antes de recibir el datagrama ya sabe la dirección IP y el puerto",
+        "B. Usando el método connect",
+        "C. El datagrama contiene dicha información",
+        "D. Usando el objeto DatagramSocket"
+      ],
+      "respuesta_correcta": "C. El datagrama contiene dicha información",
+      "explicacion": "Cuando Java recibe un paquete UDP en un `DatagramPacket`, el objeto recoge los datos y la dirección y el puerto de origen. Se consultan con `getAddress()` y `getPort()`. La dirección procede de la cabecera IP y el puerto, de la cabecera UDP. No es necesario establecer una conexión previa."
+    },
+    {
+      "numeroOriginal": 16,
+      "id": 16,
+      "pregunta": "El Dumster diving es:",
+      "opciones": [
+        "A. Basura de la víctima de un ataque informático que puede contener información valiosa.",
+        "B. Información contenida en el paquete UDP",
+        "C. Una técnica de optimización aplicada sobre el protocolo SMTP",
+        "D. Ninguna de las anteriores es correcta"
+      ],
+      "respuesta_correcta": "A. Basura de la víctima de un ataque informático que puede contener información valiosa.",
+      "explicacion": "El término se escribe `dumpster diving` y designa la obtención de información a partir de material desechado. Desde el punto de vista defensivo, un documento con datos personales o un soporte sin borrar siguen siendo sensibles, aunque se hayan retirado del uso. La eliminación segura reduce esa exposición."
+    },
+    {
+      "numeroOriginal": 17,
+      "id": 17,
+      "pregunta": "El protocolo POP3 se caracteriza por...",
+      "opciones": [
+        "A. Llevar filtros antispam incrustados",
+        "B. Servir para transferencias de mensajes entre servidores de correo",
+        "C. Permitir la creación de carpetas en el servidor",
+        "D. Ninguna es correcta"
+      ],
+      "respuesta_correcta": "D. Ninguna es correcta",
+      "explicacion": "POP3 permite a un cliente recuperar mensajes de un buzón en el servidor. SMTP se usa para enviar o transferir correo entre servidores. IMAP permite gestionar carpetas y sincronizar el buzón en el servidor. Un filtro antispam puede formar parte del servicio de correo, pero no es una función de POP3."
+    },
+    {
+      "numeroOriginal": 18,
+      "id": 18,
+      "pregunta": "El protocolo UDP...",
+      "opciones": [
+        "A. Pertenece a la capa de transporte",
+        "B. No se encuentra orientado a la conexión",
+        "C. No permite garantizar la entrega de los paquetes",
+        "D. Todas son correctas"
+      ],
+      "respuesta_correcta": "D. Todas son correctas",
+      "explicacion": "UDP pertenece a la capa de transporte y puede enviar datagramas sin establecer previamente una conexión. El protocolo no confirma entregas ni retransmite por sí mismo los mensajes perdidos. Por ejemplo, si una aplicación necesita repetir una consulta que no obtuvo respuesta, debe preverlo ella misma."
+    },
+    {
+      "numeroOriginal": 19,
+      "id": 19,
+      "pregunta": "En el siguiente ejemplo, ¿qué se está generando?",
+      "opciones": [
+        "A. Una clave pública",
+        "B. Un algoritmo de encriptación",
+        "C. Un certificado digital",
+        "D. Una clave privada"
+      ],
+      "respuesta_correcta": "D. Una clave privada",
+      "explicacion": "`generateKey()` devuelve un objeto `SecretKey`, una clave secreta para cifrado simétrico. Entre las opciones corresponde a la clave que se mantiene reservada. En sentido técnico, «clave privada» suele referirse al componente reservado de un par asimétrico. `getFormat()` muestra el formato de la clave.",
+      "imagen": "images/servicios-procesos/pregunta19.png"
+    },
+    {
+      "numeroOriginal": 20,
+      "id": 20,
+      "pregunta": "Indica cuál de las siguientes afirmaciones es verdadera con respecto a las peticiones de conexión TCP:",
+      "opciones": [
+        "A. Se suelen enviar al servidor procedentes de un puerto del sistema del cliente",
+        "B. Se reciben normalmente en un puerto del sistema o registrado en el servidor",
+        "C. A y B son correctas",
+        "D. Todas son incorrectas"
+      ],
+      "respuesta_correcta": "B. Se reciben normalmente en un puerto del sistema o registrado en el servidor",
+      "explicacion": "Un servidor TCP suele escuchar en un puerto conocido o registrado para que el cliente sepa dónde conectar. Por ejemplo, HTTPS suele usar el puerto 443 en el servidor. El sistema del cliente normalmente asigna un puerto de origen temporal, llamado efímero, a cada conexión."
+    },
+    {
+      "numeroOriginal": 21,
+      "id": 21,
+      "pregunta": "Indica cuál de las siguientes no es una característica de las funciones hash:",
+      "opciones": [
+        "A. Gran coste computacional",
+        "B. Discontinuidad",
+        "C. Uniformidad",
+        "D. Bajo coste computacional"
+      ],
+      "respuesta_correcta": "A. Gran coste computacional",
+      "explicacion": "Un hash de propósito general está diseñado para calcularse con rapidez. Se espera que cambios pequeños en la entrada alteren mucho el resultado y que las salidas se distribuyan bien. Las funciones específicas para proteger contraseñas son una excepción: se diseñan con un coste deliberado."
+    },
+    {
+      "numeroOriginal": 22,
+      "id": 22,
+      "pregunta": "Indica cuál es un tipo de archivo que se puede transmitir en una conexión FTP:",
+      "opciones": [
+        "A. Booleano",
+        "B. Binario",
+        "C. Estado",
+        "D. Basado en IP"
+      ],
+      "respuesta_correcta": "B. Binario",
+      "explicacion": "FTP permite transferir archivos binarios, como imágenes o archivos comprimidos, en modo binario. Ese modo conserva la secuencia de bytes del fichero. El modo de texto puede aplicar conversiones de fin de línea, lo que resultaría inapropiado para una imagen o un ZIP."
+    },
+    {
+      "numeroOriginal": 23,
+      "id": 23,
+      "pregunta": "La \" ________________\" consiste en ejecutar de forma concurrente varios procesos en un sistema monoprocesador",
+      "opciones": [
+        "A. Programación concurrente.",
+        "B. Poliprogramación",
+        "C. Multiprogramación",
+        "D. Programación recurrente"
+      ],
+      "respuesta_correcta": "C. Multiprogramación",
+      "explicacion": "En un monoprocesador, la multiprogramación mantiene varios procesos disponibles y alterna cuál usa la CPU. Cuando uno espera una operación de entrada o salida, otro puede avanzar. Las tareas son concurrentes porque progresan durante el mismo intervalo, aunque no ejecuten instrucciones a la vez en la misma CPU."
+    },
+    {
+      "numeroOriginal": 24,
+      "id": 24,
+      "pregunta": "La API de Java JCA, para qué se usa",
+      "opciones": [
+        "A. Para autenticación de usuarios",
+        "B. Para aplicar TLS/SSL",
+        "C. Para funciones hash, encriptación, firma y certificados digitales",
+        "D. Todas son correctas"
+      ],
+      "respuesta_correcta": "C. Para funciones hash, encriptación, firma y certificados digitales",
+      "explicacion": "La arquitectura criptográfica de Java, JCA, proporciona interfaces comunes para operaciones como calcular un resumen con `MessageDigest`, firmar con `Signature` o procesar certificados con `CertificateFactory`. Los proveedores de seguridad implementan los algoritmos que usa cada una de esas interfaces."
+    },
+    {
+      "numeroOriginal": 25,
+      "id": 25,
+      "pregunta": "La firma digital es igual de válida que...",
+      "opciones": [
+        "A. Un certificado digital",
+        "B. DNIe",
+        "C. La firma manuscrita",
+        "D. Todas son correctas"
+      ],
+      "respuesta_correcta": "D. Todas son correctas",
+      "explicacion": "Una firma digital permite comprobar la autenticidad e integridad de un documento. Un certificado vincula una clave pública con una identidad y el DNIe puede aportar un certificado para firmar. Jurídicamente, el artículo 25 de eIDAS equipara a la manuscrita la firma electrónica cualificada."
+    },
+    {
+      "numeroOriginal": 26,
+      "id": 26,
+      "pregunta": "La multitarea...",
+      "opciones": [
+        "A. Aprovecha las operaciones de E/S para ejecutar otros procesos.",
+        "B. Solo se consigue en sistemas monoprocesador.",
+        "C. Solo se consigue en sistemas multiprocesadores.",
+        "D. Ninguna de las opciones es correcta."
+      ],
+      "respuesta_correcta": "A. Aprovecha las operaciones de E/S para ejecutar otros procesos.",
+      "explicacion": "Con multitarea, el sistema operativo puede dedicar la CPU a otro proceso mientras uno espera una operación de entrada o salida. Por ejemplo, un editor sigue respondiendo mientras otro programa espera la lectura de un archivo. Esto puede suceder tanto en equipos con un núcleo como con varios."
+    },
+    {
+      "numeroOriginal": 27,
+      "id": 27,
+      "pregunta": "La programación concurrente se basa en...",
+      "opciones": [
+        "A. Técnicas de comunicación y sincronización entre sistemas operativos.",
+        "B. Técnicas de comunicación y sincronización entre clases.",
+        "C. Técnicas de comunicación y sincronización entre procesos.",
+        "D. A y C son correctas."
+      ],
+      "respuesta_correcta": "C. Técnicas de comunicación y sincronización entre procesos.",
+      "explicacion": "La concurrencia requiere coordinar actividades que avanzan en el mismo periodo. Pueden ser procesos que intercambian mensajes o hilos que comparten recursos. Por ejemplo, un productor y un consumidor usan una cola para transferir datos y deben coordinar qué ocurre cuando la cola está vacía."
+    },
+    {
+      "numeroOriginal": 28,
+      "id": 28,
+      "pregunta": "Las peticiones de HTTP tipo POST se caracterizan por...",
+      "opciones": [
+        "A. Que los parámetros de la petición son enviados a través de cabeceras de un tipo en especifico",
+        "B. Que devuelve siempre en primera instancia un código de error con 1 como primer dígito",
+        "C. Que los parámetros de la petición se encuentran en el cuerpo de la petición",
+        "D. Que se redirigen a otra URL que esté asociada"
+      ],
+      "respuesta_correcta": "C. Que los parámetros de la petición se encuentran en el cuerpo de la petición",
+      "explicacion": "En una petición `POST`, los datos que la aplicación quiere procesar suelen viajar en el cuerpo. Por ejemplo, un formulario envía allí sus campos y `Content-Type` indica el formato. Una URL de un `POST` también puede llevar parámetros de consulta. El método no impone un código de error ni una redirección."
+    },
+    {
+      "numeroOriginal": 29,
+      "id": 29,
+      "pregunta": "Las siglas CA hacen referencia a...",
+      "opciones": [
+        "A. La autorización de certificados",
+        "B. La autoridad certificadora",
+        "C. La certificadora de autoridad",
+        "D. Ninguna es correcta"
+      ],
+      "respuesta_correcta": "B. La autoridad certificadora",
+      "explicacion": "CA significa autoridad certificadora. Emite y firma certificados digitales que vinculan una identidad con una clave pública. Por ejemplo, en HTTPS el navegador comprueba si el certificado del servidor encadena con una autoridad de confianza y si corresponde al dominio que se está visitando."
+    },
+    {
+      "numeroOriginal": 30,
+      "id": 30,
+      "pregunta": "Las siglas DSA, ¿a qué hacen referencia?",
+      "opciones": [
+        "A. Digital signature algotihm",
+        "B. Relatively slow algorithm",
+        "C. Digital slow algorithm",
+        "D. Todas las anteriores son incorrectas."
+      ],
+      "respuesta_correcta": "A. Digital signature algotihm",
+      "explicacion": "DSA se escribe `Digital Signature Algorithm`. Es un algoritmo de firma asimétrica: el titular firma con su clave privada y quien recibe el mensaje puede comprobar la firma con la clave pública. Sirve para verificar el origen y detectar cambios en el mensaje."
+    },
+    {
+      "numeroOriginal": 31,
+      "id": 31,
+      "pregunta": "Las siglas IP, ¿a qué hacen referencia?",
+      "opciones": [
+        "A. Internet Protocol",
+        "B. Internet Premise",
+        "C. Impresive Protocol",
+        "D. Inoperative Protocol"
+      ],
+      "respuesta_correcta": "A. Internet Protocol",
+      "explicacion": "IP significa `Internet Protocol`. Define cómo se identifican origen y destino y cómo se envían paquetes a través de redes interconectadas. TCP y UDP funcionan sobre IP para llevar datos hasta aplicaciones concretas mediante puertos, que cumplen una función distinta de las direcciones."
+    },
+    {
+      "numeroOriginal": 32,
+      "id": 32,
+      "pregunta": "Los cambios de contexto...",
+      "opciones": [
+        "A. Los gestiona el usuario mediante una interfaz.",
+        "B. Los gestiona el módulo de E/S.",
+        "C. No se permiten cambios de contexto en un sistema iniciado.",
+        "D. Los gestiona el núcleo del sistema operativo."
+      ],
+      "respuesta_correcta": "D. Los gestiona el núcleo del sistema operativo.",
+      "explicacion": "El núcleo del sistema operativo realiza el cambio de contexto cuando la CPU pasa de ejecutar un hilo o proceso a otro. Guarda el estado del que se detiene, como los registros, y restaura el estado del siguiente. Así, cada tarea puede reanudarse donde fue suspendida."
+    },
+    {
+      "numeroOriginal": 33,
+      "id": 33,
+      "pregunta": "Los hilos de un mismo proceso...",
+      "opciones": [
+        "A. Tienen la misma prioridad.",
+        "B. Comparten código y datos.",
+        "C. Comparten registros del procesador.",
+        "D. Se crean y se lanzan al mismo tiempo."
+      ],
+      "respuesta_correcta": "B. Comparten código y datos.",
+      "explicacion": "Los hilos de un proceso comparten el espacio de memoria, incluido el código y los datos compartidos. Cada hilo tiene su propia pila y su propio estado de ejecución, como el contador de programa. Por ejemplo, dos hilos pueden acceder al mismo objeto y conservar variables locales distintas."
+    },
+    {
+      "numeroOriginal": 34,
+      "id": 34,
+      "pregunta": "Los hilos...",
+      "opciones": [
+        "A. Comparten la memoria principal del sistema con todos los hilos de todos los procesos.",
+        "B. Comparten la memoria con hilos del mismo proceso.",
+        "C. Comparten la memoria secundaria del sistema con todos los hilos de todos los procesos.",
+        "D. Ninguna de las opciones es correcta."
+      ],
+      "respuesta_correcta": "B. Comparten la memoria con hilos del mismo proceso.",
+      "explicacion": "Cada proceso dispone de su propio espacio de direcciones virtuales. Sus hilos pueden acceder a objetos compartidos dentro de ese espacio, pero conservan sus pilas de ejecución. Para compartir memoria con otro proceso hace falta un mecanismo explícito y permitido por el sistema operativo."
+    },
+    {
+      "numeroOriginal": 35,
+      "id": 35,
+      "pregunta": "Para crear un hilo en Java se parte de una clase que implementa la interfaz...",
+      "opciones": [
+        "A. Runnable.",
+        "B. Start.",
+        "C. Main.",
+        "D. Run."
+      ],
+      "respuesta_correcta": "A. Runnable.",
+      "explicacion": "`Runnable` define el método `run()`, donde se describe la tarea. Por ejemplo, una instancia se puede pasar a `new Thread(tarea)` y arrancar mediante `start()`. Invocar `run()` directamente es una llamada normal y la tarea se ejecuta en el hilo que la llamó."
+    },
+    {
+      "numeroOriginal": 36,
+      "id": 36,
+      "pregunta": "Process...",
+      "opciones": [
+        "A. Es una clase abstracta por lo que puedes crear instancias suyas, pero no de sus subclases.",
+        "B. Es una clase abstracta por lo que no puedes crear instancias suyas, pero sí de sus subclases.",
+        "C. No es una clase abstracta.",
+        "D. A es correcta, pero no es una clase abstracta."
+      ],
+      "respuesta_correcta": "B. Es una clase abstracta por lo que no puedes crear instancias suyas, pero sí de sus subclases.",
+      "explicacion": "`Process` es una clase abstracta de Java que representa un proceso externo en ejecución. `ProcessBuilder.start()` devuelve un objeto concreto que cumple ese tipo. Con él puedes leer la salida del proceso, esperar a que termine o consultar su estado sin instanciar directamente la clase abstracta."
+    },
+    {
+      "numeroOriginal": 37,
+      "id": 37,
+      "pregunta": "Todos los protocolos de correo electrónico son:",
+      "opciones": [
+        "A. Protocolos funcionales sobre TCP",
+        "B. De texto",
+        "C. Con estado",
+        "D. Todas son correctas"
+      ],
+      "respuesta_correcta": "D. Todas son correctas",
+      "explicacion": "SMTP, POP3 e IMAP, los protocolos clásicos a los que se refiere la pregunta, usan normalmente TCP, intercambian comandos y respuestas textuales y conservan un estado de sesión. Por ejemplo, un cliente POP3 pasa por estados de autorización y transacción antes de cerrar la sesión."
+    },
+    {
+      "numeroOriginal": 38,
+      "id": 38,
+      "pregunta": "Un servicio...",
+      "opciones": [
+        "A. Es transparente para el usuario.",
+        "B. Se ejecuta en segundo plano.",
+        "C. Se puede configurar para que arranque de forma automática en el momento de iniciar el sistema operativo.",
+        "D. Todas las opciones anteriores son correctas."
+      ],
+      "respuesta_correcta": "D. Todas las opciones anteriores son correctas.",
+      "explicacion": "Un servicio del sistema operativo ejecuta tareas en segundo plano, normalmente sin requerir una ventana. Por ejemplo, un servicio de impresión gestiona la cola aunque ninguna aplicación de impresión siga abierta. Su configuración puede indicar si se inicia automáticamente al arrancar el sistema."
+    },
+    {
+      "numeroOriginal": 39,
+      "id": 39,
+      "pregunta": "Un sistema fuertemente acoplado...",
+      "opciones": [
+        "A. Existe una memoria compartida para todos los procesadores.",
+        "B. Existe una memoria para cada procesador, pero están conectadas entre ellas.",
+        "C. Existe una memoria para cada procesador, pero son independientes entre ellas.",
+        "D. B y C son correctas."
+      ],
+      "respuesta_correcta": "A. Existe una memoria compartida para todos los procesadores.",
+      "explicacion": "En un sistema multiprocesador fuertemente acoplado, los procesadores acceden a una memoria común. Por ejemplo, pueden coordinarse mediante estructuras de datos compartidas. En un sistema débilmente acoplado, los nodos suelen tener memorias separadas y se comunican mediante mensajes."
+    },
+    {
+      "numeroOriginal": 40,
+      "id": 40,
+      "pregunta": "Una clase se considera de tipo thread-safe cuando...",
+      "opciones": [
+        "A. Siempre.",
+        "B. Nunca.",
+        "C. No existen mecanismos de sincronización para el uso concurrente de objetos.",
+        "D. Existen mecanismos de sincronización para el uso concurrente de objetos implementados en los métodos de la clase."
+      ],
+      "respuesta_correcta": "D. Existen mecanismos de sincronización para el uso concurrente de objetos implementados en los métodos de la clase.",
+      "explicacion": "Una clase es segura para hilos si sus objetos conservan su comportamiento correcto con accesos concurrentes. Por ejemplo, sincronizar una actualización evita que dos hilos pierdan uno de los incrementos de un contador. La sincronización es una forma de conseguirlo. Los objetos inmutables ofrecen otra vía."
+    }
+  ]
+}

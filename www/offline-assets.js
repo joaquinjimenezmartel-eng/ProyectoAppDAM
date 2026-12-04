@@ -1,10 +1,11 @@
 // Generado por scripts/build-offline.js
-self.OFFLINE_VERSION = "c7c64ab71982fbf7";
+self.OFFLINE_VERSION = "f702f4244ef2f844";
 self.OFFLINE_ASSETS = [
   "asignaturas.js",
   "images/lenguaje-marcas/pregunta35.png",
   "images/programacion/pregunta87.png",
   "images/programacion/pregunta88.png",
+  "images/servicios-procesos/pregunta19.png",
   "images/servicios-procesos/pregunta81.png",
   "index.html",
   "manifest.webmanifest",

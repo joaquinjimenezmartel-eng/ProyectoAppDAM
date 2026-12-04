@@ -30,7 +30,7 @@ Reglas confirmadas por el propietario el 7 de septiembre de 2026. Leer antes de 
 ## Selección real de preguntas
 
 - Examen: `iniciarTest` selecciona todos los IDs disponibles entre 1 y 40, inclusive. Añade hasta la cantidad de extras configurada desde los IDs > 40; con cero extras solo utiliza el bloque base.
-- En las asignaturas sin política adicional, el motor conserva su excepción de usar apoyo si no existe base. En multimediaMoviles, por petición expresa, `requiereBloqueExamenCompleto: true` impide abrir, iniciar o reanudar un examen hasta disponer de todos los IDs 1–40. No cambia el comportamiento de las seis asignaturas anteriores.
+- En las asignaturas sin política adicional, el motor conserva su excepción de usar apoyo si no existe base. Para las cinco asignaturas nuevas, `requiereBloqueExamenCompleto: true` exige los IDs 1–40 para abrir, iniciar o reanudar un examen. Multimedia y Servicios y Procesos ya disponen de ese bloque.
 - Estudio sin rango: comparte la selección base + extras del motor.
 - Estudio con rango: trabaja con posiciones de la lista ordenada, no necesariamente con IDs. Actualmente, si está activada la mezcla, toma esa cantidad de preguntas aleatorias de toda la asignatura. No confundir este comportamiento con la regla de IDs del examen.
 - Repaso inteligente: selecciona hasta 20 preguntas ya practicadas cuyo repaso corresponde, usando el historial. No está restringido al bloque del examen final.
@@ -40,7 +40,7 @@ Reglas confirmadas por el propietario el 7 de septiembre de 2026. Leer antes de 
 
 1. Identificar asignatura, nombre del test, material fuente y si pertenece a examen final o apoyo. Si no está claro, preguntar antes de asignar IDs definitivos. No asumir que los primeros 40 elementos de cualquier archivo nuevo pertenecen al examen final.
 2. Transcribir fielmente enunciados, todas las opciones, solución e imágenes necesarias. Conservar la numeración original del test por separado del ID de la app.
-3. Crear un JSON independiente en `contenido/tests/<asignatura>/<test>.json`. Para multimediaMoviles, `npm run build:content` genera exclusivamente su archivo JavaScript desde los JSON. La app sigue cargando JavaScript, sin depender de peticiones JSON adicionales.
+3. Crear un JSON independiente en `contenido/tests/<asignatura>/<test>.json`. `npm run build:content` genera los bancos JavaScript de las cinco asignaturas nuevas desde sus JSON. La app carga los archivos JavaScript generados.
 4. Usar una estructura con `version`, `asignaturaId`, `testId`, `fuente`, `tipo` (`examen-final` o `apoyo`) y `preguntas`. Cada pregunta debe registrar `numeroOriginal`, `id`, `pregunta`, `opciones`, `respuesta_correcta`, `explicacion` e `imagen` si corresponde. No duplicar la solución también como índice en el JSON salvo necesidad: evitar dos fuentes de verdad.
 5. Para apoyo de una asignatura existente, asignar nuevos IDs libres superiores a 40 sin tocar los existentes. Para examen final, comprobar primero los IDs 1–40 ocupados: no reemplazar un bloque existente ni desplazar preguntas automáticamente; consultar cómo incorporar el nuevo material si hay conflicto.
 6. Redactar una explicación pertinente por pregunta: concepto, motivo de la solución y ejemplo o contraste cuando ayude. Mantener el texto dirigido al estudiante; una repetición de enunciado no autoriza alterar las opciones o la solución.
@@ -402,3 +402,17 @@ Reglas confirmadas por el propietario el 7 de septiembre de 2026. Leer antes de 
 - Cada pregunta incorpora una explicación didáctica sobre motores de juego, UX, animación 3D, bounding boxes, AnimationDrawable, sombreado, OpenGL, calidad gráfica, revelado circular y SurfaceView. El resumen se amplía de U1–U11 a U1–U12.
 - El bloque de examen final continúa pendiente. Los IDs 1–40 permanecen libres y el modo examen sigue desactivado hasta que se incorporen completos.
 - Las 1170 preguntas existentes antes de esta U12 quedan protegidas por una huella específica en `scripts/test-new-subject.js`.
+
+## Incorporación del 4 de diciembre de 2026 — Examen final de Multimedia
+
+- El examen final de Programación multimedia y dispositivos móviles se incorpora en `contenido/tests/multimediaMoviles/examen-final.json`. Las preguntas 1–40 ocupan esos mismos IDs en el banco.
+- Se conservan los enunciados, el orden de las opciones y las soluciones explícitas. La pregunta 12 conserva la opción D y su explicación aclara el comportamiento de `android:orientation` en un `LinearLayout`.
+- Multimedia tiene 160 preguntas. El modo examen usa las 40 del bloque final y añade preguntas de apoyo cuando se solicitan extras. Las 120 preguntas de apoyo mantienen sus IDs 41–160.
+- Las pruebas verifican la clave de las 40 preguntas del examen y comparan la huella de las 1180 preguntas previas a su incorporación.
+
+## Incorporación del 4 de diciembre de 2026 — Examen final de Servicios y Procesos
+
+- El examen final de Programación de servicios y procesos se incorpora en `contenido/tests/serviciosProcesos/examen-final.json`. Las preguntas 1–40 ocupan esos mismos IDs.
+- La pregunta 4 conserva D, la solución explícita de la revisión. La pregunta 19 incluye su imagen original en `www/images/servicios-procesos/pregunta19.png`.
+- La asignatura tiene 90 preguntas. El examen se inicia con las 40 del bloque final y admite extras del bloque de apoyo. Las 50 preguntas de apoyo mantienen sus IDs 41–90.
+- Las pruebas verifican la clave, la disponibilidad de la imagen sin conexión y la huella de las 1220 preguntas previas a esta incorporación.
