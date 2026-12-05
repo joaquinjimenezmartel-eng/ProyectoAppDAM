@@ -94,7 +94,7 @@
         "D. Res_users"
       ],
       "respuesta_correcta": "B. Res_partner",
-      "explicacion": "Odoo agrupa personas y organizaciones en el modelo res.partner, que sirve para representar contactos, clientes y proveedores. Al convertir el nombre del modelo en una tabla de PostgreSQL, el punto se sustituye por un guion bajo: res.partner pasa a res_partner."
+      "explicacion": "En Odoo, res.partner representa personas y organizaciones, como contactos, clientes y proveedores. Su tabla es res_partner. Las credenciales y los datos de inicio de sesión pertenecen a res.users, que se vincula con el contacto correspondiente. Cuenta de usuario y contacto cumplen funciones distintas."
     },
     {
       "numeroOriginal": 3,
@@ -146,7 +146,7 @@
         "D. Ninguna"
       ],
       "respuesta_correcta": "C. Un lenguaje de descripción de datos como XML.",
-      "explicacion": "Las vistas de Odoo se definen mediante estructuras XML que describen los componentes y campos que aparecerán en pantalla. XML no consulta la base de datos como SQL: organiza y declara la estructura de la interfaz que Odoo debe representar."
+      "explicacion": "Las vistas de Odoo se describen en XML. Por ejemplo, una vista de formulario puede incluir el campo name y agruparlo con otros bajo una sección. Esa definición organiza la presentación; el modelo y su ORM se encargan de recuperar o guardar los datos."
     },
     {
       "numeroOriginal": 7,
@@ -159,7 +159,7 @@
         "D. account.invoice"
       ],
       "respuesta_correcta": "B. res.grupos",
-      "explicacion": "Los nombres técnicos de los modelos siguen identificadores concretos y no se traducen libremente. El modelo de grupos de usuarios se denomina res.groups, en inglés y en plural; por eso res.grupos no identifica ese objeto de Odoo."
+      "explicacion": "Los nombres técnicos de Odoo son identificadores que deben usarse tal cual. Por ejemplo, los grupos de acceso se representan con res.groups. Si escribes res.grupos en una referencia, el sistema no encuentra el modelo, aunque la interfaz muestre nombres en español."
     },
     {
       "numeroOriginal": 8,

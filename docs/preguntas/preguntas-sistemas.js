@@ -163,7 +163,7 @@ const preguntasSistemas = [
     "De Linux únicamente"
   ],
   correcta: 0,
-  explicacion: "Se usa casi siempre para los pendrives o tarjetas de memoria (extraíbles). Es un idioma que entienden casi todos los aparatos para que puedas sacar tus fotos y llevarlas a otra tele o PC."},
+  explicacion: "exFAT se usa a menudo en unidades extraíbles, como tarjetas SDXC y memorias USB. Por ejemplo, permite mover un vídeo de más de 4 GB entre equipos compatibles. FAT32, en cambio, limita el tamaño de cada archivo a menos de 4 GiB."},
 
 { id: 16,
   pregunta: "FTP hace referencia a…",
@@ -251,7 +251,7 @@ const preguntasSistemas = [
     "Cableadas e inalámbricas"
   ],
   correcta: 3,
-  explicacion: "Es la pieza que permite al ordenador hablar con internet. Puede hacerlo por un cable que enchufas (Ethernet) o hablando por el aire con ondas invisibles (Wi-Fi inalámbrico)."},
+  explicacion: "Una interfaz de red conecta el equipo a una red local. Una interfaz Ethernet intercambia datos mediante un cable y una Wi-Fi mediante radio. Ambas pueden dar acceso a Internet si la red ofrece esa salida, y también funcionan para comunicar equipos dentro de la propia red."},
 
 { id: 24,
   pregunta: "Los permisos 0666 y 0777 son:",
@@ -262,7 +262,7 @@ const preguntasSistemas = [
     "Los permisos no otorgables y por defecto de un directorio y un archivo respectivamente"
   ],
   correcta: 0,
-  explicacion: "Es el traje que traen al nacer. Por defecto en Linux, antes de ponerles ninguna regla restrictiva, un archivo normal nace con 666 (todos pueden leer/escribir) y una carpeta con 777 (todos pueden entrar)."},
+  explicacion: "0666 es el modo inicial habitual solicitado al crear un archivo normal y 0777 el de un directorio. La máscara umask retira permisos. Por ejemplo, con umask 022 suelen quedar 0644 en el archivo y 0755 en el directorio. El modo inicial y el efectivo son conceptos distintos."},
 
 { id: 25,
   pregunta: "Los sistemas operativos distribuidos son una clasificación de un sistema operativo que responde a:",
@@ -295,7 +295,7 @@ const preguntasSistemas = [
     "Aviat Design"
   ],
   correcta: 0,
-  explicacion: "Son las distintas ediciones o 'niveles' que vende la marca VMware para crear máquinas virtuales. Tienen una gratis (Player), una para profesionales (Pro) y una para Mac (Fusion)."},
+  explicacion: "Workstation Pro y Player pertenecen a la línea Workstation para equipos Windows o Linux. Fusion es el producto correspondiente para Mac dentro de la familia de virtualización de VMware. Las tres denominaciones son de VMware, aunque Fusion no es una edición de Workstation."},
 
 { id: 28,
   pregunta: "Puede que sea importante realizar esta acción antes de instalar un sistema operativo:",
@@ -328,7 +328,7 @@ const preguntasSistemas = [
     "Una BIOS no puede emitir señales mediante LEDs"
   ],
   correcta: 1,
-  explicacion: "Es puro sentido común: si la placa base te enciende una lucecita (LED) para avisarte de que algo se ha roto, lo estás viendo con los ojos, así que es una alerta visual."},
+  explicacion: "Un LED comunica el aviso mediante luz, así que es una señal visual. En algunas placas, varios LED distinguen fallos de memoria, procesador o arranque. Un pitido, en cambio, es una señal acústica, y el significado de ambos tipos depende del modelo de placa."},
 
 { id: 31,
   pregunta: "Un algoritmo simétrico es:",
@@ -350,7 +350,7 @@ const preguntasSistemas = [
     "Linux"
   ],
   correcta: 2,
-  explicacion: "Poner nombres raros es mala idea. Un buen nombre te debe decir rápido qué hay dentro del ordenador virtual (Windows 10) y para qué sirve (Cliente), así no te confundes."},
+  explicacion: "«Windows 10 – Cliente» identifica el sistema instalado y la función de la máquina virtual. En un laboratorio con varias máquinas, esos dos datos ayudan a distinguirla de «Windows Server – Controlador de dominio» sin tener que iniciar ninguna."},
 
 { id: 33,
   pregunta: "Un hardware está formado, entre otros componentes, por:",
@@ -372,7 +372,7 @@ const preguntasSistemas = [
     "Disponibilidad, escalabilidad y gestión avanzada"
   ],
   correcta: 1,
-  explicacion: "Un servidor es el trabajador estrella: tiene que estar siempre despierto (disponible), ser fácil de cuidar (mantenimiento) y poder atender a más clientes si el negocio crece (escalable)."},
+  explicacion: "La disponibilidad indica si el servicio puede utilizarse cuando se necesita. La mantenibilidad facilita reparar y actualizar el sistema. La escalabilidad permite absorber más demanda. Una web, por ejemplo, puede añadir servidores para gestionar más tráfico y actualizar uno mientras los demás siguen atendiendo peticiones."},
 
 { id: 35,
   pregunta: "Un sistema multitarea:",
@@ -405,7 +405,7 @@ const preguntasSistemas = [
     "Adaptador de pantalla"
   ],
   correcta: 1,
-  explicacion: "NIC significa 'Network Interface Card'. Es literalmente la pieza o tarjeta (el adaptador) donde conectas el cable de internet para que el ordenador tenga red."},
+  explicacion: "NIC significa Network Interface Card. Es un adaptador que conecta un equipo a una red; puede estar integrado en la placa, funcionar por USB o ser una tarjeta adicional. Una NIC Ethernet admite cable y una NIC Wi-Fi se comunica por radio."},
 
 { id: 38,
   pregunta: "Usaremos este comando para cambiar los permisos en Linux:",
@@ -416,7 +416,7 @@ const preguntasSistemas = [
     "Todas las anteriores son incorrectas"
   ],
   correcta: 0,
-  explicacion: "Viene de 'CHange MODe' (cambiar modo). Es el comando clave con el que decides si tus amigos pueden leer tu archivo, si pueden escribir en él o si no les dejas ni verlo."},
+  explicacion: "chmod cambia los permisos de un archivo o directorio en Linux. Por ejemplo, chmod u+x script.sh concede permiso de ejecución al propietario sin cambiar los del grupo ni los demás usuarios. El permiso de ejecución de un directorio permite atravesarlo."},
 
 { id: 39,
   pregunta: "Usuario que tiene el privilegio necesario para efectuar cambios en los ficheros de configuración:",
@@ -427,7 +427,7 @@ const preguntasSistemas = [
     "Usuario avanzado"
   ],
   correcta: 1,
-  explicacion: "Es el jefe absoluto del ordenador (también llamado root). Es el único que tiene la llave maestra para poder cambiar las reglas más importantes de cómo funciona el equipo."},
+  explicacion: "Modificar la configuración global suele requerir permisos administrativos. Por ejemplo, una cuenta autorizada puede ejecutar una operación concreta con sudo en Linux. Los archivos de configuración personales, en cambio, suelen poder editarlos sus propietarios sin elevar permisos."},
 
 { id: 40,
   pregunta: "Versión de Microsoft Windows para dispositivos móviles:",
@@ -438,7 +438,7 @@ const preguntasSistemas = [
     "Mobile"
   ],
   correcta: 3,
-  explicacion: "Es la versión en miniatura de Windows. 'Mobile' (Móvil) se diseñó especialmente para que funcionara en teléfonos y aparatos pequeños que te llevas en el bolsillo."},
+  explicacion: "Windows Mobile fue el nombre de una familia de sistemas de Microsoft diseñada para teléfonos y dispositivos de bolsillo. Adaptaba la interfaz y las aplicaciones a pantallas pequeñas. Windows Phone y Windows 10 Mobile fueron denominaciones de generaciones posteriores."},
 
 { id: 41,
   pregunta: "¿Cuál de los siguientes no es un riesgo laboral de un Técnico de Desarrollo de Aplicaciones?:",
@@ -657,7 +657,7 @@ const preguntasSistemas = [
     "2021."
   ],
   correcta: 1,
-  explicacion: "Fue exactamente en julio del año 2015 cuando Microsoft lanzó este famoso sistema operativo para solucionar todos los enfados que había causado la versión anterior (Windows 8)."
+  explicacion: "Microsoft lanzó Windows 10 en julio de 2015. Para situarlo en la cronología, apareció después de Windows 8.1 y antes de Windows 11. El año se refiere al lanzamiento del sistema, no a una actualización posterior."
 },
 
 {
@@ -709,7 +709,7 @@ const preguntasSistemas = [
     "Todas las anteriores son correctas."
   ],
   correcta: 0,
-  explicacion: "Es la 'caja fuerte' principal de Microsoft Windows. Aquí es donde se guardan las herramientas críticas y los códigos más importantes que hacen que tu ordenador arranque sin dar error."
+  explicacion: "System32 es un directorio de Windows que contiene bibliotecas y herramientas del sistema. La ubicación habitual es C:\\Windows\\System32, o más generalmente %SystemRoot%\\System32. La carpeta no suele estar directamente en la raíz de la unidad."
 },
 
 {
@@ -748,7 +748,7 @@ const preguntasSistemas = [
     "Todas las anteriores son incorrectas."
   ],
   correcta: 1,
-  explicacion: "Es la ventanita con forma de carpeta amarilla que usas todo el tiempo. El 'Explorador de archivos' es la manera gráfica y fácil de coger tus fotos, copiarlas y moverlas usando el ratón."
+  explicacion: "El Explorador de archivos es la herramienta gráfica de Windows para consultar y organizar unidades, carpetas y archivos. Por ejemplo, puedes abrir Documentos, crear una carpeta y mover varios archivos a ella usando cortar y pegar."
 },
 
 {
@@ -878,7 +878,7 @@ const preguntasSistemas = [
     "Todas las anteriores son incorrectas."
   ],
   correcta: 0,
-  explicacion: "Al usar la letra 'g' minúscula mientras estás creando a un nuevo usuario, le estás diciendo al ordenador a qué 'familia principal' va a pertenecer esa persona nada más nacer en el sistema."
+  explicacion: "En useradd, -g selecciona el grupo principal inicial del usuario, que debe existir. Por ejemplo, useradd -g estudiantes ana asignaría estudiantes como grupo principal. La opción -G se usa para la lista de grupos suplementarios; la mayúscula cambia el significado."
 },
 
 {
@@ -891,7 +891,7 @@ const preguntasSistemas = [
     "Los permisos no otorgables y por defecto de un directorio y un archivo respectivamente."
   ],
   correcta: 0,
-  explicacion: "Es el traje básico con el que vienen al mundo. Antes de aplicar ningún escudo de seguridad, los archivos de texto nacen siempre con el número 666 y las carpetas nacen abiertas con el 777."
+  explicacion: "0666 y 0777 son los modos iniciales habituales de archivos normales y directorios, respectivamente. Son valores anteriores a la máscara umask. Con umask 022, un archivo suele quedar en 0644 y un directorio en 0755. Así se distingue el permiso solicitado del concedido."
 },
 
 {
@@ -943,7 +943,7 @@ const preguntasSistemas = [
     "Usuario avanzado."
   ],
   correcta: 1,
-  explicacion: "Es el jefe absoluto de la máquina. Un usuario normal no puede tocar los archivos importantes del sistema para que no lo rompa; solo el Administrador (o Root) tiene la llave maestra para hacerlo."
+  explicacion: "Un administrador dispone de privilegios para modificar configuraciones que afectan al sistema o a otros usuarios. Por ejemplo, cambiar la red de todos los usuarios suele exigir elevar permisos. El propietario de un archivo puede cambiar su configuración personal si tiene permiso de escritura."
 },
 
 {
@@ -1008,7 +1008,7 @@ const preguntasSistemas = [
     "El diseño."
   ],
   correcta: 2,
-  explicacion: "Se basa puramente en los cables que usa. El cable coaxial es ese cable gordito, redondo y con un pincho en el medio que solemos enchufar detrás de la televisión. ¡Todo va por cable de cobre protegido!"
+  explicacion: "Una red coaxial se denomina así por su medio físico: un cable con un conductor central y un blindaje que lo rodea. Algunas redes Ethernet antiguas usaban coaxial. Otras usan par trenzado, fibra o radio, de modo que el tipo de cable distingue estas tecnologías."
 },
 
 {
@@ -1073,7 +1073,7 @@ const preguntasSistemas = [
     "Todas las anteriores son correctas."
   ],
   correcta: 3,
-  explicacion: "Las 'topologías' son las formas que hacen los cables cuando conectamos muchos ordenadores. Podemos ponerlos formando una Estrella, un Árbol o una Malla; todas esas existen de verdad."
+  explicacion: "Estrella, árbol y malla son topologías reales. Una estrella conecta los equipos a un punto central. Un árbol organiza conexiones en niveles. Una malla ofrece varios enlaces entre los nodos. Ninguna de esas tres opciones describe una topología inexistente."
 },
 
 {
@@ -1190,7 +1190,7 @@ const preguntasSistemas = [
     "Todas las anteriores son incorrectas."
   ],
   correcta: 2,
-  explicacion: "Teams y Skype son solo para hablar y verse por cámara, no para controlar el ordenador por dentro. Los 'Servicios de gestión' son los que sí te dejan tocar las tripas del sistema desde lejos."
+  explicacion: "Un servicio de gestión de usuarios permite administrar a distancia cuentas, grupos o permisos de un sistema con las autorizaciones adecuadas. Teams y Skype están orientados principalmente a la comunicación. Compartir la pantalla en una llamada es una función distinta de administrar cuentas."
 },
 
 {
@@ -1307,7 +1307,7 @@ const preguntasSistemas = [
     "Diferencial."
   ],
   correcta: 1,
-  explicacion: "Cuando haces copias de seguridad de tus fotos, siempre guardas más y más. Por eso la palabra 'decreciente' (ir a menos) no existe en esto. No tiene sentido hacer una copia para perder cosas."
+  explicacion: "Las copias de seguridad pueden ser completas, incrementales o diferenciales. Por ejemplo, una incremental guarda los cambios desde la copia anterior. «Decreciente» no identifica una estrategia habitual de copia. El volumen de datos de cada copia puede variar según los cambios realizados."
 },
 
 {
@@ -1320,7 +1320,7 @@ const preguntasSistemas = [
     "Todas las anteriores son incorrectas."
   ],
   correcta: 3,
-  explicacion: "Todas las palabras que ves ahí (Copyright, Copyleft, Creative Commons) son nombres de reglas legales de verdad que existen para proteger quién es el dueño de un archivo o un programa."
+  explicacion: "Copyright, copyleft y Creative Commons se usan al hablar de derechos y licencias, pero tienen funciones distintas. El copyright es el marco de derechos de autor, el copyleft es una condición de algunas licencias y Creative Commons ofrece una familia de licencias concretas."
 },
 
 {

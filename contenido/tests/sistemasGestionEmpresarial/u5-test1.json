@@ -106,7 +106,7 @@
         "D. Configuración del sistema"
       ],
       "respuesta_correcta": "C. Corrección del software.",
-      "explicacion": "Una implantación incluye configurar el sistema, migrar los datos y formar a las personas que lo utilizarán. La corrección del producto base corresponde al mantenimiento o desarrollo del software, no a una tarea ordinaria del proceso de implantación en la empresa."
+      "explicacion": "Implantar un ERP suele incluir configurarlo, migrar datos y formar a los usuarios. Por ejemplo, cargar el inventario inicial y preparar los permisos del almacén son tareas de implantación. Corregir un fallo del producto base corresponde a su mantenimiento, aunque se detecte durante el despliegue."
     },
     {
       "numeroOriginal": 3,
@@ -145,7 +145,7 @@
         "D. Las opciones anteriores son falsas"
       ],
       "respuesta_correcta": "B. Comprobar si existen disconformidades entre el ERP viejo y el nuevo",
-      "explicacion": "En una ejecución paralela, el sistema antiguo y el nuevo procesan durante un tiempo operaciones comparables. Contrastar sus resultados permite detectar diferencias, validar datos y procesos y reducir el riesgo antes de retirar definitivamente el ERP anterior."
+      "explicacion": "En una ejecución en paralelo, el ERP anterior y el nuevo procesan datos comparables durante un periodo. Por ejemplo, se pueden calcular las facturas del mismo día en ambos y comparar los totales. Si hay diferencias, se investigan antes de retirar el sistema anterior."
     },
     {
       "numeroOriginal": 6,
@@ -158,7 +158,7 @@
         "D. La organización del mismo"
       ],
       "respuesta_correcta": "A. La facilidad y satisfacción subjetiva",
-      "explicacion": "La usabilidad valora si las personas pueden aprender y utilizar el sistema con eficacia, eficiencia y satisfacción. En un ERP importa que las tareas sean comprensibles, que la interacción resulte manejable y que la experiencia percibida sea adecuada."
+      "explicacion": "La usabilidad mide si las personas completan una tarea con eficacia, esfuerzo razonable y satisfacción. Por ejemplo, se puede observar cuánto tarda un empleado en registrar una factura, cuántos errores comete y cómo valora el proceso. Así se evalúa la facilidad de uso en tareas concretas."
     },
     {
       "numeroOriginal": 7,
@@ -171,7 +171,7 @@
         "D. Todas son correctas"
       ],
       "respuesta_correcta": "D. Todas son correctas",
-      "explicacion": "Elegir una solución que no encaja, fijar objetivos poco realistas y excluir a los usuarios generan retrabajo, personalizaciones, resistencia al cambio y retrasos. Todos estos factores pueden aumentar el coste real y reducir el valor obtenido de la implantación."
+      "explicacion": "Los costes pueden crecer cuando el ERP no se ajusta al negocio, se fijan plazos poco realistas o no se escucha a los usuarios. Por ejemplo, si se descubre al final que el almacén necesita registrar lotes, es posible que haya que rehacer procesos y repetir formación y pruebas."
     },
     {
       "numeroOriginal": 8,
@@ -197,7 +197,7 @@
         "D. Todas son correctas"
       ],
       "respuesta_correcta": "D. Todas son correctas",
-      "explicacion": "El trabajo inicial de consultoría analiza la situación de la empresa, delimita el alcance funcional necesario y aporta información para seleccionar el sistema. Los tres resultados están relacionados y sirven de base para planificar la implantación."
+      "explicacion": "La consultoría inicial describe cómo trabaja la empresa, delimita qué procesos necesita cubrir y reúne criterios para seleccionar un ERP. Por ejemplo, entrevistar a compras y almacén puede revelar un problema de inventario y convertirlo en un requisito para la implantación."
     },
     {
       "numeroOriginal": 10,
@@ -210,7 +210,7 @@
         "D. Se deben tener en cuenta todos los mencionados"
       ],
       "respuesta_correcta": "D. Se deben tener en cuenta todos los mencionados",
-      "explicacion": "La elección debe valorar el esfuerzo de migración y adaptación, la información que ofrecerán los informes y las características de uso del sistema. Considerar conjuntamente estos factores permite estimar mejor el coste, la utilidad y la aceptación del ERP."
+      "explicacion": "Al elegir un ERP hay que valorar la migración, la información de sus informes y el uso diario. Por ejemplo, un sistema con buenos informes puede suponer más trabajo si exige convertir mucho inventario histórico. Comparar estos factores ayuda a estimar el coste y la utilidad reales."
     }
   ]
 }

@@ -92,7 +92,7 @@
         "D. init_.py y manifest_.py"
       ],
       "respuesta_correcta": "C. __init__.py y __manifest__.py",
-      "explicacion": "__init__.py convierte la carpeta del módulo en un paquete Python e importa sus componentes. __manifest__.py identifica el módulo ante Odoo y declara datos como su nombre, dependencias y archivos que deben cargarse."
+      "explicacion": "__init__.py importa módulos Python del complemento, como su paquete models. __manifest__.py describe el complemento ante Odoo: declara su nombre, dependencias y archivos que se cargan. Por ejemplo, puedes importar un modelo en el primero y declarar sus vistas XML en el segundo."
     },
     {
       "numeroOriginal": 4,
@@ -105,7 +105,7 @@
         "D. Directa y jerárquica"
       ],
       "respuesta_correcta": "C. Base y de extensión",
-      "explicacion": "Una vista base proporciona la arquitectura principal que debe resolverse. Una vista de extensión hereda otra vista y aplica sobre ella modificaciones localizadas, normalmente mediante expresiones XPath, sin reemplazar toda su definición."
+      "explicacion": "Una vista primaria define la arquitectura que sirve como base. Una vista de extensión aplica cambios sobre una vista heredada, por ejemplo añadir un campo después de otro mediante XPath. Formulario, lista y Kanban son tipos de visualización, no modos de herencia."
     },
     {
       "numeroOriginal": 5,
@@ -118,7 +118,7 @@
         "D. Todas son correctas"
       ],
       "respuesta_correcta": "D. Todas son correctas",
-      "explicacion": "La estructura funcional de un módulo puede combinar modelos y lógica en Python, datos y vistas en XML y elementos configurados desde las herramientas gráficas de Odoo. Cada vía interviene en una parte distinta de la construcción o personalización del módulo."
+      "explicacion": "Un módulo puede combinar lógica y modelos en Python con vistas y datos declarados en XML. Las herramientas visuales también permiten configurar elementos de la interfaz. Por ejemplo, un campo puede definirse en Python, mostrarse en una vista XML y reordenarse con una herramienta gráfica compatible."
     },
     {
       "numeroOriginal": 6,
@@ -131,7 +131,7 @@
         "D. CVS"
       ],
       "respuesta_correcta": "C. CSV",
-      "explicacion": "Los permisos de acceso a los modelos suelen declararse en el archivo security/ir.model.access.csv. Cada fila relaciona un modelo y un grupo con los permisos de lectura, escritura, creación y eliminación que se le conceden."
+      "explicacion": "ir.model.access.csv define permisos sobre modelos. Por ejemplo, una fila puede permitir a un grupo leer y crear pedidos sin autorizarle a borrarlos. Estos permisos se aplican al modelo completo; las reglas de registro pueden limitar además qué filas puede ver cada persona."
     },
     {
       "numeroOriginal": 7,
@@ -144,7 +144,7 @@
         "D. En el directorio raíz"
       ],
       "respuesta_correcta": "B. En el directorio reports",
-      "explicacion": "La carpeta reports agrupa normalmente las plantillas y definiciones relacionadas con los informes del módulo. Separarlas de security, views y otros componentes facilita mantener una estructura clara y localizar cada tipo de recurso."
+      "explicacion": "Un módulo puede agrupar definiciones y plantillas de informes en un directorio dedicado, como reports. Por ejemplo, allí puede guardar el XML de una plantilla de factura. Odoo carga los ficheros declarados en el manifiesto, por lo que el nombre de la carpeta es una convención de organización."
     },
     {
       "numeroOriginal": 8,
@@ -157,7 +157,7 @@
         "D. Para crear módulos en Odoo"
       ],
       "respuesta_correcta": "D. Para crear módulos en Odoo",
-      "explicacion": "El subcomando scaffold genera una plantilla inicial de módulo con carpetas y archivos habituales. Sirve como punto de partida para el desarrollo y evita tener que crear manualmente toda la estructura básica."
+      "explicacion": "En Odoo, scaffold prepara la estructura inicial de un módulo. Por ejemplo, crea un manifiesto, archivos de inicialización y carpetas que puedes completar con tus propios modelos y vistas. El comando prepara el proyecto; todavía hay que implementar e instalar el módulo."
     },
     {
       "numeroOriginal": 9,
@@ -170,7 +170,7 @@
         "D. Todas las anteriores son incorrectas."
       ],
       "respuesta_correcta": "B. Se deben construir mediante métodos",
-      "explicacion": "Un campo calculado indica mediante el atributo compute el método del modelo que obtiene su valor. Ese método asigna el resultado al campo y puede declarar con depends qué otros campos deben provocar su recálculo."
+      "explicacion": "Un campo calculado usa compute para señalar el método que lo calcula. Por ejemplo, el importe de una línea puede obtenerse multiplicando cantidad por precio. El método asigna el resultado y @api.depends puede indicar que se vuelva a calcular cuando cambien esos datos."
     },
     {
       "numeroOriginal": 10,
@@ -183,7 +183,7 @@
         "D. ir_ui_view"
       ],
       "respuesta_correcta": "B. ir.ui.view",
-      "explicacion": "Las definiciones de vista se almacenan como registros del modelo ir.ui.view. Cada registro asocia una arquitectura de interfaz con un modelo y un tipo de visualización, además de gestionar aspectos como la prioridad y la herencia."
+      "explicacion": "ir.ui.view es el modelo donde Odoo registra las definiciones de vista. Por ejemplo, una vista puede definir qué campos muestra el formulario de res.partner y cómo se agrupan. Los datos del contacto pertenecen a su modelo; la vista describe cómo se presentan."
     }
   ]
 }

@@ -64,7 +64,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "A. CheckBoxPreference.",
-      "explicacion": "CheckBoxPreference almacena un valor booleano, por lo que representa dos estados: marcado o desmarcado. EditTextPreference guarda texto y ListPreference permite escoger un valor de una lista."
+      "explicacion": "CheckBoxPreference guarda un valor booleano. Por ejemplo, una casilla «Reproducir sonido» deja la opción activada o desactivada. EditTextPreference almacena texto y ListPreference guarda una de varias opciones, como el idioma elegido."
     },
     {
       "numeroOriginal": 3,
@@ -116,7 +116,7 @@
         "D. Notificación."
       ],
       "respuesta_correcta": "B. Toast.",
-      "explicacion": "Un Toast muestra durante un tiempo breve un mensaje informativo y desaparece automáticamente. No bloquea la pantalla ni exige que la persona pulse un botón para cerrarlo o continuar."
+      "explicacion": "Un Toast sirve para mostrar información rápida que desaparece sola. Por ejemplo, una app puede mostrar «Copia guardada» tras concluir una operación. Si la persona tiene que elegir o confirmar algo, se necesita un control interactivo, como un diálogo o una Snackbar con acción."
     },
     {
       "numeroOriginal": 7,
@@ -155,7 +155,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "B. Toast.",
-      "explicacion": "Los Toast son avisos breves que aparecen sobre la interfaz durante un periodo limitado y se ocultan sin intervención. Son adecuados para confirmar de forma discreta una acción que acaba de realizarse."
+      "explicacion": "Un Toast muestra un aviso breve que se oculta automáticamente. Por ejemplo, puede confirmar «Archivo guardado» al finalizar una operación. Un diálogo permite pedir confirmación y normalmente espera una respuesta; un Toast informa y deja seguir usando la pantalla."
     },
     {
       "numeroOriginal": 10,

@@ -850,7 +850,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "C. GridLayout.",
-    "explicacion": "En un GridLayout, layout_rowSpan indica cuántas filas ocupa un elemento hijo. Si su valor es mayor que uno, el elemento se extiende verticalmente por varias celdas de la cuadrícula."
+    "explicacion": "En un GridLayout, android:layout_rowSpan indica cuántas filas consecutivas abarca una vista. Por ejemplo, una imagen con rowSpan de 2 puede ocupar el espacio de dos filas de la misma columna. layout_columnSpan hace lo equivalente a lo ancho."
   },
   {
     "id": 72,
@@ -874,7 +874,7 @@ const preguntasMultimediaMoviles = [
       "D. Todas las anteriores son correctas."
     ],
     "respuesta_correcta": "B. Alineación con respecto al control.",
-    "explicacion": "En un RelativeLayout, layout_alignTop alinea el borde superior de una vista con el borde superior de otra vista identificada como referencia. Por tanto, expresa una regla de alineación respecto a otro control."
+    "explicacion": "En RelativeLayout, layout_alignTop coloca el borde superior de una vista a la misma altura que el de otra. Por ejemplo, puede alinear el inicio de dos botones de diferente altura. Para alinearlo con la parte superior del contenedor existe layout_alignParentTop."
   },
   {
     "id": 74,
@@ -886,7 +886,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "C. TableLayout.",
-    "explicacion": "Dentro de una tabla, layout_span permite que una celda de un TableRow ocupe varias columnas consecutivas. Se utiliza en la estructura formada por TableLayout y sus filas."
+    "explicacion": "En una tabla Android, layout_span se aplica a una vista hija de TableRow. Por ejemplo, ponerlo a 2 hace que una celda se extienda sobre dos columnas consecutivas. TableLayout organiza el conjunto de filas y TableRow determina la posición de cada celda."
   },
   {
     "id": 75,
@@ -994,7 +994,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "B. Spinner.",
-    "explicacion": "Spinner presenta una lista desplegable y permite escoger uno de sus elementos. Su función es equivalente a la de un ComboBox de selección en otros entornos de programación."
+    "explicacion": "Spinner muestra una selección y despliega una lista de alternativas. Por ejemplo, una app puede usarlo para escoger un país y mostrar luego el país elegido. Se parece a un ComboBox de selección, aunque un ComboBox editable puede permitir escribir una opción nueva."
   },
   {
     "id": 84,
@@ -1006,7 +1006,7 @@ const preguntasMultimediaMoviles = [
       "D. Todas las anteriores son correctas."
     ],
     "respuesta_correcta": "D. Todas las anteriores son correctas.",
-    "explicacion": "Un TextView hereda las capacidades de animación de View. Por eso puede desplazarse mediante una traslación, girar con una rotación o aparecer gradualmente modificando su transparencia."
+    "explicacion": "Un TextView puede animarse porque hereda de View. Por ejemplo, después de mostrar un título se puede deslizarlo con una traslación, girarlo con una rotación o hacer que aparezca variando su opacidad. Estas operaciones afectan a cómo se dibuja la vista."
   },
   {
     "id": 85,
@@ -1018,7 +1018,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores es correcta."
     ],
     "respuesta_correcta": "B. ARGB.",
-    "explicacion": "ARGB expresa un color mediante cuatro componentes: alfa, rojo, verde y azul. El primer valor controla la opacidad y los tres siguientes determinan el color; cada componente suele utilizar un valor entre 0 y 255."
+    "explicacion": "ARGB ordena los canales alfa, rojo, verde y azul. En el ejemplo, el alfa 255 significa que el color es opaco, y 120, 0 y 250 son sus componentes de color. Si se reduce el alfa, el mismo color deja ver más del fondo."
   },
   {
     "id": 86,
@@ -1090,7 +1090,7 @@ const preguntasMultimediaMoviles = [
       "D. Definir el posicionamiento del contenido en cada celda."
     ],
     "respuesta_correcta": "D. Definir el posicionamiento del contenido en cada celda.",
-    "explicacion": "En un GridView, android:gravity establece cómo se alinea horizontalmente el contenido dentro de las celdas. No determina el número de columnas, su extensión ni la separación vertical entre las filas."
+    "explicacion": "android:gravity indica cómo se coloca el elemento en el espacio de su celda. Por ejemplo, center centra un elemento más estrecho que su celda. stretchMode decide cómo repartir el ancho sobrante y verticalSpacing controla la separación entre filas."
   },
   {
     "id": 92,
@@ -1102,7 +1102,7 @@ const preguntasMultimediaMoviles = [
       "D. Definir el posicionamiento del contenido en cada celda."
     ],
     "respuesta_correcta": "B. Definir el modo en que se extenderán las columnas.",
-    "explicacion": "android:stretchMode controla cómo se aprovecha el espacio horizontal sobrante de un GridView. Puede estirar el ancho de las columnas o el espacio entre ellas, o desactivar esa extensión."
+    "explicacion": "android:stretchMode decide qué hacer con el espacio horizontal que sobra en GridView. Por ejemplo, columnWidth puede ensanchar las columnas para aprovechar el ancho disponible. Otros modos reparten ese espacio entre columnas o conservan el tamaño y la separación."
   },
   {
     "id": 93,
@@ -1138,7 +1138,7 @@ const preguntasMultimediaMoviles = [
       "D. android:headerDividerEnabled."
     ],
     "respuesta_correcta": "B. android:dividerHeight.",
-    "explicacion": "android:dividerHeight establece la altura del separador que aparece entre los elementos de un ListView. Si no se indica, el sistema puede utilizar la altura intrínseca del drawable configurado como divisor."
+    "explicacion": "android:dividerHeight fija el grosor vertical del separador entre filas de ListView. Por ejemplo, puede fijarse a 2dp para distinguir cada elemento. El atributo divider elige el recurso gráfico de la línea; si no se fija la altura, se puede usar la que aporta ese recurso."
   },
   {
     "id": 96,
@@ -1150,7 +1150,7 @@ const preguntasMultimediaMoviles = [
       "D. ScrapViews."
     ],
     "respuesta_correcta": "B. Action Bar.",
-    "explicacion": "La Action Bar presenta acciones y opciones de navegación en la parte superior de la interfaz. Puede mostrar botones para las acciones más importantes y enviar las restantes al menú de desbordamiento."
+    "explicacion": "La Action Bar es la barra superior donde una pantalla puede mostrar el título, la navegación y acciones como «Buscar». Las acciones que no caben pueden agruparse en un menú de desbordamiento. La barra organiza el acceso al menú y también cumple otras funciones."
   },
   {
     "id": 97,
@@ -1162,7 +1162,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguno de los anteriores."
     ],
     "respuesta_correcta": "B. SubMenú.",
-    "explicacion": "Un SubMenú agrupa opciones relacionadas dentro de un elemento de otro menú. Esta organización permite presentar muchas acciones sin llenar de elementos el nivel principal."
+    "explicacion": "Un submenú agrupa acciones dentro de una opción del menú principal. Por ejemplo, «Ordenar por» puede abrir un grupo con «Nombre» y «Fecha». Así se pueden añadir alternativas relacionadas sin ponerlas todas en el primer nivel."
   },
   {
     "id": 98,
@@ -1174,7 +1174,7 @@ const preguntasMultimediaMoviles = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "C. La fuente de datos y la vista adaptada.",
-    "explicacion": "Un Adapter actúa como puente entre los datos y un AdapterView, como ListView o GridView. Obtiene cada elemento de la fuente de datos y crea o reutiliza la vista necesaria para representarlo en pantalla."
+    "explicacion": "Un Adapter recibe datos y los presenta en un componente como ListView. Por ejemplo, para una lista de contactos toma cada nombre y lo coloca en la vista correspondiente. Puede rellenar de nuevo una vista de fila ya existente para evitar crear otra al desplazar la lista."
   },
   {
     "id": 99,
@@ -1222,7 +1222,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "A. CheckBoxPreference.",
-    "explicacion": "CheckBoxPreference almacena un valor booleano, por lo que representa dos estados: marcado o desmarcado. EditTextPreference guarda texto y ListPreference permite escoger un valor de una lista."
+    "explicacion": "CheckBoxPreference guarda un valor booleano. Por ejemplo, una casilla «Reproducir sonido» deja la opción activada o desactivada. EditTextPreference almacena texto y ListPreference guarda una de varias opciones, como el idioma elegido."
   },
   {
     "id": 103,
@@ -1270,7 +1270,7 @@ const preguntasMultimediaMoviles = [
       "D. Notificación."
     ],
     "respuesta_correcta": "B. Toast.",
-    "explicacion": "Un Toast muestra durante un tiempo breve un mensaje informativo y desaparece automáticamente. No bloquea la pantalla ni exige que la persona pulse un botón para cerrarlo o continuar."
+    "explicacion": "Un Toast sirve para mostrar información rápida que desaparece sola. Por ejemplo, una app puede mostrar «Copia guardada» tras concluir una operación. Si la persona tiene que elegir o confirmar algo, se necesita un control interactivo, como un diálogo o una Snackbar con acción."
   },
   {
     "id": 107,
@@ -1306,7 +1306,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "B. Toast.",
-    "explicacion": "Los Toast son avisos breves que aparecen sobre la interfaz durante un periodo limitado y se ocultan sin intervención. Son adecuados para confirmar de forma discreta una acción que acaba de realizarse."
+    "explicacion": "Un Toast muestra un aviso breve que se oculta automáticamente. Por ejemplo, puede confirmar «Archivo guardado» al finalizar una operación. Un diálogo permite pedir confirmación y normalmente espera una respuesta; un Toast informa y deja seguir usando la pantalla."
   },
   {
     "id": 110,
@@ -1330,7 +1330,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "B. El radio de la esquina de la card.",
-    "explicacion": "El atributo cardCornerRadius establece el radio de las esquinas de un CardView. Cuanto mayor sea su valor, más redondeadas se mostrarán; el color de fondo y la elevación se configuran con atributos diferentes."
+    "explicacion": "cardCornerRadius define el radio de las esquinas de una CardView. Por ejemplo, un radio de 16dp redondea más la tarjeta que uno de 4dp. Si quieres cambiar la sombra que proyecta la tarjeta, la propiedad que interviene es la elevación."
   },
   {
     "id": 112,
@@ -1366,7 +1366,7 @@ const preguntasMultimediaMoviles = [
       "D. 5."
     ],
     "respuesta_correcta": "B. 3.",
-    "explicacion": "FloatingActionButton admite tres modos de tamaño predefinidos: normal, mini y automático. El modo automático elige entre los otros tamaños en función del espacio disponible en la pantalla."
+    "explicacion": "FloatingActionButton ofrece los tamaños normal, mini y automático. Por ejemplo, mini permite que una acción destacada ocupe menos espacio. Auto selecciona uno de los tamaños según las dimensiones de pantalla. Estos valores configuran el tamaño, no el icono ni la acción."
   },
   {
     "id": 115,
@@ -1378,7 +1378,7 @@ const preguntasMultimediaMoviles = [
       "D. Scrapped."
     ],
     "respuesta_correcta": "B. Palette.",
-    "explicacion": "La biblioteca Palette analiza una imagen y obtiene muestras de sus colores más representativos. Puede proporcionar tonos vibrantes, apagados, claros u oscuros para adaptar la interfaz al contenido visual."
+    "explicacion": "Palette analiza un mapa de bits y devuelve muestras de color representativas. Por ejemplo, una galería puede elegir un color tomado de una foto para resaltar el título. Antes de usarlo con texto, conviene comprobar que se lea con suficiente contraste."
   },
   {
     "id": 116,
@@ -1402,7 +1402,7 @@ const preguntasMultimediaMoviles = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "A. Snackbar.",
-    "explicacion": "Snackbar presenta un mensaje breve y temporal, normalmente en la parte inferior de la pantalla. Se parece a un Toast, pero puede incluir una acción para que la persona responda directamente al aviso."
+    "explicacion": "Snackbar presenta un aviso breve, normalmente en el borde inferior de la interfaz. Por ejemplo, después de eliminar un archivo puede mostrar «Archivo eliminado» y ofrecer «Deshacer». Un Toast se limita a comunicar el aviso y desaparece sin un botón asociado."
   },
   {
     "id": 118,
@@ -1618,7 +1618,7 @@ const preguntasMultimediaMoviles = [
       "D. La variante HTTPS encripta la información para que esta no sea interceptada."
     ],
     "respuesta_correcta": "D. La variante HTTPS encripta la información para que esta no sea interceptada.",
-    "explicacion": "HTTPS protege la comunicación HTTP mediante TLS. La información viaja cifrada entre el cliente y el servidor, lo que dificulta que un tercero pueda leerla o modificarla durante el transporte."
+    "explicacion": "HTTPS protege los datos de HTTP durante el tránsito mediante TLS. Por ejemplo, un intermediario de red no debería poder leer el contenido enviado en una conexión correctamente establecida. Además del cifrado, TLS comprueba la integridad y normalmente autentica al servidor."
   },
   {
     "id": 136,
@@ -1834,7 +1834,7 @@ const preguntasMultimediaMoviles = [
       "D. El eje Z"
     ],
     "respuesta_correcta": "D. El eje Z",
-    "explicacion": "Una escena 2D utiliza los ejes X e Y para representar anchura y altura. Una escena 3D añade el eje Z, que representa la profundidad y permite mover objetos hacia delante o hacia atrás respecto a la cámara."
+    "explicacion": "En dos dimensiones, X e Y permiten mover un objeto horizontal o verticalmente. En tres dimensiones, Z añade una dirección de profundidad. Por ejemplo, un objeto puede acercarse a la cámara sin desplazarse hacia un borde de la pantalla."
   },
   {
     "id": 154,
@@ -1882,7 +1882,7 @@ const preguntasMultimediaMoviles = [
       "D. GL_PRINT_STRIP"
     ],
     "respuesta_correcta": "A. GL_LINE_LOOP",
-    "explicacion": "GL_LINE_LOOP interpreta los vértices como una línea continua y añade un último segmento que conecta el vértice final con el primero. Las otras constantes mostradas no son modos de trazado válidos de OpenGL."
+    "explicacion": "GL_LINE_LOOP dibuja segmentos entre vértices consecutivos y cierra la figura uniendo el último con el primero. Con cuatro vértices colocados en los vértices de un rectángulo, dibuja el contorno completo. GL_LINE_STRIP dejaría sin añadir el segmento de cierre."
   },
   {
     "id": 158,

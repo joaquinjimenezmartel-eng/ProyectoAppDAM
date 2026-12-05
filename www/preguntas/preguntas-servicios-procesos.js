@@ -46,7 +46,7 @@ const preguntasServiciosProcesos = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "D. Todas las anteriores son incorrectas.",
-    "explicacion": "El campo de longitud de UDP tiene 16 bits, por lo que su mayor valor ordinario es 65.535 bytes, incluidos los 8 de cabecera UDP. Con IPv4 y una cabecera IP de 20 bytes, la carga útil máxima es de 65.507 bytes: 65.535 − 20 − 8. Ninguna de las cifras ofrecidas coincide."
+    "explicacion": "El campo de longitud de UDP tiene 16 bits y puede expresar como máximo 65.535 bytes, incluidos los 8 bytes de su cabecera. Si el datagrama viaja por IPv4, también hay que reservar al menos 20 bytes para la cabecera IP. Quedan como máximo 65.507 bytes de datos de aplicación."
   },
   {
     "id": 5,
@@ -359,7 +359,7 @@ const preguntasServiciosProcesos = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "A. Digital signature algotihm",
-    "explicacion": "DSA se escribe `Digital Signature Algorithm`. Es un algoritmo de firma asimétrica: el titular firma con su clave privada y quien recibe el mensaje puede comprobar la firma con la clave pública. Sirve para verificar el origen y detectar cambios en el mensaje."
+    "explicacion": "DSA significa Digital Signature Algorithm. Es un algoritmo asimétrico de firma. La clave privada se usa para firmar y la clave pública permite verificar la firma. Por ejemplo, si cambia el contenido de un documento firmado, la verificación de la firma original ya no coincide."
   },
   {
     "id": 31,
@@ -731,7 +731,7 @@ const preguntasServiciosProcesos = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "C. 2^16",
-    "explicacion": "La cabecera UDP reserva 16 bits para indicar la longitud total del datagrama, incluida su propia cabecera. Por eso el test expresa el límite con 2^16; el mayor valor que puede codificarse en esos 16 bits es 65.535 bytes. En la práctica, el tamaño útil de los datos es menor porque hay que descontar las cabeceras y pueden existir límites adicionales en la red."
+    "explicacion": "Un campo de 16 bits tiene 2¹⁶ valores posibles, de 0 a 65.535. En UDP esa longitud incluye la cabecera. Si se usa IPv4 con una cabecera IP de 20 bytes, se descuentan también esos 20 bytes y los 8 bytes de UDP, por lo que la carga útil máxima es de 65.507 bytes."
   },
   {
     "id": 62,
@@ -803,7 +803,7 @@ const preguntasServiciosProcesos = [
       "D. Todas son incorrectas"
     ],
     "respuesta_correcta": "B. Se reciben normalmente en un puerto del sistema o registrado en el servidor",
-    "explicacion": "Un servidor suele escuchar en un puerto asociado a su servicio, dentro del rango de puertos del sistema o de puertos registrados. El cliente inicia la conexión desde un puerto efímero asignado temporalmente por su sistema operativo, no normalmente desde un puerto del sistema. La combinación de direcciones IP y puertos permite distinguir cada conexión TCP."
+    "explicacion": "El servidor espera conexiones TCP en el puerto asignado al servicio. Por ejemplo, un servidor HTTPS suele escuchar en el 443. El cliente normalmente recibe un puerto temporal, llamado efímero. Esos puertos, junto con las direcciones IP, distinguen las conexiones."
   },
   {
     "id": 68,
@@ -887,7 +887,7 @@ const preguntasServiciosProcesos = [
       "D. Un protocolo de transporte seguro"
     ],
     "respuesta_correcta": "C. Un protocolo del nivel de aplicación para la encriptación de los datos",
-    "explicacion": "TLS protege los datos intercambiados por las aplicaciones mediante cifrado, autenticación e integridad. Habitualmente se sitúa sobre TCP y por debajo del protocolo de aplicación, permitiendo versiones seguras como HTTPS, SMTPS o IMAPS. SSL es su antecesor y ya no debe utilizarse en sistemas actuales."
+    "explicacion": "TLS añade cifrado, autenticación e integridad a una comunicación. Se sitúa entre un protocolo como HTTP y un transporte fiable, normalmente TCP. Por ejemplo, HTTPS es HTTP protegido por TLS. SSL fue su antecesor; para proteger datagramas UDP existe DTLS."
   },
   {
     "id": 75,
@@ -911,7 +911,7 @@ const preguntasServiciosProcesos = [
       "D. Ninguna es correcta"
     ],
     "respuesta_correcta": "D. Ninguna es correcta",
-    "explicacion": "POP3 permite que un cliente acceda a un buzón y descargue sus mensajes. No incorpora por definición filtros antispam, no se encarga de transferir correo entre servidores —función propia de SMTP— y tampoco ofrece la gestión de varias carpetas remotas característica de IMAP."
+    "explicacion": "POP3 permite recuperar mensajes de un buzón desde un cliente. Por ejemplo, una aplicación puede descargar correos para leerlos localmente. SMTP sirve para enviar y transferir mensajes, mientras que IMAP permite gestionar carpetas del buzón en el servidor."
   },
   {
     "id": 77,
@@ -947,7 +947,7 @@ const preguntasServiciosProcesos = [
       "D. POST"
     ],
     "respuesta_correcta": "A. URL",
-    "explicacion": "La clase java.net.URL representa una dirección de un recurso y permite abrir una conexión con él mediante openConnection() o acceder a su contenido. GET y POST son métodos de HTTP, no clases de Java, y URL_class no es una clase estándar."
+    "explicacion": "java.net.URL representa la dirección de un recurso. En código Java que utiliza esta API, openConnection() prepara la conexión con ese recurso. GET y POST describen qué operación HTTP se solicita, por lo que cumplen una función distinta de identificar su dirección."
   },
   {
     "id": 80,
@@ -971,7 +971,7 @@ const preguntasServiciosProcesos = [
       "D. Una clave privada"
     ],
     "respuesta_correcta": "D. Una clave privada",
-    "explicacion": "El código inicializa un generador de claves con una fuente SecureRandom y llama a generateKey(), que devuelve un objeto SecretKey. Se genera material criptográfico secreto que debe mantenerse reservado; entre las opciones propuestas corresponde a una clave privada, aunque en criptografía simétrica se denomina con mayor precisión clave secreta.",
+    "explicacion": "generateKey() devuelve un objeto SecretKey. El nombre describe una clave secreta que se usa en criptografía simétrica, donde ambas operaciones comparten clave. En un sistema asimétrico se habla de una clave privada asociada a una pública. getFormat() consulta el formato de la clave.",
     "imagen": "images/servicios-procesos/pregunta81.png"
   },
   {
@@ -984,7 +984,7 @@ const preguntasServiciosProcesos = [
       "D. TDES"
     ],
     "respuesta_correcta": "A. AES",
-    "explicacion": "AES es el estándar de cifrado simétrico de uso general más extendido. Trabaja con bloques de 128 bits y admite claves de 128, 192 o 256 bits. DES ya no ofrece seguridad suficiente y TDES ha quedado desplazado por alternativas más modernas y eficientes."
+    "explicacion": "AES cifra y descifra con la misma clave secreta. Por ejemplo, una copia de seguridad cifrada con AES necesita esa clave para recuperarse. El tamaño del bloque es de 128 bits y el de la clave puede ser de 128, 192 o 256 bits. Son dos tamaños distintos."
   },
   {
     "id": 83,
@@ -996,7 +996,7 @@ const preguntasServiciosProcesos = [
       "D. Borrado de huellas"
     ],
     "respuesta_correcta": "A. Escaneo",
-    "explicacion": "Después del reconocimiento inicial, el escaneo busca sistemas activos, puertos abiertos, servicios y posibles vulnerabilidades. Esta información permite identificar puntos de entrada antes de intentar obtener acceso al objetivo."
+    "explicacion": "En esta clasificación, el escaneo se sitúa después de reunir información general y antes de un intento de acceso. Para un equipo de seguridad, distinguir ambas fases aporta contexto al revisar alertas de actividad inusual y decidir cuáles necesitan investigación."
   },
   {
     "id": 84,
@@ -1008,7 +1008,7 @@ const preguntasServiciosProcesos = [
       "D. La basura de la víctima de un ataque informático"
     ],
     "respuesta_correcta": "C. Un estándar encargado de la definición de la estructura de los certificados digitales",
-    "explicacion": "X.509 define la estructura de los certificados de clave pública. Un certificado vincula una identidad con una clave pública e incluye datos como el emisor, el titular, el periodo de validez, el algoritmo empleado y la firma de la autoridad certificadora."
+    "explicacion": "X.509 describe certificados que vinculan una identidad con una clave pública. Por ejemplo, el certificado de un sitio HTTPS indica a qué dominio se aplica, quién lo emitió y durante qué periodo es válido. Su firma permite comprobar que el certificado no fue alterado."
   },
   {
     "id": 85,
@@ -1044,7 +1044,7 @@ const preguntasServiciosProcesos = [
       "D. Todas son correctas"
     ],
     "respuesta_correcta": "C. Para funciones hash, encriptación, firma y certificados digitales",
-    "explicacion": "JCA reúne interfaces y proveedores criptográficos de Java. Permite trabajar con resúmenes hash, generación y gestión de claves, firmas digitales y certificados; junto con JCE también ofrece operaciones de cifrado y descifrado."
+    "explicacion": "JCA ofrece una forma común de usar servicios de criptografía en Java. Por ejemplo, MessageDigest calcula un resumen, Signature realiza operaciones de firma y CertificateFactory procesa certificados. Cada proveedor implementa los algoritmos que esas interfaces ofrecen a la aplicación."
   },
   {
     "id": 88,
@@ -1056,7 +1056,7 @@ const preguntasServiciosProcesos = [
       "D. Todas son correctas"
     ],
     "respuesta_correcta": "D. Todas son correctas",
-    "explicacion": "La firma digital utiliza certificados para identificar al firmante y proteger la integridad del documento. El DNIe puede generar firmas electrónicas y, cuando una firma cumple los requisitos legales aplicables, puede producir efectos equivalentes a una firma manuscrita. La validez concreta depende del tipo de firma, del certificado y del contexto jurídico."
+    "explicacion": "Una firma digital ayuda a comprobar que un documento viene de un firmante y no cambió. Un certificado relaciona una identidad con una clave pública; el DNIe puede incluir uno para firmar. El artículo 25 de eIDAS da a la firma electrónica cualificada el efecto jurídico de la manuscrita."
   },
   {
     "id": 89,
@@ -1068,7 +1068,7 @@ const preguntasServiciosProcesos = [
       "D. Ninguna es correcta"
     ],
     "respuesta_correcta": "B. La autoridad certificadora",
-    "explicacion": "CA significa Certification Authority o autoridad certificadora. Esta entidad emite y firma certificados digitales después de verificar la identidad correspondiente, permitiendo que otras partes comprueben la autenticidad del certificado."
+    "explicacion": "Una autoridad certificadora emite y firma certificados digitales. Por ejemplo, el navegador puede comprobar que el certificado de un sitio corresponde a su dominio y encadena con una autoridad de confianza. Validar esa relación ayuda a autenticar el sitio."
   },
   {
     "id": 90,
@@ -1080,6 +1080,6 @@ const preguntasServiciosProcesos = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "A. Digital Signature Algorithm",
-    "explicacion": "DSA significa Digital Signature Algorithm. Es un algoritmo de clave pública destinado a crear y verificar firmas digitales: la clave privada genera la firma y la clave pública permite comprobar su autenticidad."
+    "explicacion": "DSA significa Digital Signature Algorithm. Sirve para firmar y verificar, no para cifrar el contenido. El firmante utiliza una clave privada, y otra persona puede comprobar con la clave pública que la firma corresponde al mensaje recibido."
   }
 ];

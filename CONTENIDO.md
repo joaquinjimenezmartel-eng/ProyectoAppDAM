@@ -30,7 +30,7 @@ Reglas confirmadas por el propietario el 7 de septiembre de 2026. Leer antes de 
 ## Selección real de preguntas
 
 - Examen: `iniciarTest` selecciona todos los IDs disponibles entre 1 y 40, inclusive. Añade hasta la cantidad de extras configurada desde los IDs > 40; con cero extras solo utiliza el bloque base.
-- En las asignaturas sin política adicional, el motor conserva su excepción de usar apoyo si no existe base. Para las cinco asignaturas nuevas, `requiereBloqueExamenCompleto: true` exige los IDs 1–40 para abrir, iniciar o reanudar un examen. Multimedia y Servicios y Procesos ya disponen de ese bloque.
+- En las asignaturas sin política adicional, el motor conserva su excepción de usar apoyo si no existe base. Para las cinco asignaturas nuevas, `requiereBloqueExamenCompleto: true` exige los IDs 1–40 para abrir, iniciar o reanudar un examen. Las cinco ya disponen de ese bloque.
 - Estudio sin rango: comparte la selección base + extras del motor.
 - Estudio con rango: trabaja con posiciones de la lista ordenada, no necesariamente con IDs. Actualmente, si está activada la mezcla, toma esa cantidad de preguntas aleatorias de toda la asignatura. No confundir este comportamiento con la regla de IDs del examen.
 - Repaso inteligente: selecciona hasta 20 preguntas ya practicadas cuyo repaso corresponde, usando el historial. No está restringido al bloque del examen final.
@@ -416,3 +416,24 @@ Reglas confirmadas por el propietario el 7 de septiembre de 2026. Leer antes de 
 - La pregunta 4 conserva D, la solución explícita de la revisión. La pregunta 19 incluye su imagen original en `www/images/servicios-procesos/pregunta19.png`.
 - La asignatura tiene 90 preguntas. El examen se inicia con las 40 del bloque final y admite extras del bloque de apoyo. Las 50 preguntas de apoyo mantienen sus IDs 41–90.
 - Las pruebas verifican la clave, la disponibilidad de la imagen sin conexión y la huella de las 1220 preguntas previas a esta incorporación.
+
+## Incorporación del 5 de diciembre de 2026 — Examen final de Desarrollo de interfaces
+
+- El examen final se incorpora en `contenido/tests/desarrolloInterfaces/examen-final.json`. Las 40 preguntas conservan el orden del PDF y ocupan los IDs 1–40.
+- En las preguntas 1, 15 y 40 se incorpora la solución explícita de la revisión: D, C y A, respectivamente. Cada pregunta incluye una explicación.
+- La asignatura tiene 140 preguntas. El examen se inicia con las 40 del bloque final y admite extras del bloque de apoyo. Las 100 preguntas de apoyo mantienen sus IDs 41–140.
+- Las pruebas verifican la clave y la huella de las 1260 preguntas previas a esta incorporación.
+
+## Incorporación del 5 de diciembre de 2026 — Examen final de Acceso a datos
+
+- El examen final se incorpora en `contenido/tests/accesoDatos/examen-final.json`. Las 40 preguntas conservan el orden del PDF y ocupan los IDs 1–40.
+- En la pregunta 4 se incorpora la solución explícita de la revisión, C (`XQExpression`). La explicación distingue el objeto que ejecuta la consulta de la conexión que lo crea.
+- Se conservan las soluciones de las preguntas 23 y 36. Las explicaciones aclaran, respectivamente, que `File` admite crear ficheros vacíos y que ciertos gestores NoSQL admiten transacciones.
+- La asignatura tiene 120 preguntas: las 40 del examen final y 80 de apoyo con sus IDs 41–120. Las pruebas verifican la clave y la huella de las 1300 preguntas anteriores.
+
+## Incorporación del 5 de diciembre de 2026 — Examen final de Sistemas de gestión empresarial
+
+- El examen final se incorpora en `contenido/tests/sistemasGestionEmpresarial/examen-final.json`. Las 40 preguntas conservan el orden del PDF y ocupan los IDs 1–40.
+- Se conservan las soluciones del PDF y se explican las discrepancias técnicas. Odoo ofrece Marketing Social, MD5 es una función hash y tanto los controladores como los modelos de Odoo se implementan en Python.
+- Las preguntas 20 y 33 conservan su propio orden de opciones aunque compartan enunciado.
+- La asignatura tiene 120 preguntas: las 40 del examen final y 80 de apoyo con sus IDs 41–120. Las pruebas verifican la clave y la huella de las 1340 preguntas anteriores.

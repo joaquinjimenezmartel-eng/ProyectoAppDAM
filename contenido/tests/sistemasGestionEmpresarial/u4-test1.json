@@ -115,7 +115,7 @@
         "D. Aplicación de empleados"
       ],
       "respuesta_correcta": "B. Aplicación de facturación",
-      "explicacion": "La aplicación de facturación transforma servicios, horas registradas o condiciones de un contrato en facturas para el cliente. También permite controlar su estado y, cuando se habilitan proveedores de pago, ofrecer el abono online desde el portal del cliente."
+      "explicacion": "La aplicación de facturación permite convertir horas, servicios o contratos en facturas. Por ejemplo, un consultor puede facturar las horas registradas en un proyecto y controlar qué facturas siguen pendientes. Si se configura un proveedor de pago, el cliente puede abonarlas en línea."
     },
     {
       "numeroOriginal": 7,

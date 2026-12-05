@@ -261,7 +261,7 @@ const preguntasLenguajeMarcas = [
       "D. Ninguna de las anteriores es correcta ese símbolo no se emplea."
     ],
     "respuesta_correcta": "A. Computar dos nodos simultáneos.",
-    "explicacion": "En XPath, el operador `|` combina los conjuntos de nodos obtenidos por dos expresiones. Así se pueden seleccionar, en una única expresión, nodos que cumplan cualquiera de los dos recorridos indicados."
+    "explicacion": "El operador | une los nodos seleccionados por dos expresiones XPath. Por ejemplo, //titulo | //autor devuelve nodos titulo y autor en una sola selección. Si las dos expresiones seleccionan el mismo nodo, ese nodo aparece una sola vez en el resultado."
   },
   {
     "id": 23,
@@ -405,7 +405,7 @@ const preguntasLenguajeMarcas = [
       "D. Marketing, compra y análisis."
     ],
     "respuesta_correcta": "A. Marketing, venta y servicio postventa.",
-    "explicacion": "Un CRM está pensado para gestionar la relación con los clientes. Esa relación empieza al atraerlos, sigue al venderles y continúa después para atenderlos.\n\nEjemplo:\nPrimero una empresa hace campañas de marketing, luego vende un producto y después resuelve dudas o incidencias del cliente.\n\nPor qué es correcta:\nPorque los tres pilares básicos de un CRM son marketing, venta y servicio postventa.\n\nPor qué se descartan las demás opciones:\n- B no es correcta porque compra no forma parte de esos tres pilares básicos.\n- C no es correcta porque análisis puede existir, pero no sustituye al servicio postventa como pilar principal aquí.\n- D no es correcta porque mezcla compra y análisis, que no son la combinación correcta en esta pregunta."
+    "explicacion": "Un CRM ayuda a gestionar la relación con el cliente antes, durante y después de la compra. Marketing registra campañas y contactos, ventas hace seguimiento de oportunidades y servicio posventa gestiona dudas o incidencias. Por ejemplo, una persona puede consultar en el mismo sistema qué oferta recibió un cliente y qué problema comunicó después."
   },
   {
     "id": 35,
@@ -550,7 +550,7 @@ const preguntasLenguajeMarcas = [
       "D. Todas son correctas."
     ],
     "respuesta_correcta": "D. Todas son correctas.",
-    "explicacion": "Los lenguajes de marcas tienen usos muy diversos que abarcan la mensajería instantánea (ej. XMPP), las páginas web (HTML) y la sindicación de contenidos (RSS)."
+    "explicacion": "Los lenguajes de marcas organizan contenido para usos distintos. HTML representa documentos web, RSS comunica novedades a un lector y XMPP intercambia mensajes estructurados. En los tres casos, el marcado permite identificar partes concretas de la información."
   },
   {
     "id": 47,
@@ -562,7 +562,7 @@ const preguntasLenguajeMarcas = [
       "D. En todos los anteriores."
     ],
     "respuesta_correcta": "C. Tipo 3 o descriptivos o semánticos.",
-    "explicacion": "Dentro de la clasificación de los lenguajes de marcas, el XML, al igual que el HTML, pertenece al grupo de lenguajes de Tipo 3 (descriptivos o semánticos)."
+    "explicacion": "XML es descriptivo porque las etiquetas indican qué representa cada dato. Por ejemplo, <precio>12</precio> describe un importe y deja a otra herramienta decidir si se muestra como texto, en una tabla o con un estilo particular."
   },
   {
     "id": 48,
@@ -574,7 +574,7 @@ const preguntasLenguajeMarcas = [
       "D. Atributo."
     ],
     "respuesta_correcta": "C. Etiqueta",
-    "explicacion": "En la estructura de un documento de marcas, el texto que se ubica entre el símbolo menor que (<) y el símbolo mayor que (>) recibe el nombre de etiqueta o 'tag'."
+    "explicacion": "Una etiqueta es el marcado que delimita un elemento. En <titulo>Guía</titulo>, <titulo> es la etiqueta de apertura, </titulo> la de cierre y titulo el nombre del elemento. El elemento completo incluye ambas etiquetas y su contenido."
   },
   {
     "id": 49,
@@ -586,7 +586,7 @@ const preguntasLenguajeMarcas = [
       "D. Flexibilidad."
     ],
     "respuesta_correcta": "D. Flexibilidad.",
-    "explicacion": "Entre las características comunes de los lenguajes de marcas se subraya que son flexibles y fáciles de crear, necesitando tan solo un editor de texto."
+    "explicacion": "Los lenguajes de marcas son flexibles porque representan contenido estructurado en texto y diferentes herramientas pueden procesarlo. Por ejemplo, en XML puedes definir etiquetas para un catálogo y después validar su estructura con un esquema compartido."
   },
   {
     "id": 50,
@@ -646,7 +646,7 @@ const preguntasLenguajeMarcas = [
         "D. Ninguna de las anteriores es correcta."
       ],
       "respuesta_correcta": "B. Una herramienta de diseño web comercial.",
-      "explicacion": "Adobe Dreamweaver es un software propietario y de pago (comercial) enfocado en la creación, diseño y edición de sitios web, a diferencia de herramientas de código abierto que son gratuitas y libres."
+      "explicacion": "Dreamweaver es una herramienta comercial de Adobe para crear y editar sitios web. Combina edición de código con ayudas visuales para trabajar sobre documentos como HTML y CSS. Eso lo distingue de un navegador, que se usa principalmente para mostrar el resultado."
     },
     {
       "id": 55,
@@ -706,7 +706,7 @@ const preguntasLenguajeMarcas = [
         "D. Ninguna de las anteriores es correcta."
       ],
       "respuesta_correcta": "A. Emplean una URL.",
-      "explicacion": "Los enlaces absolutos apuntan a un destino proporcionando la URL (dirección) completa, incluyendo el protocolo (http/https) y el dominio de internet, sin importar en qué servidor esté alojada nuestra propia web."
+      "explicacion": "Un enlace absoluto incluye la dirección completa del destino, como https://ejemplo.org/ayuda.html. Un enlace relativo, como ayuda.html, se resuelve a partir de la dirección base de la página. Ambos pueden apuntar al mismo servidor; la diferencia es cómo se expresa el destino."
     },
     {
       "id": 60,
@@ -730,7 +730,7 @@ const preguntasLenguajeMarcas = [
           "D. Distintos usos de fuentes."
         ],
         "respuesta_correcta": "A. Uso en Windows y entornos como GNOME.",
-        "explicacion": "Gedit es un editor de texto plano muy conocido en el ecosistema Linux, siendo el editor oficial por defecto del entorno de escritorio GNOME, aunque también tiene versiones compatibles con Windows."
+        "explicacion": "gedit es un editor de texto plano vinculado históricamente al escritorio GNOME. Por ejemplo, se puede usar allí para editar un archivo XML o un programa. La disponibilidad de compilaciones para otros sistemas depende de la versión y de cómo se distribuya."
       },
       {
         "id": 62,
@@ -778,7 +778,7 @@ const preguntasLenguajeMarcas = [
           "D. No es necesario que los elementos se abran y cierren en el orden correcto."
         ],
         "respuesta_correcta": "C. La estructura de los documenta XML debe ser jerárquica con un único elemento raíz.",
-        "explicacion": "Para que un documento XML esté 'bien formado', es obligatorio que todos los elementos estén contenidos dentro de un único elemento principal o padre, conocido como elemento raíz."
+        "explicacion": "XML exige un único elemento raíz y un anidamiento correcto. Por ejemplo, <catalogo><libro/></catalogo> es una estructura válida en ese sentido. Dos elementos catalogo al mismo nivel, sin otro elemento que los reúna, no forman un documento XML bien formado."
       },
       {
         "id": 66,
@@ -802,7 +802,7 @@ const preguntasLenguajeMarcas = [
           "D. .xml."
         ],
         "respuesta_correcta": "A. .txt.",
-        "explicacion": "El Bloc de Notas (Notepad) de Windows es un editor de texto sin formato, y guarda sus archivos por defecto con la extensión .txt (texto plano)."
+        "explicacion": "El Bloc de notas trabaja con texto plano y suele proponer la extensión .txt al guardar un documento nuevo. Puedes usarlo también para editar código, por ejemplo un archivo .xml. Elegir otra extensión cambia el nombre del fichero, no convierte su contenido a un formato diferente."
       },
       {
         "id": 68,
@@ -826,7 +826,7 @@ const preguntasLenguajeMarcas = [
           "D. Es GSML no SGML."
         ],
         "respuesta_correcta": "A. standard generalized markup language.",
-        "explicacion": "SGML significa Standard Generalized Markup Language. Es el lenguaje estándar de marcado generalizado del cual derivan lenguajes posteriores como HTML y XML."
+        "explicacion": "SGML significa Standard Generalized Markup Language. Define reglas para describir lenguajes de marcado. XML nació como una forma simplificada de SGML, pensada para que los documentos fueran más fáciles de procesar e intercambiar entre sistemas."
       },
       {
         "id": 70,
@@ -1114,7 +1114,7 @@ const preguntasLenguajeMarcas = [
                 "D. Todos los anteriores son incorrectos."
               ],
               "respuesta_correcta": "B. Un tipo de nodo.",
-              "explicacion": "En el modelo de datos de XPath/XQuery, un elemento puede ser un nodo o un valor atómico. Un valor atómico es un dato simple (como un número entero o una cadena de texto) que no posee jerarquía (ni nodos hijos ni padre), por lo que se diferencia explícitamente de los nodos y de las otras opciones."
+              "explicacion": "En XPath y XQuery, un ítem puede ser un nodo o un valor atómico. Por ejemplo, <precio>12</precio> es un nodo de elemento, mientras que el entero 12 es un valor atómico. Un valor atómico no tiene padre ni hijos y no se clasifica como nodo."
             },
             {
               "id": 94,
@@ -1318,7 +1318,7 @@ const preguntasLenguajeMarcas = [
                   "D. Validador de datos"
                 ],
                 "respuesta_correcta": "A. Un identificador que incluye el subtipo URL",
-                "explicacion": "URI (Uniform Resource Identifier) es una cadena de caracteres que identifica de forma inequívoca un recurso en una red. Es un concepto global o 'paraguas' que engloba a otros subtipos más específicos, siendo el más famoso y utilizado la URL (Uniform Resource Locator)."
+                "explicacion": "Un URI identifica un recurso. Una URL indica además cómo localizarlo, por ejemplo https://ejemplo.org/manual.pdf, donde se indican el protocolo y el destino. Un URI también puede dar un nombre al recurso sin especificar dónde obtenerlo. Por eso URL es una categoría de URI."
               },
               {
                   "id": 111,

@@ -8,7 +8,7 @@ const preguntasBases = [
     "Con un diagrama de cardinalidad"
   ],
   correcta: 0,
-  explicacion: "El diagrama Entidad-Relación (DER) es un modelo conceptual de datos independiente del SGBD lógico o físico subyacente. Permite abstraer la semántica y estructura del dominio del problema sin acoplarse a un motor de base de datos específico."},
+  explicacion: "El diagrama entidad-relación modela los datos de un problema antes de elegir tecnología. Por ejemplo, identifica las entidades Cliente y Pedido y expresa que un cliente puede realizar varios pedidos. El motor y el diseño de tablas se deciden después."},
 
 { id: 2,
   pregunta: "¿En qué bloque se incluyen las sentencias y estructuras de la lógica del procedimiento?",
@@ -41,7 +41,7 @@ const preguntasBases = [
     "No, PL/SQL sirve para Oracle y PL/pgSQL para PostgreSQL"
   ],
   correcta: 3,
-  explicacion: "PL/SQL (Procedural Language/Structured Query Language) es una extensión procedimental propietaria desarrollada por Oracle Corporation. No es un estándar universal; otros SGBD implementan sus propios lenguajes, como T-SQL en SQL Server."},
+  explicacion: "PL/SQL es el lenguaje procedimental de Oracle y PL/pgSQL es uno de los que ofrece PostgreSQL. Ambos permiten combinar SQL con variables, condiciones y bucles. Un bloque escrito para Oracle puede necesitar cambios antes de funcionar en PostgreSQL."},
 
 { id: 5,
   pregunta: "¿Qué condición tiene que cumplir la Segunda Forma Normal (2FN)?",
@@ -74,7 +74,7 @@ const preguntasBases = [
     "SHOW DATABASES"
   ],
   correcta: 0,
-  explicacion: "DESC (o DESCRIBE) es un comando de la interfaz de línea de comandos en SGBDs como Oracle o MySQL que devuelve los metadatos estructurales de una tabla, detallando sus columnas, tipos de datos y nulabilidad, aunque no sea estándar SQL puro."},
+  explicacion: "DESC o DESCRIBE permite inspeccionar la definición de una tabla en herramientas como SQL*Plus o en MySQL. Muestra datos como nombres de columnas, tipos y si aceptan nulos. Para ver las filas almacenadas se usa SELECT. El comando de inspección depende del gestor o cliente."},
 
 { id: 8,
   pregunta: "¿Qué instrucción nos permite modificar una tabla?",
@@ -85,7 +85,7 @@ const preguntasBases = [
     "ALTER TABLE"
   ],
   correcta: 3,
-  explicacion: "ALTER TABLE es una sentencia DDL (Data Definition Language) que permite mutar el esquema físico de una tabla existente para añadir, modificar o eliminar columnas y restricciones (constraints) sin afectar a los datos ya almacenados."},
+  explicacion: "ALTER TABLE modifica la estructura de una tabla existente. Por ejemplo, ALTER TABLE clientes ADD COLUMN telefono VARCHAR(20) añade una columna. Algunas operaciones sí repercuten en los datos: al eliminar una columna, se pierden los valores almacenados en ella."},
 
 {id: 9,
   pregunta: "Bucle preparado con un número de repeticiones predeterminadas.",
@@ -96,7 +96,7 @@ const preguntasBases = [
     "Bucle ELSE"
   ],
   correcta: 2,
-  explicacion: "El bucle FOR es una estructura de control iterativa determinada que inicializa un contador y lo evalúa automáticamente sobre un rango o cursor predefinido, garantizando un número exacto de iteraciones en tiempo de ejecución."},
+  explicacion: "Un FOR suele elegirse cuando el recorrido está delimitado de antemano. Por ejemplo, FOR i IN 1..5 recorre los números del 1 al 5 en PL/SQL. Un bucle sobre un cursor también usa FOR, aunque la cantidad de filas puede conocerse solo al ejecutar la consulta."},
 
 { id: 10,
   pregunta: "CREATE DATABASE nombre_bd; permite crear una base de datos empleando el lenguaje:",
@@ -107,7 +107,7 @@ const preguntasBases = [
     "Todas las anteriores son incorrectas"
   ],
   correcta: 0,
-  explicacion: "CREATE DATABASE pertenece al DDL (Data Definition Language), subconjunto de SQL que se encarga de la definición, alteración y eliminación de las estructuras y objetos a nivel de esquema en el diccionario de datos del motor relacional."},
+  explicacion: "DDL es el lenguaje de definición de datos dentro de SQL. CREATE DATABASE crea el contenedor que alojará objetos como tablas y vistas. INSERT y UPDATE pertenecen a DML, porque trabajan con los datos que ya están dentro de esas estructuras."},
 
 { id: 11,
   pregunta: "Cuando hablamos de integridad referencial…",
@@ -129,7 +129,7 @@ const preguntasBases = [
     "Datos extrapolados"
   ],
   correcta: 1,
-  explicacion: "A nivel de bases de datos objeto-relacionales, una referencia (como REF en Oracle o los OIDs) almacena una dirección de memoria o identificador lógico que apunta a la instancia del objeto real, evitando la redundancia masiva de datos."},
+  explicacion: "Una referencia identifica un objeto almacenado sin copiar todos sus datos. Por ejemplo, un objeto Pedido puede guardar una referencia al objeto Cliente. En una base de datos se usa un identificador lógico administrado por el gestor, no una dirección de memoria que el programa pueda reutilizar como puntero."},
 
 { id: 13,
   pregunta: "Cuando tenemos una transferencia de datos entre distintos SGBD…",
@@ -140,7 +140,7 @@ const preguntasBases = [
     "Es una tarea importante, cada SGBD tiene diferentes características y hay que adaptarlas según el cambio"
   ],
   correcta: 3,
-  explicacion: "La migración entre SGBDs heterogéneos es un proceso crítico por las discrepancias en dialectos SQL, tipos de datos privativos (ej. NUMBER vs NUMERIC) y arquitecturas de almacenamiento, requiriendo un proceso de ETL y refactorización del esquema."},
+  explicacion: "Al migrar entre gestores hay que adaptar tipos, consultas y otras funciones que difieran. Por ejemplo, un campo NUMBER de Oracle puede requerir un NUMERIC de PostgreSQL con precisión y escala equivalentes. Comparar valores y restricciones después de la carga ayuda a detectar pérdidas."},
 
 { id: 14,
   pregunta: "El lenguaje más empleado en bases de datos es:",
@@ -162,7 +162,7 @@ const preguntasBases = [
     "Todas las anteriores son incorrectas"
   ],
   correcta: 2,
-  explicacion: "DCL (Data Control Language) engloba sentencias críticas como GRANT y REVOKE. Su rol es gestionar el modelo de seguridad del SGBD, definiendo los privilegios de los usuarios (Roles) sobre los distintos objetos del diccionario de datos."},
+  explicacion: "DCL es la parte de SQL dedicada a controlar el acceso. GRANT concede permisos y REVOKE los retira. Por ejemplo, se puede permitir a un rol consultar una tabla sin darle permiso para modificar sus filas."},
 
 { id: 16,
   pregunta: "Es un tipo de copia de seguridad.",
@@ -228,7 +228,7 @@ const preguntasBases = [
     "COUNT()"
   ],
   correcta: 3,
-  explicacion: "COUNT() es una función escalar de agregación del estándar SQL. Itera sobre un result set para retornar la cardinalidad o número de tuplas (ignorando NULLs si se especifica un campo) que satisfacen las restricciones de un dominio agrupado."},
+  explicacion: "COUNT es una función de agregación porque resume varias filas en un número. COUNT(*) cuenta todas las filas resultantes, mientras que COUNT(columna) solo cuenta aquellas con un valor no nulo en esa columna. Si hay cinco filas y dos valores nulos, los resultados son cinco y tres."},
 
 { id: 22,
   pregunta: "Estructura de control que emplea las sentencias IF y CASE",
@@ -239,7 +239,7 @@ const preguntasBases = [
     "Selección"
   ],
   correcta: 3,
-  explicacion: "Las estructuras de selección (bifurcaciones condicionales) evalúan expresiones lógicas booleanas para alterar el flujo lineal de ejecución. IF provee lógica binaria compleja, mientras que CASE implementa lógica de enrutamiento múltiple optimizada."},
+  explicacion: "IF y CASE son estructuras de selección porque permiten escoger una rama según condiciones o valores. Por ejemplo, un CASE puede clasificar un pedido como «pagado» o «pendiente». Un bucle como FOR repite instrucciones, que es una función distinta."},
 
 { id: 23,
   pregunta: "Existen dos tipos de clave, la primaria y:",
@@ -250,7 +250,7 @@ const preguntasBases = [
     "La candidata"
   ],
   correcta: 3,
-  explicacion: "Las claves candidatas son todas aquellas superclaves de cardinalidad mínima (atributos que garantizan unicidad sin redundancia). El DBA escoge una de ellas para ser la PK, y el resto quedan como alternativas (Unique Keys)."},
+  explicacion: "Una clave candidata identifica de forma única cada fila y es mínima: si quitas uno de sus componentes, deja de hacerlo. Por ejemplo, si DNI y correo identifican cada uno por sí solo a un usuario, ambos pueden ser candidatos. Se elige uno como clave primaria y el otro queda como alternativo."},
 
 { id: 24,
   pregunta: "La clave primaria:",
@@ -261,7 +261,7 @@ const preguntasBases = [
     "Ninguna de las anteriores"
   ],
   correcta: 1,
-  explicacion: "Una Primary Key (PK) implementa la integridad de entidad. Su arquitectura puede ser simple (un único atributo escalar, ej. un secuencial) o compuesta (concatenación lógica de múltiples atributos, esencial en tablas intermedias N:M)."},
+  explicacion: "Una clave primaria identifica cada fila. Puede ser un único campo, como id_cliente, o una combinación. En una tabla de matrículas, estudiante_id y curso_id pueden formar una clave compuesta para impedir que el mismo estudiante se matricule dos veces en el mismo curso."},
 
 { id: 25,
   pregunta: "La POO sirve para:",
@@ -382,7 +382,7 @@ const preguntasBases = [
     "Todas las anteriores son incorrectas"
   ],
   correcta: 0,
-  explicacion: "En la compilación estática de bloques PL/SQL, las sentencias estructurales DDL (CREATE, ALTER, DROP) causan excepciones. Para eludir esta restricción y alterar el diccionario de datos dinámicamente, se debe inyectar el código utilizando sentencias de SQL dinámico nativo (EXECUTE IMMEDIATE)."},
+  explicacion: "Un bloque PL/SQL admite SQL estático para operaciones sobre datos, como SELECT o INSERT. Una sentencia de definición, como CREATE TABLE, no se escribe allí como SQL estático. Cuando el procedimiento necesita ejecutarla, Oracle permite enviar esa sentencia como texto mediante EXECUTE IMMEDIATE."},
 
 { id: 36,
   pregunta: "¿Qué debemos tener en cuenta en la gestión de fallos lógicos en una base de datos?",
@@ -449,7 +449,7 @@ const preguntasBases = [
     "SQL."
   ],
   correcta: 3,
-  explicacion: "SQL (Structured Query Language) es el estándar ANSI/ISO para sistemas de gestión de bases de datos relacionales, abarcando de forma unificada sublenguajes DML, DDL y DCL."
+  explicacion: "SQL permite definir estructuras, consultar y cambiar datos y gestionar permisos en bases de datos relacionales. Por ejemplo, CREATE TABLE crea una tabla, SELECT muestra sus filas y GRANT autoriza a consultarlas. Los gestores comparten un núcleo de SQL y añaden extensiones propias."
 },
 
 {
@@ -748,7 +748,7 @@ const preguntasBases = [
     "l."
   ],
   correcta: 3,
-  explicacion: "Se trata de una convención sintáctica de Nomenclatura (Naming Convention, análoga a la notación húngara) adoptada históricamente por arquitectos físicos DBA en el Diccionario de Datos. Al anteponer el prefijo de notación 'l_' a columnas Booleanas o semánticas Flag/Bandera, se estandariza una enorme retroalimentación auto-documentada para sentencias integradas DML."
+  explicacion: "Un equipo puede elegir un prefijo como l_ para reconocer columnas lógicas, por ejemplo l_activo. Se trata de una convención de nombres del modelo. El prefijo no determina el tipo de la columna: eso se decide en el esquema, con BOOLEAN u otra representación según el gestor."
 },
 
 {
@@ -969,7 +969,7 @@ const preguntasBases = [
     "Ninguna de las anteriores."
   ],
   correcta: 1,
-  explicacion: "`SELECT` recupera datos de una o varias tablas y puede elegir columnas, filtrar filas, agrupar y ordenar resultados. En esta clasificación pertenece a DML porque opera sobre la información almacenada, aunque otras fuentes separan las consultas en un sublenguaje llamado DQL."
+  explicacion: "SELECT recupera información almacenada. Por ejemplo, SELECT nombre FROM productos devuelve la columna nombre de las filas de productos. Muchas clasificaciones incluyen las consultas dentro de DML; otras las separan en DQL. La operación es la misma con cualquiera de esas denominaciones."
 },
 
 {
@@ -1073,7 +1073,7 @@ const preguntasBases = [
     "Ninguna de las anteriores."
   ],
   correcta: 2,
-  explicacion: "La cláusula estructural WITH GRANT OPTION anida estandarizadamente sobre operaciones de concesión DCL (GRANT). Se invoca mediante perfiles altamente autorizados para parametrizar el privilegio en formato de cascada u otorgamiento escalado de roles."
+  explicacion: "WITH GRANT OPTION se usa con GRANT, una instrucción de DCL. Si un usuario recibe permiso SELECT sobre una tabla con esa cláusula, puede conceder ese mismo permiso a otra persona. Su alcance sigue limitado al privilegio y al objeto concedidos."
 },
 
 {

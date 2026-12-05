@@ -99,7 +99,7 @@
         "D. Todas las anteriores son incorrectas."
       ],
       "respuesta_correcta": "D. Todas las anteriores son incorrectas.",
-      "explicacion": "El campo de longitud de UDP tiene 16 bits, por lo que su mayor valor ordinario es 65.535 bytes, incluidos los 8 de cabecera UDP. Con IPv4 y una cabecera IP de 20 bytes, la carga útil máxima es de 65.507 bytes: 65.535 − 20 − 8. Ninguna de las cifras ofrecidas coincide."
+      "explicacion": "El campo de longitud de UDP tiene 16 bits y puede expresar como máximo 65.535 bytes, incluidos los 8 bytes de su cabecera. Si el datagrama viaja por IPv4, también hay que reservar al menos 20 bytes para la cabecera IP. Quedan como máximo 65.507 bytes de datos de aplicación."
     },
     {
       "numeroOriginal": 5,
@@ -438,7 +438,7 @@
         "D. Todas las anteriores son incorrectas."
       ],
       "respuesta_correcta": "A. Digital signature algotihm",
-      "explicacion": "DSA se escribe `Digital Signature Algorithm`. Es un algoritmo de firma asimétrica: el titular firma con su clave privada y quien recibe el mensaje puede comprobar la firma con la clave pública. Sirve para verificar el origen y detectar cambios en el mensaje."
+      "explicacion": "DSA significa Digital Signature Algorithm. Es un algoritmo asimétrico de firma. La clave privada se usa para firmar y la clave pública permite verificar la firma. Por ejemplo, si cambia el contenido de un documento firmado, la verificación de la firma original ya no coincide."
     },
     {
       "numeroOriginal": 31,

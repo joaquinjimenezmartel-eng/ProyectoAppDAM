@@ -67,7 +67,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "B. El radio de la esquina de la card.",
-      "explicacion": "El atributo cardCornerRadius establece el radio de las esquinas de un CardView. Cuanto mayor sea su valor, más redondeadas se mostrarán; el color de fondo y la elevación se configuran con atributos diferentes."
+      "explicacion": "cardCornerRadius define el radio de las esquinas de una CardView. Por ejemplo, un radio de 16dp redondea más la tarjeta que uno de 4dp. Si quieres cambiar la sombra que proyecta la tarjeta, la propiedad que interviene es la elevación."
     },
     {
       "numeroOriginal": 2,
@@ -106,7 +106,7 @@
         "D. 5."
       ],
       "respuesta_correcta": "B. 3.",
-      "explicacion": "FloatingActionButton admite tres modos de tamaño predefinidos: normal, mini y automático. El modo automático elige entre los otros tamaños en función del espacio disponible en la pantalla."
+      "explicacion": "FloatingActionButton ofrece los tamaños normal, mini y automático. Por ejemplo, mini permite que una acción destacada ocupe menos espacio. Auto selecciona uno de los tamaños según las dimensiones de pantalla. Estos valores configuran el tamaño, no el icono ni la acción."
     },
     {
       "numeroOriginal": 5,
@@ -119,7 +119,7 @@
         "D. Scrapped."
       ],
       "respuesta_correcta": "B. Palette.",
-      "explicacion": "La biblioteca Palette analiza una imagen y obtiene muestras de sus colores más representativos. Puede proporcionar tonos vibrantes, apagados, claros u oscuros para adaptar la interfaz al contenido visual."
+      "explicacion": "Palette analiza un mapa de bits y devuelve muestras de color representativas. Por ejemplo, una galería puede elegir un color tomado de una foto para resaltar el título. Antes de usarlo con texto, conviene comprobar que se lea con suficiente contraste."
     },
     {
       "numeroOriginal": 6,
@@ -145,7 +145,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "A. Snackbar.",
-      "explicacion": "Snackbar presenta un mensaje breve y temporal, normalmente en la parte inferior de la pantalla. Se parece a un Toast, pero puede incluir una acción para que la persona responda directamente al aviso."
+      "explicacion": "Snackbar presenta un aviso breve, normalmente en el borde inferior de la interfaz. Por ejemplo, después de eliminar un archivo puede mostrar «Archivo eliminado» y ofrecer «Deshacer». Un Toast se limita a comunicar el aviso y desaparece sin un botón asociado."
     },
     {
       "numeroOriginal": 8,

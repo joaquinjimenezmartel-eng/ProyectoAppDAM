@@ -44,7 +44,7 @@
         "D. Definir el posicionamiento del contenido en cada celda."
       ],
       "respuesta_correcta": "D. Definir el posicionamiento del contenido en cada celda.",
-      "explicacion": "En un GridView, android:gravity establece cómo se alinea horizontalmente el contenido dentro de las celdas. No determina el número de columnas, su extensión ni la separación vertical entre las filas."
+      "explicacion": "android:gravity indica cómo se coloca el elemento en el espacio de su celda. Por ejemplo, center centra un elemento más estrecho que su celda. stretchMode decide cómo repartir el ancho sobrante y verticalSpacing controla la separación entre filas."
     },
     {
       "numeroOriginal": 2,
@@ -57,7 +57,7 @@
         "D. Definir el posicionamiento del contenido en cada celda."
       ],
       "respuesta_correcta": "B. Definir el modo en que se extenderán las columnas.",
-      "explicacion": "android:stretchMode controla cómo se aprovecha el espacio horizontal sobrante de un GridView. Puede estirar el ancho de las columnas o el espacio entre ellas, o desactivar esa extensión."
+      "explicacion": "android:stretchMode decide qué hacer con el espacio horizontal que sobra en GridView. Por ejemplo, columnWidth puede ensanchar las columnas para aprovechar el ancho disponible. Otros modos reparten ese espacio entre columnas o conservan el tamaño y la separación."
     },
     {
       "numeroOriginal": 3,
@@ -96,7 +96,7 @@
         "D. android:headerDividerEnabled."
       ],
       "respuesta_correcta": "B. android:dividerHeight.",
-      "explicacion": "android:dividerHeight establece la altura del separador que aparece entre los elementos de un ListView. Si no se indica, el sistema puede utilizar la altura intrínseca del drawable configurado como divisor."
+      "explicacion": "android:dividerHeight fija el grosor vertical del separador entre filas de ListView. Por ejemplo, puede fijarse a 2dp para distinguir cada elemento. El atributo divider elige el recurso gráfico de la línea; si no se fija la altura, se puede usar la que aporta ese recurso."
     },
     {
       "numeroOriginal": 6,
@@ -109,7 +109,7 @@
         "D. ScrapViews."
       ],
       "respuesta_correcta": "B. Action Bar.",
-      "explicacion": "La Action Bar presenta acciones y opciones de navegación en la parte superior de la interfaz. Puede mostrar botones para las acciones más importantes y enviar las restantes al menú de desbordamiento."
+      "explicacion": "La Action Bar es la barra superior donde una pantalla puede mostrar el título, la navegación y acciones como «Buscar». Las acciones que no caben pueden agruparse en un menú de desbordamiento. La barra organiza el acceso al menú y también cumple otras funciones."
     },
     {
       "numeroOriginal": 7,
@@ -122,7 +122,7 @@
         "D. Ninguno de los anteriores."
       ],
       "respuesta_correcta": "B. SubMenú.",
-      "explicacion": "Un SubMenú agrupa opciones relacionadas dentro de un elemento de otro menú. Esta organización permite presentar muchas acciones sin llenar de elementos el nivel principal."
+      "explicacion": "Un submenú agrupa acciones dentro de una opción del menú principal. Por ejemplo, «Ordenar por» puede abrir un grupo con «Nombre» y «Fecha». Así se pueden añadir alternativas relacionadas sin ponerlas todas en el primer nivel."
     },
     {
       "numeroOriginal": 8,
@@ -135,7 +135,7 @@
         "D. Todas las anteriores son incorrectas."
       ],
       "respuesta_correcta": "C. La fuente de datos y la vista adaptada.",
-      "explicacion": "Un Adapter actúa como puente entre los datos y un AdapterView, como ListView o GridView. Obtiene cada elemento de la fuente de datos y crea o reutiliza la vista necesaria para representarlo en pantalla."
+      "explicacion": "Un Adapter recibe datos y los presenta en un componente como ListView. Por ejemplo, para una lista de contactos toma cada nombre y lo coloca en la vista correspondiente. Puede rellenar de nuevo una vista de fila ya existente para evitar crear otra al desplazar la lista."
     },
     {
       "numeroOriginal": 9,

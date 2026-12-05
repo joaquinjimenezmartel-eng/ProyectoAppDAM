@@ -1,6 +1,486 @@
 // Generado desde contenido/tests/sistemasGestionEmpresarial/*.json. Ejecutar npm run build:content.
 const preguntasSistemasGestionEmpresarial = [
   {
+    "id": 1,
+    "pregunta": "¿Como se denomina la capa intermedia de Odoo y cuál es su función?",
+    "opciones": [
+      "A. Capa de datos, se encarga de gestionar el almacenamiento",
+      "B. Capa lógica u ORM, se encarga de las interacciones con los datos,",
+      "C. Capa de presentación, expone los datos y permite al usuario interactuar con ellos",
+      "D. Todas son falsas."
+    ],
+    "respuesta_correcta": "B. Capa lógica u ORM, se encarga de las interacciones con los datos,",
+    "explicacion": "La capa lógica de Odoo se apoya en el ORM, que conecta los modelos Python con PostgreSQL. Por ejemplo, al crear un contacto desde un formulario, el modelo aplica las reglas correspondientes y el ORM guarda el registro. La vista presenta los datos y la base de datos los almacena."
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cómo se llaman las líneas que se añaden en los ficheros XML para los permisos de grupo?",
+    "opciones": [
+      "A. model",
+      "B. access",
+      "C. record",
+      "D. Ninguna es correcta"
+    ],
+    "respuesta_correcta": "C. record",
+    "explicacion": "En los ficheros de datos de Odoo, la etiqueta <record> declara un registro. Por ejemplo, puede crear un grupo indicando el modelo res.groups y su nombre. El atributo model identifica el tipo de registro. Los permisos sobre modelos también suelen definirse en ir.model.access.csv."
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Cuál de las siguientes afirmaciones es verdadera acerca de la personalización de un sistema de ERP?",
+    "opciones": [
+      "A. No es posible personalizarlo según las necesidades de la empresa",
+      "B. Se puede personalizar de acuerdo con los requerimientos de la organización",
+      "C. Solo se pueden modificar algunos aspectos mínimos del sistema",
+      "D. Solo se pueden modificar los aspectos relacionados con los permisos de usuario"
+    ],
+    "respuesta_correcta": "B. Se puede personalizar de acuerdo con los requerimientos de la organización",
+    "explicacion": "Un ERP se puede adaptar a los procesos de la organización. Por ejemplo, una empresa puede añadir un paso de aprobación para compras de importe alto. Primero se comprueba qué cubre la configuración estándar y después se valora si hace falta un módulo adicional para lo que quede fuera."
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Cuál de las siguientes afirmaciones no es correcta?",
+    "opciones": [
+      "A. Una secuencia en Odoo es un contador secuencial automático",
+      "B. Los campos de secuencia permiten numerar cualquier entidad",
+      "C. No se pueden generar secuencias en Odoo",
+      "D. Las secuencias en Odoo generan automáticamente un número consecutivo"
+    ],
+    "respuesta_correcta": "C. No se pueden generar secuencias en Odoo",
+    "explicacion": "Odoo puede generar secuencias mediante ir.sequence. Por ejemplo, un módulo puede pedir el siguiente identificador para registrar un pedido como PED-0042. El contador avanza según su configuración. Por eso es falsa la afirmación que niega la posibilidad de generar secuencias."
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre los módulos de Odoo es correcta?",
+    "opciones": [
+      "A. Los módulos de Odoo se pueden instalar de forma individual según las necesidades de la empresa",
+      "B. Todos los módulos de Odoo deben estar instalados obligatoriamente para su funcionamiento",
+      "C. Solo se pueden instalar los módulos de Odoo que están incluidos en la versión Enterprise",
+      "D. Ninguna de las anteriores respuestas es correcta"
+    ],
+    "respuesta_correcta": "A. Los módulos de Odoo se pueden instalar de forma individual según las necesidades de la empresa",
+    "explicacion": "Odoo permite instalar las aplicaciones o módulos que necesita cada empresa. Por ejemplo, una tienda puede empezar con Ventas e Inventario y añadir Proyectos más adelante. Al instalar un módulo, Odoo también comprueba qué dependencias necesita para funcionar."
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Cuál de las siguientes aplicaciones no es parte de la suite de aplicaciones de Odoo?",
+    "opciones": [
+      "A. Gestión de inventario",
+      "B. Gestión de proyectos",
+      "C. Gestión de compraventa",
+      "D. Gestión de redes sociales"
+    ],
+    "respuesta_correcta": "D. Gestión de redes sociales",
+    "explicacion": "Inventario, Proyectos y Compras o Ventas son aplicaciones que cubren operaciones de la empresa. Odoo también dispone de Marketing Social en versiones que ofrecen esa aplicación. Por ejemplo, su documentación de Odoo 18 muestra cómo programar publicaciones en redes. La lista disponible depende de la versión y la edición."
+  },
+  {
+    "id": 7,
+    "pregunta": "En Odoo, las secuencias se componen de:",
+    "opciones": [
+      "A. Un prefijo, un elemento de relleno, un contador y un sufijo",
+      "B. Un prefijo, un contador y un sufijo",
+      "C. Un prefijo, un elemento de relleno y un sufijo",
+      "D. Un prefijo, un elemento de relleno y un número consecutivo"
+    ],
+    "respuesta_correcta": "A. Un prefijo, un elemento de relleno, un contador y un sufijo",
+    "explicacion": "Una secuencia combina un contador con el formato de su salida. Por ejemplo, con prefijo PED-, relleno de cuatro dígitos, contador 23 y sufijo -A se obtiene PED-0023-A. El contador aporta el valor y el relleno añade ceros hasta alcanzar la longitud configurada."
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cuál es el primer paso para la implantación exitosa de un sistema de ERP?",
+    "opciones": [
+      "A. Realizar una auditoría económica de la organización",
+      "B. Definir los objetivos y requerimientos del sistema",
+      "C. Instalar el software sin realizar ningún análisis previo",
+      "D. Definir los costes asociados a la instalación"
+    ],
+    "respuesta_correcta": "B. Definir los objetivos y requerimientos del sistema",
+    "explicacion": "Primero se definen los objetivos y requisitos para saber qué problema debe resolver el ERP. Si el objetivo es reducir errores de inventario, un requisito puede ser registrar cada movimiento con su almacén y fecha. Estos criterios guían la elección del sistema y las pruebas de implantación."
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Cuál es la función del archivo init.py en un módulo de Odoo?",
+    "opciones": [
+      "A. Inicializar el módulo y cargar los archivos necesarios",
+      "B. Definir las vistas y los modelos del módulo",
+      "C. Ejecutar funciones adicionales al cargar el módulo",
+      "D. Ninguna de las anteriores es correcta"
+    ],
+    "respuesta_correcta": "A. Inicializar el módulo y cargar los archivos necesarios",
+    "explicacion": "El archivo se llama __init__.py en un módulo Python de Odoo. Importa los paquetes o archivos que deben cargarse, por ejemplo models y controllers. Los modelos y vistas se definen en sus propios archivos. El manifiesto declara los XML que debe cargar el módulo."
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Cuál es la función principal de un usuario administrador en Odoo?",
+    "opciones": [
+      "A. Realizar tareas de contabilidad",
+      "B. Crear y gestionar usuarios y permisos",
+      "C. Desarrollar módulos personalizados",
+      "D. Realizar tareas de marketing y ventas"
+    ],
+    "respuesta_correcta": "B. Crear y gestionar usuarios y permisos",
+    "explicacion": "Un administrador gestiona las cuentas, los grupos y los permisos. Por ejemplo, puede asignar a una persona el grupo de Ventas para que gestione pedidos y dejar la contabilidad a otro equipo. La idea es conceder a cada usuario el acceso necesario para su función."
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Cuáles son los dos ficheros principales para el funcionamiento de un módulo?",
+    "opciones": [
+      "A. init.py y manifest.py",
+      "B. _init.py y _manifest.py",
+      "C. _init_.py y _manifest_.py",
+      "D. init_.py y manifest_.py"
+    ],
+    "respuesta_correcta": "C. _init_.py y _manifest_.py",
+    "explicacion": "En un módulo Python de Odoo, los nombres reales llevan dos guiones bajos a cada lado: __init__.py y __manifest__.py. El primero carga los componentes Python del módulo. El segundo describe el módulo y declara sus dependencias y archivos de datos."
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Para qué sirve el comando Scaffold en Odoo?",
+    "opciones": [
+      "A. Este comando no existe",
+      "B. Para crear la estructura básica de un módulo en Odoo",
+      "C. Para dar permisos de super usuario",
+      "D. Para crear un nuevo modelo"
+    ],
+    "respuesta_correcta": "B. Para crear la estructura básica de un módulo en Odoo",
+    "explicacion": "El comando scaffold genera un punto de partida para un módulo. Por ejemplo, crea un manifiesto, archivos de inicialización y carpetas que puedes completar con modelos y vistas. El código de negocio y los permisos específicos se configuran después."
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Para qué sirve el md5, Message-Digest Algorithm?",
+    "opciones": [
+      "A. Es un paso necesario para configurar los mensajes como IMAP en los correos de Odoo",
+      "B. El algoritmo de resumen del mensaje 5, es un algoritmo de encriptación de 128 bits",
+      "C. Es un paso necesario para configurar los mensajes como POP en los correos de Odoo",
+      "D. No tiene utilidad ya que es una tecnología obsoleta"
+    ],
+    "respuesta_correcta": "B. El algoritmo de resumen del mensaje 5, es un algoritmo de encriptación de 128 bits",
+    "explicacion": "MD5 calcula un resumen de 128 bits a partir de datos de entrada. Es una función hash, no un algoritmo de cifrado. Por ejemplo, puede producir una huella de un archivo para una comprobación no criptográfica, pero sus colisiones conocidas impiden usarlo para proteger la integridad frente a manipulaciones."
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Qué afirmación respecto a ORM son correctas?",
+    "opciones": [
+      "A. Son las siglas Object Relational Mapping",
+      "B. Odoo es un sistema ORM",
+      "C. Vincula la base de datos a la entidad para asociarlos automáticamente",
+      "D. Todas son correctas"
+    ],
+    "respuesta_correcta": "D. Todas son correctas",
+    "explicacion": "ORM significa Object Relational Mapping, o mapeo objeto-relacional. Odoo incluye un ORM que asocia modelos Python con registros de base de datos. Por ejemplo, puedes modificar el nombre de un contacto mediante su modelo y dejar que el ORM traduzca la operación a la base de datos."
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Qué afirmaciones de las siguientes son verdaderas respecto a Nginx?",
+    "opciones": [
+      "A. Es un proxy inverso",
+      "B. Es de software libre",
+      "C. Es el más recomendado para Odoo",
+      "D. Todas las anteriores son correctas"
+    ],
+    "respuesta_correcta": "D. Todas las anteriores son correctas",
+    "explicacion": "Nginx es software libre que puede actuar como proxy inverso delante de Odoo. Por ejemplo, recibe las solicitudes HTTPS y las reenvía al servidor de la aplicación. La documentación de Odoo muestra Nginx en ejemplos de despliegue. La herramienta adecuada depende de la infraestructura."
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Qué afirmaciones son ciertas acerca de los informes en Odoo?",
+    "opciones": [
+      "A. Se encuentras normalmente alojados en la carpeta reports",
+      "B. Se usa el lenguaje Qweb",
+      "C. Han de estar declarados en el fichero _manifest_.py",
+      "D. Todas son correctas"
+    ],
+    "respuesta_correcta": "D. Todas son correctas",
+    "explicacion": "Odoo usa plantillas QWeb para generar informes, como una factura en PDF. Los ficheros pueden organizarse en una carpeta dedicada a informes y se incluyen en el apartado data de __manifest__.py para que Odoo los cargue si forman parte del módulo."
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Qué afirmaciones son ciertos respecto a la gestión de accesos a las vistas?",
+    "opciones": [
+      "A. Se debe añadir una línea en el fichero security.xml para cada grupo de usuario al que se permite el acceso",
+      "B. Se debe añadir una línea en el fichero _init.pyp ara cada grupo de usuario al que se permite el acceso",
+      "C. Los permisos de cada grupo se definen en un fichero xml",
+      "D. Se debe añadir una línea en el fichero _init.py así como en el security.xml para cada grupo de usuario al que se permite el acceso"
+    ],
+    "respuesta_correcta": "A. Se debe añadir una línea en el fichero security.xml para cada grupo de usuario al que se permite el acceso",
+    "explicacion": "Los grupos se pueden declarar como registros en un XML de seguridad y referenciar desde las vistas o elementos que deban mostrarse a ese grupo. Por ejemplo, puedes reservar un botón para responsables de compras. Para proteger los datos también hacen falta los permisos de modelo y las reglas de registro que correspondan."
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Qué beneficios puede aportar un sistema de ERP a una empresa?",
+    "opciones": [
+      "A. Mayor eficiencia operativa y reducción de costos",
+      "B. Incremento de los conflictos internos y disminución de la productividad",
+      "C. Aumento de la burocracia y pérdida de información importante",
+      "D. Menor impacto en las redes sociales"
+    ],
+    "respuesta_correcta": "A. Mayor eficiencia operativa y reducción de costos",
+    "explicacion": "Un ERP puede reducir trabajo duplicado porque varios departamentos usan datos conectados. Por ejemplo, un pedido confirmado puede reservar existencias y alimentar la facturación sin volver a escribir los datos. El ahorro depende de cómo se configuren los procesos y de la calidad de la implantación."
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Qué comando podemos usar para realizar copias de seguridad de un ERP?",
+    "opciones": [
+      "A. pgAdmin4",
+      "B. pg_dump",
+      "C. cron",
+      "D. dump_pg"
+    ],
+    "respuesta_correcta": "B. pg_dump",
+    "explicacion": "pg_dump exporta una base de datos PostgreSQL para poder restaurarla más tarde. En una instalación de Odoo, eso protege los datos de la base. Si existen adjuntos guardados en el filestore, una copia completa también debe incluir ese almacén de archivos."
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Qué directorio básico de Odoo contiene archivos xml y csv que definen permisos de los grupos y reglas de seguridad?",
+    "opciones": [
+      "A. Security/",
+      "B. Report/",
+      "C. Controllers/",
+      "D. Views/"
+    ],
+    "respuesta_correcta": "A. Security/",
+    "explicacion": "La carpeta security suele reunir la configuración de acceso de un módulo. Por ejemplo, el XML puede declarar grupos y reglas de registro y el CSV puede indicar qué grupos pueden leer, crear, editar o eliminar registros de un modelo."
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Qué es BPR?",
+    "opciones": [
+      "A. Ingeniería de procesos de negocios en donde se evalúan los procesos de negocios implantados en una empresa",
+      "B. Es un concepto de inteligencia de negocio para definir los KPI",
+      "C. Es un proceso de auditoria informática para definir los accesos a los diferentes módulos y vistas de Odoo",
+      "D. Es la mejora de procesos sólo aplicable a el departamento de facturación"
+    ],
+    "respuesta_correcta": "A. Ingeniería de procesos de negocios en donde se evalúan los procesos de negocios implantados en una empresa",
+    "explicacion": "BPR significa Business Process Reengineering, o reingeniería de procesos de negocio. Analiza cómo se trabaja y rediseña procesos para lograr mejoras de fondo. Por ejemplo, puede sustituir varias aprobaciones manuales de compras por un flujo único definido según importe y responsabilidad."
+  },
+  {
+    "id": 22,
+    "pregunta": "¿Qué es un proxy inverso?",
+    "opciones": [
+      "A. Una biblioteca para Python",
+      "B. Un servicio intermediario entre solicitudes cliente y servidores",
+      "C. Un modelo de programación",
+      "D. Es un algoritmo de encriptación"
+    ],
+    "respuesta_correcta": "B. Un servicio intermediario entre solicitudes cliente y servidores",
+    "explicacion": "Un proxy inverso recibe solicitudes dirigidas a un servicio y las envía al servidor que las procesa. Por ejemplo, Nginx puede recibir una conexión HTTPS y reenviar la petición a Odoo. Desde el navegador se ve el punto de entrada público, mientras los servidores internos quedan detrás."
+  },
+  {
+    "id": 23,
+    "pregunta": "¿Qué es Werkzeug?",
+    "opciones": [
+      "A. Biblioteca para Python de utilidades WSGI que por lo general intermedia entre servidores web y scripts de Python",
+      "B. Biblioteca de Pyton para la personalización de informes",
+      "C. Herramienta para la creación de páginas web con tecnología Odoo",
+      "D. Es un modulo especifico de la parte de contabilidad"
+    ],
+    "respuesta_correcta": "A. Biblioteca para Python de utilidades WSGI que por lo general intermedia entre servidores web y scripts de Python",
+    "explicacion": "Werkzeug es una biblioteca de utilidades para aplicaciones web Python que usan WSGI, la interfaz entre el servidor y la aplicación. Por ejemplo, ofrece objetos para leer una solicitud HTTP y construir su respuesta. Odoo aprovecha utilidades de esa biblioteca en su capa web."
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Qué fichero de Odoo contiene metadatos y declaración de ficheros xml que deben ser cargador?",
+    "opciones": [
+      "A. __init__.py",
+      "B. __manifest__.py",
+      "C. Models.py",
+      "D. Cualquiera de las anteriores"
+    ],
+    "respuesta_correcta": "B. __manifest__.py",
+    "explicacion": "__manifest__.py contiene metadatos de un módulo, como su nombre, versión y dependencias. También indica en data los archivos que debe cargar Odoo, por ejemplo views/pedido.xml. __init__.py se utiliza para importar código Python del módulo."
+  },
+  {
+    "id": 25,
+    "pregunta": "Algunos de los departamentos que utilizan ERP son:",
+    "opciones": [
+      "A. Contabilidad, finanzas y marketing.",
+      "B. Recursos humanos y CRM.",
+      "C. Gestión de almacén, de la producción y de proyectos.",
+      "D. Todas son correctas."
+    ],
+    "respuesta_correcta": "D. Todas son correctas.",
+    "explicacion": "Un ERP conecta operaciones de distintos departamentos. Por ejemplo, una venta puede afectar al almacén, generar una factura para Contabilidad y actualizar el historial del cliente. Compras, Proyectos, Recursos Humanos y Producción también pueden tener módulos que compartan información."
+  },
+  {
+    "id": 26,
+    "pregunta": "El almacén masivo de datos altamente estructurado es:",
+    "opciones": [
+      "A. OLAP.",
+      "B. DataWareHouse.",
+      "C. DataMining.",
+      "D. KPI."
+    ],
+    "respuesta_correcta": "B. DataWareHouse.",
+    "explicacion": "Un almacén de datos, o data warehouse, integra información organizada para analizarla. Por ejemplo, puede reunir años de ventas de varias tiendas y permitir compararlas por mes. OLAP es una forma de analizar los datos, y un KPI es un indicador usado para medir resultados."
+  },
+  {
+    "id": 27,
+    "pregunta": "El archivo XML corresponde, dentro del Modelo Vista Controlador, al:",
+    "opciones": [
+      "A. Modelo.",
+      "B. Vista.",
+      "C. Controlador.",
+      "D. Todas las anteriores son incorrectas."
+    ],
+    "respuesta_correcta": "B. Vista.",
+    "explicacion": "En Odoo, una vista puede definirse en XML para indicar cómo se muestran los campos. Por ejemplo, una vista de formulario ordena nombre, teléfono y correo de un contacto. XML también sirve para declarar otros registros, así que un archivo XML no siempre es una vista."
+  },
+  {
+    "id": 28,
+    "pregunta": "El CRM está orientado a:",
+    "opciones": [
+      "A. La empresa.",
+      "B. Las ventas.",
+      "C. El cliente.",
+      "D. Todas son correctas."
+    ],
+    "respuesta_correcta": "C. El cliente.",
+    "explicacion": "Un CRM organiza la relación con el cliente antes, durante y después de una venta. Por ejemplo, registra el contacto, el seguimiento de una oportunidad y las conversaciones con el equipo comercial. Las ventas forman parte de esa relación, que tiene al cliente como eje."
+  },
+  {
+    "id": 29,
+    "pregunta": "El lenguaje utilizado en el producto Odoo es:",
+    "opciones": [
+      "A. Python.",
+      "B. PHP.",
+      "C. Java.",
+      "D. C++."
+    ],
+    "respuesta_correcta": "A. Python.",
+    "explicacion": "Python es el lenguaje principal del servidor de Odoo. Por ejemplo, sus modelos de negocio y controladores HTTP se programan en Python. También intervienen XML en muchas vistas, JavaScript en el cliente web y PostgreSQL para almacenar los datos."
+  },
+  {
+    "id": 30,
+    "pregunta": "En cuanto a los modelos de Odoo, ¿Qué tipo de campo relacional tienen una relación bidireccional de muchos a muchos?",
+    "opciones": [
+      "A. Many2one",
+      "B. Many2two",
+      "C. One2many",
+      "D. Many2many"
+    ],
+    "respuesta_correcta": "D. Many2many",
+    "explicacion": "Many2many representa una relación de muchos a muchos. Por ejemplo, una tarea admite varias etiquetas y una etiqueta puede pertenecer a varias tareas. Odoo guarda los enlaces en una tabla de relación. Para navegar en ambos sentidos desde los modelos se pueden definir campos correspondientes."
+  },
+  {
+    "id": 31,
+    "pregunta": "Indica cuál de las siguientes afirmaciones acerca de los campos calculados es verdadera:",
+    "opciones": [
+      "A. Deben ser refrescados en las vistas",
+      "B. Se deben de construir mediante métodos",
+      "C. Se deben de construir mediante funciones",
+      "D. Todas las anteriores son incorrectas."
+    ],
+    "respuesta_correcta": "B. Se deben de construir mediante métodos",
+    "explicacion": "Un campo calculado usa compute para señalar el método que lo obtiene. Por ejemplo, un método puede asignar el total multiplicando cantidad por precio. Con @api.depends puedes indicar que los cambios en esos campos hacen necesario recalcular el resultado."
+  },
+  {
+    "id": 32,
+    "pregunta": "La aplicación de contabilidad permite controlar:",
+    "opciones": [
+      "A. Liquidación de impuestos.",
+      "B. Planificación anticipada de inversiones y pagos.",
+      "C. Conocer la situación económica y financiera en tiempo real.",
+      "D. Todas son correctas."
+    ],
+    "respuesta_correcta": "D. Todas son correctas.",
+    "explicacion": "La contabilidad de un ERP reúne ingresos, gastos, pagos e impuestos. Por ejemplo, los registros de ventas alimentan el informe fiscal y el saldo pendiente de cobro ayuda a planificar pagos. Los informes reflejan la información registrada y dependen de que esté al día."
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Qué directorio básico de Odoo contiene archivos xml y csv que definen permisos de los grupos y reglas de seguridad?",
+    "opciones": [
+      "A. Report/",
+      "B. Security/",
+      "C. Controllers/",
+      "D. Views/"
+    ],
+    "respuesta_correcta": "B. Security/",
+    "explicacion": "En un módulo de Odoo se suele usar security/ para reunir los archivos de acceso. Por ejemplo, un XML puede crear un grupo y un CSV asignarle permisos sobre pedidos. Los controladores web y las definiciones de vistas se organizan por separado."
+  },
+  {
+    "id": 34,
+    "pregunta": "La aplicación de análisis de planificación y parte de horas permite:",
+    "opciones": [
+      "A. Automatizar el proceso de compra y confirmar los documentos recibidos",
+      "B. Gestionar en tiempo real el personal de una empresa",
+      "C. Registrar el tiempo y una descripción de las acciones realizadas",
+      "D. Todas son correctas"
+    ],
+    "respuesta_correcta": "C. Registrar el tiempo y una descripción de las acciones realizadas",
+    "explicacion": "Un parte de horas registra cuánto tiempo se dedicó a una tarea y qué trabajo se hizo. Por ejemplo, una persona puede anotar dos horas de revisión de un pedido, vinculadas a un proyecto. Esa información permite hacer seguimiento y, si procede, preparar la facturación."
+  },
+  {
+    "id": 35,
+    "pregunta": "La prueba de rendimiento en paralelo consiste en:",
+    "opciones": [
+      "A. Probar el nuevo ERP junto con una simulación en paralelo",
+      "B. Comprobar si existen disconformidades entre el ERP viejo y el nuevo",
+      "C. Bloquear el viejo ERP y empezar a funcionar con el nuevo sistema",
+      "D. Las opciones anteriores son falsas"
+    ],
+    "respuesta_correcta": "B. Comprobar si existen disconformidades entre el ERP viejo y el nuevo",
+    "explicacion": "En una prueba en paralelo, el ERP anterior y el nuevo procesan operaciones comparables durante un periodo. Por ejemplo, ambos calculan los totales de un conjunto de facturas. Comparar los resultados permite localizar diferencias antes de pasar al nuevo sistema."
+  },
+  {
+    "id": 36,
+    "pregunta": "Los objetos Python corresponden, dentro del Modelo Vista Controlador, al:",
+    "opciones": [
+      "A. Modelo.",
+      "B. Vista.",
+      "C. Controlador.",
+      "D. Todas son correctas."
+    ],
+    "respuesta_correcta": "C. Controlador.",
+    "explicacion": "Un controlador de Odoo puede ser una clase Python que recibe una solicitud web y decide cómo responder. Por ejemplo, sus rutas piden datos al modelo y devuelven una página. Los modelos de Odoo también se definen con clases Python. La responsabilidad de la clase es lo que determina su papel en MVC."
+  },
+  {
+    "id": 37,
+    "pregunta": "Los enfoques para definir los requisitos son:",
+    "opciones": [
+      "A. Dirigido al producto y dirigido al usuario",
+      "B. Dirigido al desarrollo y dirigido a una solución existente",
+      "C. Funcionales y no funcionales",
+      "D. Dirigido a objetivos y dirigido al desempeño"
+    ],
+    "respuesta_correcta": "A. Dirigido al producto y dirigido al usuario",
+    "explicacion": "Un enfoque dirigido al producto parte de las capacidades que debe ofrecer el sistema. Uno dirigido al usuario parte de las tareas y necesidades de quien lo usa. Por ejemplo, «exportar un CSV» describe una capacidad y «conciliar ventas cada viernes» expresa una necesidad de trabajo."
+  },
+  {
+    "id": 38,
+    "pregunta": "Señala la opción correcta:",
+    "opciones": [
+      "A. En Odoo, cualquier dato es accesible a través de modelos",
+      "B. Cada modelo es un objeto que contiene información descriptiva en campos",
+      "C. Existen tres tipos de modelos: Model, Transitorio y Abstracto",
+      "D. Todas son correctas"
+    ],
+    "respuesta_correcta": "D. Todas son correctas",
+    "explicacion": "En Odoo, los modelos describen datos y operaciones mediante campos y métodos. Model se usa para registros persistentes, TransientModel para datos temporales de asistentes y AbstractModel para compartir lógica entre otros modelos. Por ejemplo, un asistente puede usar TransientModel para guardar opciones durante su ejecución."
+  },
+  {
+    "id": 39,
+    "pregunta": "Marca la opción falsa sobre las secuencias en Odoo:",
+    "opciones": [
+      "A. Una secuencia en Odoo es un contador secuencial automático",
+      "B. Los campos de secuencia permiten numerar cualquier entidad",
+      "C. Las secuencias en Odoo generan automáticamente un número consecutivo",
+      "D. Las secuencias se componen únicamente de un prefijo y un elemento de relleno"
+    ],
+    "respuesta_correcta": "D. Las secuencias se componen únicamente de un prefijo y un elemento de relleno",
+    "explicacion": "El prefijo y el relleno solo determinan la forma del identificador. El contador da el valor que cambia y puede añadirse un sufijo. Por ejemplo, en FAC-0007 el 7 procede del contador y los ceros completan el ancho configurado. Por eso la afirmación que limita la secuencia a prefijo y relleno es falsa."
+  },
+  {
+    "id": 40,
+    "pregunta": "Las vistas son, en Odoo, objetos de:",
+    "opciones": [
+      "A. ir.ui.menu",
+      "B. ir.ui.view",
+      "C. ui.ir.view",
+      "D. ir_ui_view"
+    ],
+    "respuesta_correcta": "B. ir.ui.view",
+    "explicacion": "ir.ui.view es el modelo que registra las definiciones de vista. Por ejemplo, contiene el XML que describe qué campos se ven en el formulario de un contacto. ir.ui.menu define entradas de navegación. ir_ui_view corresponde a la forma habitual del nombre de tabla, no al identificador del modelo."
+  },
+  {
     "id": 41,
     "pregunta": "Algunos de los beneficios de las mejoras de las operaciones comerciales son:",
     "opciones": [
@@ -430,7 +910,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Aplicación de empleados"
     ],
     "respuesta_correcta": "B. Aplicación de facturación",
-    "explicacion": "La aplicación de facturación transforma servicios, horas registradas o condiciones de un contrato en facturas para el cliente. También permite controlar su estado y, cuando se habilitan proveedores de pago, ofrecer el abono online desde el portal del cliente."
+    "explicacion": "La aplicación de facturación permite convertir horas, servicios o contratos en facturas. Por ejemplo, un consultor puede facturar las horas registradas en un proyecto y controlar qué facturas siguen pendientes. Si se configura un proveedor de pago, el cliente puede abonarlas en línea."
   },
   {
     "id": 77,
@@ -502,7 +982,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Configuración del sistema"
     ],
     "respuesta_correcta": "C. Corrección del software.",
-    "explicacion": "Una implantación incluye configurar el sistema, migrar los datos y formar a las personas que lo utilizarán. La corrección del producto base corresponde al mantenimiento o desarrollo del software, no a una tarea ordinaria del proceso de implantación en la empresa."
+    "explicacion": "Implantar un ERP suele incluir configurarlo, migrar datos y formar a los usuarios. Por ejemplo, cargar el inventario inicial y preparar los permisos del almacén son tareas de implantación. Corregir un fallo del producto base corresponde a su mantenimiento, aunque se detecte durante el despliegue."
   },
   {
     "id": 83,
@@ -538,7 +1018,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Las opciones anteriores son falsas"
     ],
     "respuesta_correcta": "B. Comprobar si existen disconformidades entre el ERP viejo y el nuevo",
-    "explicacion": "En una ejecución paralela, el sistema antiguo y el nuevo procesan durante un tiempo operaciones comparables. Contrastar sus resultados permite detectar diferencias, validar datos y procesos y reducir el riesgo antes de retirar definitivamente el ERP anterior."
+    "explicacion": "En una ejecución en paralelo, el ERP anterior y el nuevo procesan datos comparables durante un periodo. Por ejemplo, se pueden calcular las facturas del mismo día en ambos y comparar los totales. Si hay diferencias, se investigan antes de retirar el sistema anterior."
   },
   {
     "id": 86,
@@ -550,7 +1030,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. La organización del mismo"
     ],
     "respuesta_correcta": "A. La facilidad y satisfacción subjetiva",
-    "explicacion": "La usabilidad valora si las personas pueden aprender y utilizar el sistema con eficacia, eficiencia y satisfacción. En un ERP importa que las tareas sean comprensibles, que la interacción resulte manejable y que la experiencia percibida sea adecuada."
+    "explicacion": "La usabilidad mide si las personas completan una tarea con eficacia, esfuerzo razonable y satisfacción. Por ejemplo, se puede observar cuánto tarda un empleado en registrar una factura, cuántos errores comete y cómo valora el proceso. Así se evalúa la facilidad de uso en tareas concretas."
   },
   {
     "id": 87,
@@ -562,7 +1042,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Todas son correctas"
     ],
     "respuesta_correcta": "D. Todas son correctas",
-    "explicacion": "Elegir una solución que no encaja, fijar objetivos poco realistas y excluir a los usuarios generan retrabajo, personalizaciones, resistencia al cambio y retrasos. Todos estos factores pueden aumentar el coste real y reducir el valor obtenido de la implantación."
+    "explicacion": "Los costes pueden crecer cuando el ERP no se ajusta al negocio, se fijan plazos poco realistas o no se escucha a los usuarios. Por ejemplo, si se descubre al final que el almacén necesita registrar lotes, es posible que haya que rehacer procesos y repetir formación y pruebas."
   },
   {
     "id": 88,
@@ -586,7 +1066,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Todas son correctas"
     ],
     "respuesta_correcta": "D. Todas son correctas",
-    "explicacion": "El trabajo inicial de consultoría analiza la situación de la empresa, delimita el alcance funcional necesario y aporta información para seleccionar el sistema. Los tres resultados están relacionados y sirven de base para planificar la implantación."
+    "explicacion": "La consultoría inicial describe cómo trabaja la empresa, delimita qué procesos necesita cubrir y reúne criterios para seleccionar un ERP. Por ejemplo, entrevistar a compras y almacén puede revelar un problema de inventario y convertirlo en un requisito para la implantación."
   },
   {
     "id": 90,
@@ -598,7 +1078,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Se deben tener en cuenta todos los mencionados"
     ],
     "respuesta_correcta": "D. Se deben tener en cuenta todos los mencionados",
-    "explicacion": "La elección debe valorar el esfuerzo de migración y adaptación, la información que ofrecerán los informes y las características de uso del sistema. Considerar conjuntamente estos factores permite estimar mejor el coste, la utilidad y la aceptación del ERP."
+    "explicacion": "Al elegir un ERP hay que valorar la migración, la información de sus informes y el uso diario. Por ejemplo, un sistema con buenos informes puede suponer más trabajo si exige convertir mucho inventario histórico. Comparar estos factores ayuda a estimar el coste y la utilidad reales."
   },
   {
     "id": 91,
@@ -622,7 +1102,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Res_users"
     ],
     "respuesta_correcta": "B. Res_partner",
-    "explicacion": "Odoo agrupa personas y organizaciones en el modelo res.partner, que sirve para representar contactos, clientes y proveedores. Al convertir el nombre del modelo en una tabla de PostgreSQL, el punto se sustituye por un guion bajo: res.partner pasa a res_partner."
+    "explicacion": "En Odoo, res.partner representa personas y organizaciones, como contactos, clientes y proveedores. Su tabla es res_partner. Las credenciales y los datos de inicio de sesión pertenecen a res.users, que se vincula con el contacto correspondiente. Cuenta de usuario y contacto cumplen funciones distintas."
   },
   {
     "id": 93,
@@ -670,7 +1150,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Ninguna"
     ],
     "respuesta_correcta": "C. Un lenguaje de descripción de datos como XML.",
-    "explicacion": "Las vistas de Odoo se definen mediante estructuras XML que describen los componentes y campos que aparecerán en pantalla. XML no consulta la base de datos como SQL: organiza y declara la estructura de la interfaz que Odoo debe representar."
+    "explicacion": "Las vistas de Odoo se describen en XML. Por ejemplo, una vista de formulario puede incluir el campo name y agruparlo con otros bajo una sección. Esa definición organiza la presentación; el modelo y su ORM se encargan de recuperar o guardar los datos."
   },
   {
     "id": 97,
@@ -682,7 +1162,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. account.invoice"
     ],
     "respuesta_correcta": "B. res.grupos",
-    "explicacion": "Los nombres técnicos de los modelos siguen identificadores concretos y no se traducen libremente. El modelo de grupos de usuarios se denomina res.groups, en inglés y en plural; por eso res.grupos no identifica ese objeto de Odoo."
+    "explicacion": "Los nombres técnicos de Odoo son identificadores que deben usarse tal cual. Por ejemplo, los grupos de acceso se representan con res.groups. Si escribes res.grupos en una referencia, el sistema no encuentra el modelo, aunque la interfaz muestre nombres en español."
   },
   {
     "id": 98,
@@ -754,7 +1234,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. init_.py y manifest_.py"
     ],
     "respuesta_correcta": "C. __init__.py y __manifest__.py",
-    "explicacion": "__init__.py convierte la carpeta del módulo en un paquete Python e importa sus componentes. __manifest__.py identifica el módulo ante Odoo y declara datos como su nombre, dependencias y archivos que deben cargarse."
+    "explicacion": "__init__.py importa módulos Python del complemento, como su paquete models. __manifest__.py describe el complemento ante Odoo: declara su nombre, dependencias y archivos que se cargan. Por ejemplo, puedes importar un modelo en el primero y declarar sus vistas XML en el segundo."
   },
   {
     "id": 104,
@@ -766,7 +1246,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Directa y jerárquica"
     ],
     "respuesta_correcta": "C. Base y de extensión",
-    "explicacion": "Una vista base proporciona la arquitectura principal que debe resolverse. Una vista de extensión hereda otra vista y aplica sobre ella modificaciones localizadas, normalmente mediante expresiones XPath, sin reemplazar toda su definición."
+    "explicacion": "Una vista primaria define la arquitectura que sirve como base. Una vista de extensión aplica cambios sobre una vista heredada, por ejemplo añadir un campo después de otro mediante XPath. Formulario, lista y Kanban son tipos de visualización, no modos de herencia."
   },
   {
     "id": 105,
@@ -778,7 +1258,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Todas son correctas"
     ],
     "respuesta_correcta": "D. Todas son correctas",
-    "explicacion": "La estructura funcional de un módulo puede combinar modelos y lógica en Python, datos y vistas en XML y elementos configurados desde las herramientas gráficas de Odoo. Cada vía interviene en una parte distinta de la construcción o personalización del módulo."
+    "explicacion": "Un módulo puede combinar lógica y modelos en Python con vistas y datos declarados en XML. Las herramientas visuales también permiten configurar elementos de la interfaz. Por ejemplo, un campo puede definirse en Python, mostrarse en una vista XML y reordenarse con una herramienta gráfica compatible."
   },
   {
     "id": 106,
@@ -790,7 +1270,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. CVS"
     ],
     "respuesta_correcta": "C. CSV",
-    "explicacion": "Los permisos de acceso a los modelos suelen declararse en el archivo security/ir.model.access.csv. Cada fila relaciona un modelo y un grupo con los permisos de lectura, escritura, creación y eliminación que se le conceden."
+    "explicacion": "ir.model.access.csv define permisos sobre modelos. Por ejemplo, una fila puede permitir a un grupo leer y crear pedidos sin autorizarle a borrarlos. Estos permisos se aplican al modelo completo; las reglas de registro pueden limitar además qué filas puede ver cada persona."
   },
   {
     "id": 107,
@@ -802,7 +1282,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. En el directorio raíz"
     ],
     "respuesta_correcta": "B. En el directorio reports",
-    "explicacion": "La carpeta reports agrupa normalmente las plantillas y definiciones relacionadas con los informes del módulo. Separarlas de security, views y otros componentes facilita mantener una estructura clara y localizar cada tipo de recurso."
+    "explicacion": "Un módulo puede agrupar definiciones y plantillas de informes en un directorio dedicado, como reports. Por ejemplo, allí puede guardar el XML de una plantilla de factura. Odoo carga los ficheros declarados en el manifiesto, por lo que el nombre de la carpeta es una convención de organización."
   },
   {
     "id": 108,
@@ -814,7 +1294,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Para crear módulos en Odoo"
     ],
     "respuesta_correcta": "D. Para crear módulos en Odoo",
-    "explicacion": "El subcomando scaffold genera una plantilla inicial de módulo con carpetas y archivos habituales. Sirve como punto de partida para el desarrollo y evita tener que crear manualmente toda la estructura básica."
+    "explicacion": "En Odoo, scaffold prepara la estructura inicial de un módulo. Por ejemplo, crea un manifiesto, archivos de inicialización y carpetas que puedes completar con tus propios modelos y vistas. El comando prepara el proyecto; todavía hay que implementar e instalar el módulo."
   },
   {
     "id": 109,
@@ -826,7 +1306,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "B. Se deben construir mediante métodos",
-    "explicacion": "Un campo calculado indica mediante el atributo compute el método del modelo que obtiene su valor. Ese método asigna el resultado al campo y puede declarar con depends qué otros campos deben provocar su recálculo."
+    "explicacion": "Un campo calculado usa compute para señalar el método que lo calcula. Por ejemplo, el importe de una línea puede obtenerse multiplicando cantidad por precio. El método asigna el resultado y @api.depends puede indicar que se vuelva a calcular cuando cambien esos datos."
   },
   {
     "id": 110,
@@ -838,7 +1318,7 @@ const preguntasSistemasGestionEmpresarial = [
       "D. ir_ui_view"
     ],
     "respuesta_correcta": "B. ir.ui.view",
-    "explicacion": "Las definiciones de vista se almacenan como registros del modelo ir.ui.view. Cada registro asocia una arquitectura de interfaz con un modelo y un tipo de visualización, además de gestionar aspectos como la prioridad y la herencia."
+    "explicacion": "ir.ui.view es el modelo donde Odoo registra las definiciones de vista. Por ejemplo, una vista puede definir qué campos muestra el formulario de res.partner y cómo se agrupan. Los datos del contacto pertenecen a su modelo; la vista describe cómo se presentan."
   },
   {
     "id": 111,

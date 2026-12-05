@@ -140,7 +140,7 @@
         "D. back()"
       ],
       "respuesta_correcta": "B. rollback()",
-      "explicacion": "rollback() cancela los cambios de la transacción actual que todavía no se han confirmado y devuelve los datos al estado anterior a esa unidad de trabajo. commit(), en cambio, hace permanentes los cambios realizados."
+      "explicacion": "rollback() deshace los cambios no confirmados de la transacción actual. Por ejemplo, si una compra actualiza el stock pero falla al registrar el pedido, el programa puede deshacer ambos cambios mientras sigan en la misma transacción. commit() confirma el conjunto."
     },
     {
       "numeroOriginal": 4,
@@ -153,7 +153,7 @@
         "D. set"
       ],
       "respuesta_correcta": "C. let",
-      "explicacion": "En una expresión FLWOR de XQuery, let vincula una variable al resultado completo de una expresión. La variable se escribe con el prefijo $, puede reutilizarse en las cláusulas posteriores y no implica una iteración por cada elemento."
+      "explicacion": "let vincula una variable al resultado completo de una expresión. Por ejemplo, let $libros := /catalogo/libro permite usar $libros para referirse al conjunto de libros seleccionado. for crea una vinculación por elemento, por lo que cumple una función distinta."
     },
     {
       "numeroOriginal": 5,
@@ -166,7 +166,7 @@
         "D. Evalúa una expresión y devuelve los resultados"
       ],
       "respuesta_correcta": "A. Vincula variables de forma iterativa",
-      "explicacion": "La cláusula for recorre una secuencia y crea una vinculación de la variable para cada elemento. order by se ocupa de ordenar, where filtra los resultados y return construye el resultado que se devuelve."
+      "explicacion": "En XQuery, for vincula la variable una vez por cada elemento de la secuencia. Por ejemplo, for $l in /catalogo/libro return $l/titulo obtiene el título de cada libro. where puede filtrar esas vinculaciones y order by puede ordenarlas."
     },
     {
       "numeroOriginal": 6,
@@ -179,7 +179,7 @@
         "D. Ninguna de las respuestas anteriores es correcta."
       ],
       "respuesta_correcta": "C. Las respuestas A y B son correctas.",
-      "explicacion": "XQJ proporciona una interfaz Java para ejecutar XQuery sobre fuentes de datos XML. XML:DB define otra API para acceder a colecciones y recursos de bases de datos XML. Ambas permiten que una aplicación trabaje con sistemas nativos de XML."
+      "explicacion": "XQJ permite a un programa Java ejecutar consultas XQuery y leer sus resultados. XML:DB ofrece operaciones sobre colecciones y documentos XML. Por ejemplo, una aplicación puede usar una API para consultar todos los títulos y la otra para organizar los documentos en colecciones."
     },
     {
       "numeroOriginal": 7,
@@ -205,7 +205,7 @@
         "D. Inserta los datos de un nuevo elemento"
       ],
       "respuesta_correcta": "D. Inserta los datos de un nuevo elemento",
-      "explicacion": "La operación de inserción de XQuery Update añade uno o varios nodos nuevos en la posición indicada del documento XML. No reemplaza ni elimina el elemento existente y tampoco se limita a consultar los datos."
+      "explicacion": "La operación insert de XQuery Update añade nodos en una posición especificada. Por ejemplo, puede añadir un contacto nuevo dentro de una agenda conservando los contactos existentes. Para sustituir un nodo por otro se utiliza una operación de reemplazo."
     },
     {
       "numeroOriginal": 9,
@@ -218,7 +218,7 @@
         "D. HTML"
       ],
       "respuesta_correcta": "C. XQuery",
-      "explicacion": "XQuery está diseñado para consultar y transformar información XML. Puede localizar nodos mediante expresiones XPath y organizar consultas más completas con cláusulas FLWOR."
+      "explicacion": "XQuery consulta datos XML y permite construir un resultado nuevo. Por ejemplo, puede seleccionar libros de un autor y devolver sus títulos como una lista ordenada de elementos. XPath se usa dentro de XQuery para localizar los nodos que se necesitan."
     },
     {
       "numeroOriginal": 10,
@@ -231,7 +231,7 @@
         "D. Oracle"
       ],
       "respuesta_correcta": "A. eXist.",
-      "explicacion": "eXist-db es una base de datos nativa de XML: conserva los documentos XML en colecciones y permite consultarlos con XQuery, además de ofrecer indexación y APIs de acceso."
+      "explicacion": "eXist-db guarda documentos XML directamente dentro de colecciones. Por ejemplo, una colección de catálogos se puede consultar con XQuery para encontrar productos por categoría. El documento XML mantiene su estructura y el motor puede indexarla para acelerar las búsquedas."
     }
   ]
 }

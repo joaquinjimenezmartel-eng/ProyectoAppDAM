@@ -32,7 +32,7 @@
         "D. Todas las anteriores son incorrectas."
       ],
       "respuesta_correcta": "C. 2^16",
-      "explicacion": "La cabecera UDP reserva 16 bits para indicar la longitud total del datagrama, incluida su propia cabecera. Por eso el test expresa el límite con 2^16; el mayor valor que puede codificarse en esos 16 bits es 65.535 bytes. En la práctica, el tamaño útil de los datos es menor porque hay que descontar las cabeceras y pueden existir límites adicionales en la red."
+      "explicacion": "Un campo de 16 bits tiene 2¹⁶ valores posibles, de 0 a 65.535. En UDP esa longitud incluye la cabecera. Si se usa IPv4 con una cabecera IP de 20 bytes, se descuentan también esos 20 bytes y los 8 bytes de UDP, por lo que la carga útil máxima es de 65.507 bytes."
     },
     {
       "numeroOriginal": 2,
@@ -110,7 +110,7 @@
         "D. Todas son incorrectas"
       ],
       "respuesta_correcta": "B. Se reciben normalmente en un puerto del sistema o registrado en el servidor",
-      "explicacion": "Un servidor suele escuchar en un puerto asociado a su servicio, dentro del rango de puertos del sistema o de puertos registrados. El cliente inicia la conexión desde un puerto efímero asignado temporalmente por su sistema operativo, no normalmente desde un puerto del sistema. La combinación de direcciones IP y puertos permite distinguir cada conexión TCP."
+      "explicacion": "El servidor espera conexiones TCP en el puerto asignado al servicio. Por ejemplo, un servidor HTTPS suele escuchar en el 443. El cliente normalmente recibe un puerto temporal, llamado efímero. Esos puertos, junto con las direcciones IP, distinguen las conexiones."
     },
     {
       "numeroOriginal": 8,

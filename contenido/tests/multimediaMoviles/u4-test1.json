@@ -99,7 +99,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "C. GridLayout.",
-      "explicacion": "En un GridLayout, layout_rowSpan indica cuántas filas ocupa un elemento hijo. Si su valor es mayor que uno, el elemento se extiende verticalmente por varias celdas de la cuadrícula."
+      "explicacion": "En un GridLayout, android:layout_rowSpan indica cuántas filas consecutivas abarca una vista. Por ejemplo, una imagen con rowSpan de 2 puede ocupar el espacio de dos filas de la misma columna. layout_columnSpan hace lo equivalente a lo ancho."
     },
     {
       "numeroOriginal": 2,
@@ -125,7 +125,7 @@
         "D. Todas las anteriores son correctas."
       ],
       "respuesta_correcta": "B. Alineación con respecto al control.",
-      "explicacion": "En un RelativeLayout, layout_alignTop alinea el borde superior de una vista con el borde superior de otra vista identificada como referencia. Por tanto, expresa una regla de alineación respecto a otro control."
+      "explicacion": "En RelativeLayout, layout_alignTop coloca el borde superior de una vista a la misma altura que el de otra. Por ejemplo, puede alinear el inicio de dos botones de diferente altura. Para alinearlo con la parte superior del contenedor existe layout_alignParentTop."
     },
     {
       "numeroOriginal": 4,
@@ -138,7 +138,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "C. TableLayout.",
-      "explicacion": "Dentro de una tabla, layout_span permite que una celda de un TableRow ocupe varias columnas consecutivas. Se utiliza en la estructura formada por TableLayout y sus filas."
+      "explicacion": "En una tabla Android, layout_span se aplica a una vista hija de TableRow. Por ejemplo, ponerlo a 2 hace que una celda se extienda sobre dos columnas consecutivas. TableLayout organiza el conjunto de filas y TableRow determina la posición de cada celda."
     },
     {
       "numeroOriginal": 5,

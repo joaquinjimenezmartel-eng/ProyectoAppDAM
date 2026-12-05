@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "asignaturaId": "accesoDatos",
+  "testId": "examen-final",
+  "fuente": "Examen Final.pdf",
+  "tipo": "examen-final",
+  "notasRevision": [
+    {
+      "numeroOriginal": 4,
+      "id": 4,
+      "respuestaSeleccionadaIncorrecta": "D. XQConnection",
+      "respuestaCorrectaIndicada": "C. XQExpression",
+      "incidencia": "El intento selecciona D y la revisión indica C. La documentación de XQJ distingue la conexión que crea el objeto de la expresión que ejecuta la consulta."
+    },
+    {
+      "numeroOriginal": 23,
+      "id": 23,
+      "incidencia": "Se conserva A. La clase File también ofrece createNewFile(), por lo que la explicación distingue consultar, crear un archivo vacío y abrir su contenido."
+    },
+    {
+      "numeroOriginal": 36,
+      "id": 36,
+      "incidencia": "Se conserva C. Las bases NoSQL pueden ofrecer transacciones y validación de datos según el gestor."
+    }
+  ],
+  "referenciasExplicaciones": [
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/Connection.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/Statement.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.xml/javax/xml/parsers/DocumentBuilderFactory.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.xml/javax/xml/transform/Transformer.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/File.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/InputStreamReader.html",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.xml/org/w3c/dom/Node.html",
+    "https://docs.oracle.com/en/database/oracle/oracle-database/19/jaxml/javax/xml/xquery/XQConnection.html",
+    "https://docs.oracle.com/en/database/oracle/oracle-database/19/jaxml/javax/xml/xquery/XQExpression.html",
+    "https://docs.oracle.com/en/database/oracle/oracle-database/19/adobj/Sql-object-types-and-references.html",
+    "https://jakarta.ee/specifications/persistence/3.2/jakarta-persistence-spec-3.2",
+    "https://www.w3.org/TR/xquery-31/",
+    "https://www.sqlite.org/onefile.html",
+    "https://www.mongodb.com/docs/manual/core/transactions/",
+    "https://www.mongodb.com/docs/manual/core/schema-validation/",
+    "https://exist-db.org/exist/apps/doc/"
+  ],
+  "preguntas": [
+    {
+      "numeroOriginal": 1,
+      "id": 1,
+      "pregunta": "¿Cómo podemos desactivar la confirmación automática de una transacción?",
+      "opciones": [
+        "A. setAutoCommit(false)",
+        "B. setAutoCommit(true)",
+        "C. Commit",
+        "D. Rollback"
+      ],
+      "respuesta_correcta": "A. setAutoCommit(false)",
+      "explicacion": "Una conexión JDBC suele empezar con confirmación automática. Con setAutoCommit(false) puedes agrupar varias operaciones en una transacción. Por ejemplo, al transferir saldo entre dos cuentas, confirmas ambos cambios con commit() si han funcionado o los deshaces con rollback() si uno falla."
+    },
+    {
+      "numeroOriginal": 2,
+      "id": 2,
+      "pregunta": "¿Cómo podemos indicar desde java el schema de un xml para validar?",
+      "opciones": [
+        "A. setValidating()",
+        "B. setSchema()",
+        "C. setXML()",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "B. setSchema()",
+      "explicacion": "Para validar XML con un esquema XSD en Java, se puede cargar el XSD con SchemaFactory y asociar el objeto Schema mediante setSchema() en DocumentBuilderFactory. Al analizar el XML, el esquema permite detectar errores como un precio con letras cuando se esperaba un número."
+    },
+    {
+      "numeroOriginal": 3,
+      "id": 3,
+      "pregunta": "¿En qué capa del MVC actúan los servlets?",
+      "opciones": [
+        "A. Modelo",
+        "B. Vista",
+        "C. Controlador",
+        "D. Base de datos"
+      ],
+      "respuesta_correcta": "C. Controlador",
+      "explicacion": "En una aplicación web organizada según MVC, el servlet suele actuar como controlador. Por ejemplo, recibe la solicitud de consultar un pedido, pide los datos al modelo y envía el resultado a una vista que lo muestra. La lógica de negocio y la presentación se mantienen separadas."
+    },
+    {
+      "numeroOriginal": 4,
+      "id": 4,
+      "pregunta": "¿En XQJ que objeto es necesario para crear expresiones?",
+      "opciones": [
+        "A. Object",
+        "B. XMLStreamReader",
+        "C. XQExpression",
+        "D. XQConnection"
+      ],
+      "respuesta_correcta": "C. XQExpression",
+      "explicacion": "En XQJ, XQExpression es el objeto con el que se ejecuta una expresión de XQuery. Se obtiene llamando a createExpression() sobre XQConnection y luego se usa executeQuery() sobre la expresión. Así se distingue la conexión, que crea el objeto, de la expresión, que ejecuta la consulta."
+    },
+    {
+      "numeroOriginal": 5,
+      "id": 5,
+      "pregunta": "¿Qué características tienen que cumplir un JavaBeans?",
+      "opciones": [
+        "A. Implementar la interfaz serializable",
+        "B. Tener un constructor vacío",
+        "C. Las propiedades son de ámbito privado.",
+        "D. Todas las opciones son correctas."
+      ],
+      "respuesta_correcta": "D. Todas las opciones son correctas.",
+      "explicacion": "El patrón clásico JavaBeans usa un constructor sin parámetros, métodos de acceso como getNombre() y setNombre(), y suele guardar los datos en campos privados. Serializable permite guardar el estado del objeto. La propiedad que ve una herramienta se reconoce por sus métodos, aunque el campo interno sea privado."
+    },
+    {
+      "numeroOriginal": 6,
+      "id": 6,
+      "pregunta": "¿Qué es el DOM?",
+      "opciones": [
+        "A. Es un dominio de XML.",
+        "B. Es la representación de un documento XML en forma arbórea.",
+        "C. Es un API para validar documentos XML",
+        "D. Es una etiqueta de XML"
+      ],
+      "respuesta_correcta": "B. Es la representación de un documento XML en forma arbórea.",
+      "explicacion": "El DOM, o Modelo de Objetos del Documento, permite tratar un XML como un árbol. Por ejemplo, en <pedido><total>30</total></pedido>, pedido contiene el nodo total. Desde Java se puede recorrer ese árbol para leer o modificar los nodos, mientras que validar es comprobar que cumplen unas reglas."
+    },
+    {
+      "numeroOriginal": 7,
+      "id": 7,
+      "pregunta": "¿Qué es ODL?",
+      "opciones": [
+        "A. Lenguaje de consulta",
+        "B. Lenguaje de definición de objetos",
+        "C. Lenguaje de manipulación de datos",
+        "D. Lenguaje de programación"
+      ],
+      "respuesta_correcta": "B. Lenguaje de definición de objetos",
+      "explicacion": "ODL significa Object Definition Language. Describe el esquema de una base de datos de objetos, por ejemplo una clase Pedido con fecha y una relación con Cliente. Su función es definir cómo se organizan los objetos. Para consultarlos se pueden emplear lenguajes como OQL."
+    },
+    {
+      "numeroOriginal": 8,
+      "id": 8,
+      "pregunta": "¿Qué es un componente?",
+      "opciones": [
+        "A. Es un elemento gráfico, como un botón.",
+        "B. Es un módulo o parte de una aplicación que hace una función global.",
+        "C. Es un módulo o parte que realiza una función concreta.",
+        "D. Es un módulo o parte que realiza una función concreta y ofrece una interfaz para acceder."
+      ],
+      "respuesta_correcta": "D. Es un módulo o parte que realiza una función concreta y ofrece una interfaz para acceder.",
+      "explicacion": "Un componente encapsula una función y ofrece una interfaz con la que otras partes pueden usarla. Por ejemplo, un componente de facturación puede exponer crearFactura() y ocultar cómo calcula el importe. La interfaz actúa como contrato y permite usarlo sin conocer su implementación."
+    },
+    {
+      "numeroOriginal": 9,
+      "id": 9,
+      "pregunta": "¿Qué es un dato persistente?",
+      "opciones": [
+        "A. Son datos guardados en el almacenamiento secundario",
+        "B. Son datos guardados en el almacenamiento principal",
+        "C. Es un tipo de dato concreto",
+        "D. Son los datos que utiliza el procesador."
+      ],
+      "respuesta_correcta": "A. Son datos guardados en el almacenamiento secundario",
+      "explicacion": "Un dato es persistente si se conserva al cerrar la aplicación y puede recuperarse después. Por ejemplo, una preferencia almacenada en un archivo o en una base de datos reaparece al reiniciar. Un valor que solo existe en la memoria del proceso se pierde al terminarlo."
+    },
+    {
+      "numeroOriginal": 10,
+      "id": 10,
+      "pregunta": "¿Qué es un ORM?:",
+      "opciones": [
+        "A. Técnicas y herramientas para destruir un objeto según una correspondencia entre un objeto y una tabla de una base de datos relacional.",
+        "B. Técnicas y herramientas para persistir un objeto según una correspondencia entre un objeto y una tabla de una base de datos relacional.",
+        "C. Técnicas y herramientas para persistir una tabla según una correspondencia entre un fichero y una tabla de una base de datos relacional.",
+        "D. Es un organismo regional de mapeo."
+      ],
+      "respuesta_correcta": "B. Técnicas y herramientas para persistir un objeto según una correspondencia entre un objeto y una tabla de una base de datos relacional.",
+      "explicacion": "Un ORM conecta el modelo de objetos del programa con una base de datos relacional. Por ejemplo, una clase Cliente puede corresponder a una tabla y cada instancia a una fila. El ORM usa ese mapeo para guardar y recuperar objetos sin que tengas que reconstruirlos manualmente a partir de cada consulta."
+    },
+    {
+      "numeroOriginal": 11,
+      "id": 11,
+      "pregunta": "¿Qué hace falta para poder conectarse a un tipo de base de datos desde una aplicación?",
+      "opciones": [
+        "A. El usuario y contraseña",
+        "B. Un driver",
+        "C. Un cliente",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "B. Un driver",
+      "explicacion": "En JDBC, el driver es la biblioteca que se comunica con el gestor concreto. Por ejemplo, el driver de PostgreSQL traduce las operaciones de JDBC al protocolo que entiende ese servidor. La dirección y las credenciales indican a dónde conectarse y con qué identidad, y cumplen una función distinta."
+    },
+    {
+      "numeroOriginal": 12,
+      "id": 12,
+      "pregunta": "¿Qué hace la sentencia COMMIT en una transacción?",
+      "opciones": [
+        "A. Confirma todos los cambios realizados en el bloque de la transacción",
+        "B. Descarta todos los cambios realizados en el bloque de la transacción",
+        "C. Confirma la conexión con la base de datos",
+        "D. Descarta la conexión con la base de datos"
+      ],
+      "respuesta_correcta": "A. Confirma todos los cambios realizados en el bloque de la transacción",
+      "explicacion": "COMMIT confirma la transacción y conserva los cambios incluidos en ella. Por ejemplo, si has registrado un pedido y actualizado sus existencias dentro de la misma transacción, COMMIT confirma ambas operaciones. ROLLBACK descarta los cambios que siguen sin confirmar."
+    },
+    {
+      "numeroOriginal": 13,
+      "id": 13,
+      "pregunta": "¿Qué objeto necesitamos para poder transformar un documento XLM con XSL?",
+      "opciones": [
+        "A. DocumentBuilder",
+        "B. Validate",
+        "C. Parser",
+        "D. Transformer"
+      ],
+      "respuesta_correcta": "D. Transformer",
+      "explicacion": "En Java, Transformer aplica una hoja de estilo XSLT a un documento XML. Por ejemplo, puede tomar un catálogo XML y generar una tabla HTML con sus productos. DocumentBuilder sirve para analizar XML y obtener un árbol DOM. La transformación es una operación aparte."
+    },
+    {
+      "numeroOriginal": 14,
+      "id": 14,
+      "pregunta": "Como se puede dar persistencia de datos con XML:",
+      "opciones": [
+        "A. Mediante sistemas de ficheros.",
+        "B. Base de datos con soporte XML.",
+        "C. Base de datos nativas de XML.",
+        "D. Todas las respuestas anteriores son correctas."
+      ],
+      "respuesta_correcta": "D. Todas las respuestas anteriores son correctas.",
+      "explicacion": "Puedes guardar XML como un archivo, almacenarlo en un gestor que añade soporte XML o usar una base de datos que organice documentos XML de forma nativa. Por ejemplo, un catálogo pequeño puede vivir en catalogo.xml. Una colección que necesita búsquedas frecuentes puede beneficiarse de un motor de consultas e índices."
+    },
+    {
+      "numeroOriginal": 15,
+      "id": 15,
+      "pregunta": "Cuando finalizamos de operar con un fichero, es fundamental que se haga:",
+      "opciones": [
+        "A. Un salto con el método skip()",
+        "B. Una última lectura para llegar hasta el final.",
+        "C. Cerrar el buffer y el acceso con el método close()",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "C. Cerrar el buffer y el acceso con el método close()",
+      "explicacion": "close() libera el recurso de entrada o salida cuando terminas y, en un flujo de escritura con búfer, normalmente vacía los datos pendientes. Por ejemplo, un BufferedWriter debe cerrarse después de guardar un informe. En Java, try-with-resources permite que el cierre ocurra también si surge una excepción."
+    },
+    {
+      "numeroOriginal": 16,
+      "id": 16,
+      "pregunta": "El siguiente código: <% Date fecha = new Date(); %> pertenece a:",
+      "opciones": [
+        "A. Código php",
+        "B. Código java",
+        "C. Código html",
+        "D. Código xml"
+      ],
+      "respuesta_correcta": "B. Código java",
+      "explicacion": "Los delimitadores <% y %> en una página JSP encierran un fragmento de código Java ejecutado en el servidor. Dentro del fragmento, new Date() crea un objeto. Aunque la página también contenga HTML, esa declaración pertenece a Java y la procesa el servidor JSP."
+    },
+    {
+      "numeroOriginal": 17,
+      "id": 17,
+      "pregunta": "En una relación con cardinalidad N en una base de datos objeto se representará como:",
+      "opciones": [
+        "A. Un atributo único con operaciones de consulta y modificación dentro de la clase.",
+        "B. Un atributo con una colección, con operaciones de añadir, modificar y eliminar.",
+        "C. Un atributo enumerando, con operaciones de obtener elemento.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "B. Un atributo con una colección, con operaciones de añadir, modificar y eliminar.",
+      "explicacion": "Una cardinalidad N indica que un objeto puede relacionarse con varios. Por ejemplo, un Pedido puede tener una colección de líneas a la que se añaden o quitan elementos. Una sola referencia serviría para un único objeto y no permite representar por sí misma esa multiplicidad."
+    },
+    {
+      "numeroOriginal": 18,
+      "id": 18,
+      "pregunta": "Es un estado de un objeto persistente",
+      "opciones": [
+        "A. Separado",
+        "B. Confirmado",
+        "C. Cargado",
+        "D. Actualizado"
+      ],
+      "respuesta_correcta": "A. Separado",
+      "explicacion": "Un objeto separado, o detached, conserva su identidad persistente, pero ya está fuera de un contexto que siga sus cambios. Por ejemplo, después de cerrar la sesión puedes seguir teniendo un objeto Cliente en memoria. Modificar ese objeto no actualiza la base de datos automáticamente."
+    },
+    {
+      "numeroOriginal": 19,
+      "id": 19,
+      "pregunta": "Es una sentencia de XQuery:",
+      "opciones": [
+        "A. FOR.",
+        "B. LET.",
+        "C. WHERE",
+        "D. Todas son correctas."
+      ],
+      "respuesta_correcta": "D. Todas son correctas.",
+      "explicacion": "FOR, LET y WHERE son cláusulas de una expresión FLWOR en XQuery. FOR recorre elementos, LET asigna el resultado de una expresión a una variable y WHERE filtra. Por ejemplo, puedes recorrer los libros de un catálogo y conservar solo los que cumplan una condición de precio."
+    },
+    {
+      "numeroOriginal": 20,
+      "id": 20,
+      "pregunta": "Es una ventaja de la correspondencia objeto-relacional",
+      "opciones": [
+        "A. Agiliza el desarrollo",
+        "B. Separa la aplicación del tipo de base de datos",
+        "C. Desarrollos más orientados a objetos.",
+        "D. Todas las anteriores son correctas."
+      ],
+      "respuesta_correcta": "D. Todas las anteriores son correctas.",
+      "explicacion": "El mapeo objeto-relacional permite trabajar con clases del dominio y evita escribir parte del SQL repetitivo. Por ejemplo, puedes guardar un Pedido mediante su entidad. También reduce el acoplamiento con el gestor, aunque al cambiar de base pueden hacer falta ajustes de dialecto, tipos o consultas nativas."
+    },
+    {
+      "numeroOriginal": 21,
+      "id": 21,
+      "pregunta": "Hibernate es...",
+      "opciones": [
+        "A. Un estado de hibernación",
+        "B. Un framework para aplicar ORM.",
+        "C. Un framework para ampliar la funcionalidad de java.",
+        "D. Ninguna de las respuestas anteriores es correcta"
+      ],
+      "respuesta_correcta": "B. Un framework para aplicar ORM.",
+      "explicacion": "Hibernate ORM es un marco de persistencia que vincula entidades Java con tablas relacionales. Por ejemplo, recupera una fila de la tabla clientes como un objeto Cliente. También administra el estado de las entidades y genera las operaciones SQL necesarias para sincronizar cambios."
+    },
+    {
+      "numeroOriginal": 22,
+      "id": 22,
+      "pregunta": "Indica la afirmación correcta respecto a las bases de datos objeto",
+      "opciones": [
+        "A. No existe ninguna comunidad que realice los estándares.",
+        "B. Es una base de datos relacional que permite trabajar con objetos.",
+        "C. Permite guardar objetos directamente en la base de datos.",
+        "D. Usa el lenguaje SQL"
+      ],
+      "respuesta_correcta": "C. Permite guardar objetos directamente en la base de datos.",
+      "explicacion": "Una base de datos de objetos conserva objetos como unidades persistentes, con identidad y relaciones. Por ejemplo, puede almacenar un Pedido con referencias a sus líneas. Un ORM, en cambio, traduce esos objetos a filas y relaciones de una base de datos relacional."
+    },
+    {
+      "numeroOriginal": 23,
+      "id": 23,
+      "pregunta": "La clase File de Java permite:",
+      "opciones": [
+        "A. Obtener información sobre un fichero.",
+        "B. Crear un fichero.",
+        "C. Abrir un fichero.",
+        "D. Esa clase no es de Java.."
+      ],
+      "respuesta_correcta": "A. Obtener información sobre un fichero.",
+      "explicacion": "java.io.File representa la ruta de un archivo o directorio. Por ejemplo, exists() comprueba su existencia y length() consulta su tamaño. La clase también puede crear un archivo vacío con createNewFile(). Para abrir y leer el contenido se utiliza un flujo, un lector u otra API de entrada y salida."
+    },
+    {
+      "numeroOriginal": 24,
+      "id": 24,
+      "pregunta": "La estructura de XML está formada por:",
+      "opciones": [
+        "A. Nodos representando un sistema jerárquico.",
+        "B. Por instrucciones.",
+        "C. Datos.",
+        "D. Ninguna de las respuestas anteriores es correcta."
+      ],
+      "respuesta_correcta": "A. Nodos representando un sistema jerárquico.",
+      "explicacion": "Un XML se organiza como una jerarquía. Por ejemplo, en <departamento><empleado>Ana</empleado></departamento>, departamento es el elemento raíz y empleado es su hijo. El texto y los atributos también pueden representarse mediante nodos, según el modelo que se use para navegar por el documento."
+    },
+    {
+      "numeroOriginal": 25,
+      "id": 25,
+      "pregunta": "La recodificación permite:",
+      "opciones": [
+        "A. Cambiar la codificación entre flujos binarios y de texto",
+        "B. Cambiar de buffer en un proceso de lectura y escritura",
+        "C. Cambiar los datos de cadena a numérico",
+        "D. Cambiar el orden de los bytes de un fichero."
+      ],
+      "respuesta_correcta": "A. Cambiar la codificación entre flujos binarios y de texto",
+      "explicacion": "La recodificación traduce entre bytes y caracteres mediante una codificación. Por ejemplo, InputStreamReader puede interpretar con UTF-8 los bytes de un archivo como texto. OutputStreamWriter hace la operación en sentido contrario. Usar otra codificación puede hacer que una letra acentuada se interprete mal."
+    },
+    {
+      "numeroOriginal": 26,
+      "id": 26,
+      "pregunta": "Las bases de datos de ficheros:",
+      "opciones": [
+        "A. Ya no se usan.",
+        "B. Siguen usando se ampliamente.",
+        "C. Su uso se ha reducido a ciertos sectores específicos.",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "C. Su uso se ha reducido a ciertos sectores específicos.",
+      "explicacion": "Algunos formatos clásicos de archivos de datos han quedado ligados a herramientas o sectores concretos. Los motores que guardan la base en un solo archivo siguen siendo útiles. Por ejemplo, SQLite se usa en aplicaciones integradas y guarda tablas y transacciones en un archivo, así que el uso depende del sistema."
+    },
+    {
+      "numeroOriginal": 27,
+      "id": 27,
+      "pregunta": "Los JavaBeans:",
+      "opciones": [
+        "A. Es un modelo de componente para la versión de Java SE",
+        "B. Es un modelo de componente para la versión de Java EE",
+        "C. Son clases que encapsulan un objecto concreto del modelo de datos.",
+        "D. Las opciones A y C son correctas"
+      ],
+      "respuesta_correcta": "D. Las opciones A y C son correctas",
+      "explicacion": "JavaBeans es un modelo de componentes reutilizables de Java SE. Un bean puede representar datos, por ejemplo una clase Producto con propiedades accesibles mediante getPrecio() y setPrecio(). También puede encapsular otros comportamientos. Enterprise JavaBeans es una tecnología distinta del servidor."
+    },
+    {
+      "numeroOriginal": 28,
+      "id": 28,
+      "pregunta": "Los modos de acceso son aleatorio y:",
+      "opciones": [
+        "A. De cierre.",
+        "B. buffering.",
+        "C. Secuencial.",
+        "D. Ninguna de las anteriores."
+      ],
+      "respuesta_correcta": "C. Secuencial.",
+      "explicacion": "El acceso secuencial lee o escribe en orden, como al recorrer las líneas de un registro desde el principio. En el acceso aleatorio puedes desplazarte a una posición concreta antes de operar, por ejemplo al byte 200 de un archivo. El búfer puede usarse con ambos métodos."
+    },
+    {
+      "numeroOriginal": 29,
+      "id": 29,
+      "pregunta": "Los POJOs",
+      "opciones": [
+        "A. Son ficheros de texto que representan una correspondencia entre un objeto y una tabla de la base de datos",
+        "B. Son clases de java que representan una correspondencia entre un objeto y una tabla de la base de datos",
+        "C. Son un atributo que representan una correspondencia entre un objeto y una tabla de la base de datos",
+        "D. Son grupos de tablas que representan una correspondencia entre un objeto."
+      ],
+      "respuesta_correcta": "B. Son clases de java que representan una correspondencia entre un objeto y una tabla de la base de datos",
+      "explicacion": "POJO significa Plain Old Java Object. Es un objeto Java ordinario que no tiene por qué depender de un marco. Por ejemplo, una clase Producto puede existir por sí sola. Si se configura como entidad de un ORM, entonces sus atributos se pueden asociar a columnas de una tabla."
+    },
+    {
+      "numeroOriginal": 30,
+      "id": 30,
+      "pregunta": "No es un tipo de almacenamiento de datos:",
+      "opciones": [
+        "A. Ficheros",
+        "B. Base de datos de objetos",
+        "C. Base de datos relacionales",
+        "D. La Nube"
+      ],
+      "respuesta_correcta": "D. La Nube",
+      "explicacion": "La nube indica dónde o cómo se presta el servicio. Por ejemplo, en la nube puedes guardar un archivo, usar una base de datos relacional o contratar un gestor de documentos. Ficheros y modelos de base de datos describen formas de organizar los datos, independientemente de dónde se alojen."
+    },
+    {
+      "numeroOriginal": 31,
+      "id": 31,
+      "pregunta": "Podemos afirmar sobre el almacenamiento secundario que:",
+      "opciones": [
+        "A. Su capacidad es muy baja",
+        "B. Su velocidad es lenta",
+        "C. Su velocidad es rápida",
+        "D. La información se pierde al apagar el ordenador."
+      ],
+      "respuesta_correcta": "B. Su velocidad es lenta",
+      "explicacion": "El almacenamiento secundario, como un SSD o un disco duro, conserva los datos sin electricidad y suele tener mayor latencia que la RAM. Por ejemplo, abrir un archivo exige recuperarlo de la unidad antes de que el procesador lo trabaje en memoria. «Lenta» es una comparación con la memoria principal."
+    },
+    {
+      "numeroOriginal": 32,
+      "id": 32,
+      "pregunta": "Que hace el método getChildNodes()",
+      "opciones": [
+        "A. Obtiene una lista de nodos hijos.",
+        "B. Obtiene una lista de nodos padre.",
+        "C. Obtiene el valor de un nodo.",
+        "D. Obtiene los atributos de los nodos hijos."
+      ],
+      "respuesta_correcta": "A. Obtiene una lista de nodos hijos.",
+      "explicacion": "getChildNodes() devuelve una lista de los hijos directos del nodo en DOM. Por ejemplo, en <lista><item>A</item></lista>, al llamar al método sobre lista obtienes el nodo item. Si el XML está indentado, la lista también puede incluir nodos de texto con espacios o saltos de línea."
+    },
+    {
+      "numeroOriginal": 33,
+      "id": 33,
+      "pregunta": "Si en un campo tenemos referencias de objetos y queremos obtener su valor, debemos usar:",
+      "opciones": [
+        "A. DEREF",
+        "B. REF",
+        "C. REFERENCIA",
+        "D. DESREFERENCIA"
+      ],
+      "respuesta_correcta": "A. DEREF",
+      "explicacion": "En Oracle, DEREF sigue una referencia y recupera el objeto al que apunta. Por ejemplo, si un pedido tiene un campo REF que identifica a un cliente, DEREF permite recuperar ese cliente. REF hace la operación complementaria: obtiene la referencia a un objeto almacenado."
+    },
+    {
+      "numeroOriginal": 34,
+      "id": 34,
+      "pregunta": "Si queremos crear una array en una base de datos objeto-relacional, debemos usar:",
+      "opciones": [
+        "A. new tipo [tamaño]",
+        "B. ARRAY (tamaño)",
+        "C. AS VARRAY (tamaño) OF tipo",
+        "D. No se pueden crear arrays en objeto-relacional"
+      ],
+      "respuesta_correcta": "C. AS VARRAY (tamaño) OF tipo",
+      "explicacion": "En Oracle, VARRAY define una colección ordenada con un máximo declarado. Por ejemplo, CREATE TYPE Telefonos AS VARRAY(3) OF VARCHAR2(20) define un tipo que puede contener hasta tres números. El máximo limita la capacidad y cada valor concreto puede tener menos elementos."
+    },
+    {
+      "numeroOriginal": 35,
+      "id": 35,
+      "pregunta": "Statement nos permite trabajar con:",
+      "opciones": [
+        "A. SQL.",
+        "B. XML.",
+        "C. CSV.",
+        "D. HTML."
+      ],
+      "respuesta_correcta": "A. SQL.",
+      "explicacion": "Statement permite ejecutar sentencias SQL desde una conexión JDBC. Por ejemplo, executeQuery() ejecuta un SELECT y devuelve un ResultSet, mientras que executeUpdate() puede indicar cuántas filas cambió un UPDATE. Para valores variables, PreparedStatement permite usar parámetros."
+    },
+    {
+      "numeroOriginal": 36,
+      "id": 36,
+      "pregunta": "Tipo de base de datos que no emplea tablas en el almacenamiento ni tampoco transacciones y restricciones:",
+      "opciones": [
+        "A. XML-enabled.",
+        "B. Bases de datos relacionales.",
+        "C. Bases de datos NoSQL.",
+        "D. Todas las anteriores son incorrectas."
+      ],
+      "respuesta_correcta": "C. Bases de datos NoSQL.",
+      "explicacion": "NoSQL agrupa modelos como documentos, clave-valor o grafos, que no siguen necesariamente el modelo de tablas relacionales. Eso no impide que implementen transacciones o validación. Por ejemplo, MongoDB ofrece transacciones entre varios documentos y permite definir reglas de esquema."
+    },
+    {
+      "numeroOriginal": 37,
+      "id": 37,
+      "pregunta": "Un búfer es:",
+      "opciones": [
+        "A. Un tipo de aplicación.",
+        "B. Un tipo de invocación.",
+        "C. Un tipo de memoria.",
+        "D. Ninguna de las anteriores es correcta."
+      ],
+      "respuesta_correcta": "C. Un tipo de memoria.",
+      "explicacion": "Un búfer es una zona de memoria que conserva datos temporalmente mientras se transfieren. Por ejemplo, un lector puede pedir al disco un bloque y servir después varios caracteres desde memoria. Así se reducen las solicitudes pequeñas al dispositivo y se compensan diferencias de velocidad."
+    },
+    {
+      "numeroOriginal": 38,
+      "id": 38,
+      "pregunta": "Un ejemplo de base de datos nativas de XML es:",
+      "opciones": [
+        "A. eXist.",
+        "B. SQL Server.",
+        "C. MariaDB",
+        "D. Oracle"
+      ],
+      "respuesta_correcta": "A. eXist.",
+      "explicacion": "eXist-db es una base de datos nativa de XML. Organiza los documentos en colecciones y permite consultarlos mediante XQuery. Por ejemplo, puedes buscar títulos dentro de varios catálogos XML conservando su estructura. Un gestor relacional puede admitir XML sin convertirlo en su modelo principal."
+    },
+    {
+      "numeroOriginal": 39,
+      "id": 39,
+      "pregunta": "Uno de los siguientes procesos es incorrecto para realizar una operación de base de datos desde una aplicación",
+      "opciones": [
+        "A. Abrir una conexión",
+        "B. Realizar una consulta u operación",
+        "C. Cerrar la conexión",
+        "D. Seleccionar el sistema operativo de la base de datos"
+      ],
+      "respuesta_correcta": "D. Seleccionar el sistema operativo de la base de datos",
+      "explicacion": "Para operar con una base de datos, la aplicación obtiene una conexión, ejecuta una sentencia o consulta y libera los recursos al terminar. Por ejemplo, en JDBC puede usar try-with-resources. La aplicación necesita conocer el gestor o su driver, no seleccionar el sistema operativo donde se ejecuta."
+    },
+    {
+      "numeroOriginal": 40,
+      "id": 40,
+      "pregunta": "XML:",
+      "opciones": [
+        "A. Posee un orden jerárquico.",
+        "B. Posee un orden arborescente.",
+        "C. Puede poseer índices.",
+        "D. Todas las anteriores son correctas."
+      ],
+      "respuesta_correcta": "D. Todas las anteriores son correctas.",
+      "explicacion": "Un documento XML se organiza como un árbol de elementos, con un nodo raíz y relaciones jerárquicas. Un motor que almacena o consulta XML puede construir índices para acelerar búsquedas, por ejemplo por el atributo id. Esos índices los aporta el gestor y no forman parte obligatoria del archivo XML."
+    }
+  ]
+}

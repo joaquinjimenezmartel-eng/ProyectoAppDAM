@@ -113,7 +113,7 @@
         "D. La función DEREF(tabla)"
       ],
       "respuesta_correcta": "A. La función REF(tabla)",
-      "explicacion": "REF obtiene una referencia a un objeto almacenado en una tabla de objetos. Esa referencia identifica el objeto y puede guardarse en una columna REF. DEREF realiza la operación inversa: sigue la referencia para recuperar el objeto señalado."
+      "explicacion": "En Oracle, REF obtiene una referencia a la fila de una tabla de objetos. Por ejemplo, REF(c) identifica el objeto de cliente señalado por el alias c. Puedes guardar esa referencia sin copiar los datos del cliente. DEREF sigue la referencia y devuelve el objeto."
     },
     {
       "numeroOriginal": 6,
@@ -126,7 +126,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "A. SELECT DISTINCT",
-      "explicacion": "SELECT DISTINCT elimina las filas duplicadas del resultado y devuelve combinaciones únicas de los valores seleccionados. SELECT sin DISTINCT puede conservar repeticiones, mientras que ORDER BY únicamente ordena el resultado."
+      "explicacion": "SELECT DISTINCT elimina filas repetidas del resultado según las columnas seleccionadas. Por ejemplo, SELECT DISTINCT ciudad FROM clientes muestra cada ciudad una sola vez. Si también seleccionas país, se mantienen las combinaciones distintas de ciudad y país."
     },
     {
       "numeroOriginal": 7,
@@ -165,7 +165,7 @@
         "D. Lenguaje de programación"
       ],
       "respuesta_correcta": "B. Lenguaje de definición de objetos",
-      "explicacion": "ODL significa Object Definition Language o lenguaje de definición de objetos. Se utiliza para describir tipos, atributos, relaciones y operaciones del esquema de una base de datos de objetos, mientras que OQL se orienta a las consultas."
+      "explicacion": "ODL significa Object Definition Language. Define clases, atributos y relaciones en una base de datos de objetos. Por ejemplo, puede describir una clase Pedido con fecha y una relación con Cliente. OQL se utiliza después para consultar los objetos almacenados."
     },
     {
       "numeroOriginal": 10,
@@ -178,7 +178,7 @@
         "D. No tiene equivalencia en ODL"
       ],
       "respuesta_correcta": "B. Una clase en ODL",
-      "explicacion": "Una tabla definida mediante DDL describe la estructura común de sus filas. En el modelo de objetos, una clase definida con ODL cumple un papel equivalente al describir la estructura y el comportamiento comunes de sus instancias."
+      "explicacion": "La tabla de un modelo relacional y la clase de ODL describen estructuras de sus respectivos modelos. Por ejemplo, la definición de una tabla Cliente establece las columnas de cada fila. Una clase Cliente declara los atributos de sus objetos y también puede describir operaciones."
     }
   ]
 }

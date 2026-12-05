@@ -165,7 +165,7 @@ const preguntasEmpleabilidad = [
       "D. El líder teje una malla gerencial para desarrollar sus funciones."
     ],
     "respuesta_correcta": "A. Los rasgos del líder son innatos y no se pueden adquirir ni con entrenamiento ni con experiencia.",
-    "explicacion": "La teoría del gran hombre es una teoría antigua del liderazgo que dice que los líderes nacen con cualidades especiales. Según esta idea, no se aprende a ser líder, sino que se nace con esos rasgos.\n\nEjemplo:\nSería como pensar que una persona ya viene desde el principio con carisma, valentía y capacidad de mandar, y que eso no se consigue estudiando ni practicando.\n\nPor qué es correcta:\nPorque la teoría del gran hombre defiende que los rasgos del líder son innatos y no se adquieren con formación o experiencia.\n\nPor qué se descartan las demás opciones:\n- B no es correcta porque esa idea se relaciona más con otras teorías del liderazgo sobre el comportamiento del líder.\n- C no es correcta porque la teoría del gran hombre no dice que solo pueda existir un líder ni que tenga que mandar con dureza.\n- D no es correcta porque esa opción no define la teoría del gran hombre."
+    "explicacion": "La teoría del gran hombre sostiene que el liderazgo depende de rasgos innatos. Por ejemplo, explicaría que alguien influye en el equipo por cualidades que ya poseía. Es una teoría histórica. Otros enfoques estudian conductas que se pueden aprender y cómo influye la situación."
   },
   {
     "id": 15,
@@ -513,7 +513,7 @@ const preguntasEmpleabilidad = [
       "D. En una imitación de lo que hace la sociedad."
     ],
     "respuesta_correcta": "B. En una comparativa.",
-    "explicacion": "Para cubrir una necesidad, lo normal es comparar opciones y valorar cuál compensa más. Por eso la decisión se basa en una comparativa y no en un impulso."
+    "explicacion": "Comparar alternativas ayuda a elegir cómo cubrir una necesidad con los recursos disponibles. Por ejemplo, para desplazarte al trabajo puedes valorar el precio mensual, el tiempo y la fiabilidad de autobús y bicicleta. La decisión depende del conjunto de criterios, además del precio."
   },
   {
     "id": 44,
@@ -525,7 +525,7 @@ const preguntasEmpleabilidad = [
       "D. El coste de ahorro."
     ],
     "respuesta_correcta": "C. El coste irrecuperable.",
-    "explicacion": "El coste irrecuperable es un gasto que ya se ha hecho y no se puede recuperar. Precisamente por eso no debería condicionar una decisión futura."
+    "explicacion": "Un coste irrecuperable ya se produjo y no se puede recuperar. Si pagaste 20 euros por una entrada y el evento ya no te interesa, ese dinero se ha perdido tanto si vas como si no. Para decidir ahora, compara el tiempo y los beneficios que aún puedes obtener."
   },
   {
     "id": 45,
@@ -549,7 +549,7 @@ const preguntasEmpleabilidad = [
       "D. Todas son correctas."
     ],
     "respuesta_correcta": "D. Todas son correctas.",
-    "explicacion": "Un presupuesto familiar útil debe recoger todos los tipos de gasto: los fijos, los corrientes y los ocasionales. Así permite planificar mejor el dinero disponible."
+    "explicacion": "Un presupuesto familiar recoge ingresos, gastos fijos como el alquiler, gastos corrientes como la compra y gastos ocasionales como una reparación. Incluir estos últimos ayuda a reservar dinero antes de que aparezcan, en vez de contar con todo el saldo como disponible."
   },
   {
     "id": 47,
@@ -609,7 +609,7 @@ const preguntasEmpleabilidad = [
         "D. Añadiéndole utilidad para que satisfaga necesidades."
       ],
       "respuesta_correcta": "D. Añadiéndole utilidad para que satisfaga necesidades.",
-      "explicacion": "Un producto crea valor cuando aporta utilidad real, es decir, cuando ayuda a resolver una necesidad o proporciona un beneficio claro a quien lo usa."
+      "explicacion": "Un producto aporta valor cuando resuelve una necesidad que el cliente considera importante. Por ejemplo, una aplicación de citas puede ahorrar llamadas y reducir olvidos enviando recordatorios. Añadir funciones solo crea valor si a alguien le resultan útiles."
     },
     {
       "id": 52,
@@ -717,7 +717,7 @@ const preguntasEmpleabilidad = [
         "D. Energía, concienciación ambiental, restricción de emisiones......"
       ],
       "respuesta_correcta": "D. Energía, concienciación ambiental, restricción de emisiones......",
-      "explicacion": "En el análisis PESTEL, el factor ecológico reúne todo lo relacionado con medioambiente y sostenibilidad, como la energía, las emisiones o la conciencia ambiental."
+      "explicacion": "El factor ecológico de PESTEL analiza cómo el medioambiente afecta a la empresa. Por ejemplo, unos límites de emisiones pueden exigir renovar la flota. La inflación se estudia como factor económico y un cambio demográfico como factor social."
     },
     {
         "id": 61,
@@ -813,7 +813,7 @@ const preguntasEmpleabilidad = [
           "D. Orientación hacia el mercado."
         ],
         "respuesta_correcta": "D. Orientación hacia el mercado.",
-        "explicacion": "La orientación hacia el mercado se caracteriza por escuchar el entorno y anticiparse a lo que el cliente puede necesitar en el futuro, en lugar de reaccionar tarde."
+        "explicacion": "Orientarse al mercado implica investigar qué necesitan los clientes, observar cómo cambia el entorno y adaptar la oferta. Por ejemplo, una empresa puede detectar una demanda creciente de reparaciones a domicilio y diseñar el servicio antes de que las quejas sean habituales."
       },
       {
         "id": 69,
@@ -837,7 +837,7 @@ const preguntasEmpleabilidad = [
           "D. Las ventas directas a los empleados de la empresa."
         ],
         "respuesta_correcta": "A. Las acciones del marketing dentro de la organización dirigidas a sus propios integrantes.",
-        "explicacion": "El marketing interno aplica ideas del marketing dentro de la propia organización. Busca implicar, informar y alinear a las personas que trabajan en ella."
+        "explicacion": "El marketing interno dirige acciones a las personas de la organización para que comprendan una propuesta y puedan llevarla a la práctica. Por ejemplo, antes de lanzar una nueva política de devoluciones, la empresa puede informar y formar a los equipos que atienden al público."
       },
       {
           "id": 71,
@@ -861,7 +861,7 @@ const preguntasEmpleabilidad = [
             "D. Por su costo."
           ],
           "respuesta_correcta": "D. Por su costo.",
-          "explicacion": "Los datos de mercado suelen clasificarse por su naturaleza, por su ubicación y por su fuente. El coste no es un criterio habitual de clasificación."
+          "explicacion": "Los datos se suelen clasificar por naturaleza, como cualitativos o cuantitativos, y por origen, como internos o externos y primarios o secundarios. Por ejemplo, una encuesta nueva es una fuente primaria. El precio de obtenerla ayuda a presupuestar el estudio, pero no describe su naturaleza."
         },
         {
           "id": 73,
@@ -873,7 +873,7 @@ const preguntasEmpleabilidad = [
             "D. Obtención y presentación de resultados."
           ],
           "respuesta_correcta": "C. Planteamiento de la investigación.",
-          "explicacion": "Toda investigación de mercados empieza planteando bien qué se quiere averiguar. Si esa base no está clara, el resto del análisis pierde utilidad."
+          "explicacion": "Primero se plantea el problema y se define qué información hace falta. Por ejemplo, para investigar por qué bajan las ventas se puede formular la pregunta «¿han cambiado los precios, la demanda o la satisfacción?». Después se eligen las fuentes y métodos de recogida."
         },
         {
           "id": 74,
@@ -909,7 +909,7 @@ const preguntasEmpleabilidad = [
             "D. Implantación de la estrategia."
           ],
           "respuesta_correcta": "C. Definición estratégica.",
-          "explicacion": "La definición estratégica marca el rumbo comercial a medio y largo plazo. Ahí se concretan las metas y la dirección general que seguirá la empresa."
+          "explicacion": "La definición estratégica fija objetivos a medio y largo plazo y la forma general de lograrlos. Por ejemplo, una empresa puede proponerse ganar presencia en el mercado local. El plan operativo concreta después qué campañas realizará, con qué presupuesto y en qué fechas."
         },
         {
           "id": 77,
@@ -921,7 +921,7 @@ const preguntasEmpleabilidad = [
             "D. Matriz de crecimiento."
           ],
           "respuesta_correcta": "B. Análisis DAFO.",
-          "explicacion": "El DAFO permite analizar de forma clara la situación de una empresa combinando factores internos y externos: debilidades, amenazas, fortalezas y oportunidades."
+          "explicacion": "El DAFO distingue factores internos y externos. La experiencia del equipo puede ser una fortaleza interna y la falta de presupuesto una debilidad. Una demanda creciente es una oportunidad externa y la llegada de un competidor es una amenaza."
         },
         {
           "id": 78,
@@ -981,7 +981,7 @@ const preguntasEmpleabilidad = [
               "D. Función de desarrollo y servicios sociales."
             ],
             "respuesta_correcta": "C. Función de retribución o contraprestación de servicios.",
-            "explicacion": "Calcular nóminas y pagar al personal forma parte de la función retributiva, porque se ocupa de compensar económicamente el trabajo realizado."
+            "explicacion": "La función retributiva organiza la remuneración del personal. Por ejemplo, al preparar la nómina se tienen en cuenta el salario acordado, los complementos y las deducciones que correspondan. Seleccionar o formar a la plantilla son funciones distintas."
           },
           {
             "id": 83,
@@ -993,7 +993,7 @@ const preguntasEmpleabilidad = [
               "D. Ninguna es correcta."
             ],
             "respuesta_correcta": "B. Modelos actuales.",
-            "explicacion": "La gestión por competencias es un modelo actual porque pone el foco en identificar, desarrollar y aprovechar las capacidades que necesita la organización."
+            "explicacion": "La gestión por competencias identifica qué conocimientos y conductas requiere cada puesto. Por ejemplo, si un equipo necesita mejorar la atención al cliente, se puede evaluar cómo resuelve incidencias y planificar formación específica. El foco está en capacidades observables."
           },
           {
             "id": 84,
@@ -1029,7 +1029,7 @@ const preguntasEmpleabilidad = [
               "D. Diarios de trabajo."
             ],
             "respuesta_correcta": "B. Cuestionarios.",
-            "explicacion": "Se llaman cuestionarios porque la persona que ocupa el puesto responde por escrito a preguntas sobre sus tareas, funciones y responsabilidades."
+            "explicacion": "En un cuestionario, la persona que ocupa el puesto responde a preguntas sobre qué hace, con qué frecuencia y qué herramientas usa. Si varias personas responden al mismo formulario, las respuestas se pueden comparar. Una entrevista permite profundizar mediante preguntas de seguimiento."
           },
           {
             "id": 87,
@@ -1065,7 +1065,7 @@ const preguntasEmpleabilidad = [
               "D. Todas son correctas."
             ],
             "respuesta_correcta": "B. Se marcan objetivos logísticos y estratégicos.",
-            "explicacion": "Planificar recursos humanos implica fijar objetivos operativos y estratégicos para que la plantilla encaje con las necesidades presentes y futuras de la empresa."
+            "explicacion": "Planificar recursos humanos combina necesidades inmediatas y a largo plazo. Por ejemplo, ajustar turnos para una campaña es un objetivo operativo. Formar a personas para cubrir futuras vacantes es estratégico. Ambos ayudan a adaptar la plantilla a la actividad prevista."
           },
           {
             "id": 90,
@@ -1089,7 +1089,7 @@ const preguntasEmpleabilidad = [
                 "D. Mandos"
               ],
               "respuesta_correcta": "A. Líderes",
-              "explicacion": "Un líder influye en los demás aunque no tenga autoridad formal. Su capacidad de arrastre nace de la confianza, el carisma o la credibilidad que genera."
+              "explicacion": "El liderazgo informal se apoya en la credibilidad y la confianza. Por ejemplo, un compañero sin cargo directivo puede coordinar una incidencia porque conoce el sistema y el equipo confía en su criterio. El nombramiento formal y la capacidad de influir son cosas distintas."
             },
             {
               "id": 92,
@@ -1113,7 +1113,7 @@ const preguntasEmpleabilidad = [
                 "D. Liderazgo visionario"
               ],
               "respuesta_correcta": "A. Liderazgo laissez faire",
-              "explicacion": "El estilo laissez faire se caracteriza por intervenir poco y dejar mucha autonomía al equipo. El líder supervisa solo lo mínimo imprescindible."
+              "explicacion": "En el estilo laissez-faire, el equipo tiene amplia autonomía para decidir cómo realizar el trabajo. Puede ser útil con profesionales experimentados que ya conocen el objetivo. Si las responsabilidades no están claras, la supervisión escasa puede dificultar la coordinación."
             },
             {
               "id": 94,
@@ -1137,7 +1137,7 @@ const preguntasEmpleabilidad = [
                 "D. Ninguna es correcta"
               ],
               "respuesta_correcta": "A. Enfoque situacional",
-              "explicacion": "El enfoque situacional defiende que no existe un único estilo válido para todo. La eficacia del liderazgo depende del contexto, del equipo y del momento."
+              "explicacion": "El liderazgo situacional adapta la dirección y el apoyo a la tarea y a la experiencia del equipo. Por ejemplo, una persona nueva puede necesitar instrucciones concretas para una tarea y más autonomía cuando ya la domina. El estilo útil cambia con la situación."
             },
             {
               "id": 96,
@@ -1197,6 +1197,6 @@ const preguntasEmpleabilidad = [
                 "D. Adaptabilidad"
               ],
               "respuesta_correcta": "B. Empatía",
-              "explicacion": "La empatía es la capacidad de entender cómo se siente otra persona y ponerse en su lugar. Es fundamental para comunicarse mejor y relacionarse con respeto."
+              "explicacion": "La empatía supone entender el punto de vista y las emociones de otra persona. Si una compañera está preocupada por un plazo, puedes preguntarle qué le dificulta avanzar y escuchar antes de responder. Comprender su situación permite ofrecer una ayuda más ajustada."
             }
 ];

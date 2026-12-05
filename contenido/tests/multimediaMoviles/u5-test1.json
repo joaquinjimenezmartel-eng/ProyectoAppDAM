@@ -87,7 +87,7 @@
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "B. Spinner.",
-      "explicacion": "Spinner presenta una lista desplegable y permite escoger uno de sus elementos. Su función es equivalente a la de un ComboBox de selección en otros entornos de programación."
+      "explicacion": "Spinner muestra una selección y despliega una lista de alternativas. Por ejemplo, una app puede usarlo para escoger un país y mostrar luego el país elegido. Se parece a un ComboBox de selección, aunque un ComboBox editable puede permitir escribir una opción nueva."
     },
     {
       "numeroOriginal": 4,
@@ -100,7 +100,7 @@
         "D. Todas las anteriores son correctas."
       ],
       "respuesta_correcta": "D. Todas las anteriores son correctas.",
-      "explicacion": "Un TextView hereda las capacidades de animación de View. Por eso puede desplazarse mediante una traslación, girar con una rotación o aparecer gradualmente modificando su transparencia."
+      "explicacion": "Un TextView puede animarse porque hereda de View. Por ejemplo, después de mostrar un título se puede deslizarlo con una traslación, girarlo con una rotación o hacer que aparezca variando su opacidad. Estas operaciones afectan a cómo se dibuja la vista."
     },
     {
       "numeroOriginal": 5,
@@ -113,7 +113,7 @@
         "D. Ninguna de las anteriores es correcta."
       ],
       "respuesta_correcta": "B. ARGB.",
-      "explicacion": "ARGB expresa un color mediante cuatro componentes: alfa, rojo, verde y azul. El primer valor controla la opacidad y los tres siguientes determinan el color; cada componente suele utilizar un valor entre 0 y 255."
+      "explicacion": "ARGB ordena los canales alfa, rojo, verde y azul. En el ejemplo, el alfa 255 significa que el color es opaco, y 120, 0 y 250 son sus componentes de color. Si se reduce el alfa, el mismo color deja ver más del fondo."
     },
     {
       "numeroOriginal": 6,

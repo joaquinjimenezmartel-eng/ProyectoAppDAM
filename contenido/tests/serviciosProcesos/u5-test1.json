@@ -59,7 +59,7 @@
         "D. Una clave privada"
       ],
       "respuesta_correcta": "D. Una clave privada",
-      "explicacion": "El código inicializa un generador de claves con una fuente SecureRandom y llama a generateKey(), que devuelve un objeto SecretKey. Se genera material criptográfico secreto que debe mantenerse reservado; entre las opciones propuestas corresponde a una clave privada, aunque en criptografía simétrica se denomina con mayor precisión clave secreta.",
+      "explicacion": "generateKey() devuelve un objeto SecretKey. El nombre describe una clave secreta que se usa en criptografía simétrica, donde ambas operaciones comparten clave. En un sistema asimétrico se habla de una clave privada asociada a una pública. getFormat() consulta el formato de la clave.",
       "imagen": "images/servicios-procesos/pregunta81.png"
     },
     {
@@ -73,7 +73,7 @@
         "D. TDES"
       ],
       "respuesta_correcta": "A. AES",
-      "explicacion": "AES es el estándar de cifrado simétrico de uso general más extendido. Trabaja con bloques de 128 bits y admite claves de 128, 192 o 256 bits. DES ya no ofrece seguridad suficiente y TDES ha quedado desplazado por alternativas más modernas y eficientes."
+      "explicacion": "AES cifra y descifra con la misma clave secreta. Por ejemplo, una copia de seguridad cifrada con AES necesita esa clave para recuperarse. El tamaño del bloque es de 128 bits y el de la clave puede ser de 128, 192 o 256 bits. Son dos tamaños distintos."
     },
     {
       "numeroOriginal": 3,
@@ -86,7 +86,7 @@
         "D. Borrado de huellas"
       ],
       "respuesta_correcta": "A. Escaneo",
-      "explicacion": "Después del reconocimiento inicial, el escaneo busca sistemas activos, puertos abiertos, servicios y posibles vulnerabilidades. Esta información permite identificar puntos de entrada antes de intentar obtener acceso al objetivo."
+      "explicacion": "En esta clasificación, el escaneo se sitúa después de reunir información general y antes de un intento de acceso. Para un equipo de seguridad, distinguir ambas fases aporta contexto al revisar alertas de actividad inusual y decidir cuáles necesitan investigación."
     },
     {
       "numeroOriginal": 4,
@@ -99,7 +99,7 @@
         "D. La basura de la víctima de un ataque informático"
       ],
       "respuesta_correcta": "C. Un estándar encargado de la definición de la estructura de los certificados digitales",
-      "explicacion": "X.509 define la estructura de los certificados de clave pública. Un certificado vincula una identidad con una clave pública e incluye datos como el emisor, el titular, el periodo de validez, el algoritmo empleado y la firma de la autoridad certificadora."
+      "explicacion": "X.509 describe certificados que vinculan una identidad con una clave pública. Por ejemplo, el certificado de un sitio HTTPS indica a qué dominio se aplica, quién lo emitió y durante qué periodo es válido. Su firma permite comprobar que el certificado no fue alterado."
     },
     {
       "numeroOriginal": 5,
@@ -138,7 +138,7 @@
         "D. Todas son correctas"
       ],
       "respuesta_correcta": "C. Para funciones hash, encriptación, firma y certificados digitales",
-      "explicacion": "JCA reúne interfaces y proveedores criptográficos de Java. Permite trabajar con resúmenes hash, generación y gestión de claves, firmas digitales y certificados; junto con JCE también ofrece operaciones de cifrado y descifrado."
+      "explicacion": "JCA ofrece una forma común de usar servicios de criptografía en Java. Por ejemplo, MessageDigest calcula un resumen, Signature realiza operaciones de firma y CertificateFactory procesa certificados. Cada proveedor implementa los algoritmos que esas interfaces ofrecen a la aplicación."
     },
     {
       "numeroOriginal": 8,
@@ -151,7 +151,7 @@
         "D. Todas son correctas"
       ],
       "respuesta_correcta": "D. Todas son correctas",
-      "explicacion": "La firma digital utiliza certificados para identificar al firmante y proteger la integridad del documento. El DNIe puede generar firmas electrónicas y, cuando una firma cumple los requisitos legales aplicables, puede producir efectos equivalentes a una firma manuscrita. La validez concreta depende del tipo de firma, del certificado y del contexto jurídico."
+      "explicacion": "Una firma digital ayuda a comprobar que un documento viene de un firmante y no cambió. Un certificado relaciona una identidad con una clave pública; el DNIe puede incluir uno para firmar. El artículo 25 de eIDAS da a la firma electrónica cualificada el efecto jurídico de la manuscrita."
     },
     {
       "numeroOriginal": 9,
@@ -164,7 +164,7 @@
         "D. Ninguna es correcta"
       ],
       "respuesta_correcta": "B. La autoridad certificadora",
-      "explicacion": "CA significa Certification Authority o autoridad certificadora. Esta entidad emite y firma certificados digitales después de verificar la identidad correspondiente, permitiendo que otras partes comprueben la autenticidad del certificado."
+      "explicacion": "Una autoridad certificadora emite y firma certificados digitales. Por ejemplo, el navegador puede comprobar que el certificado de un sitio corresponde a su dominio y encadena con una autoridad de confianza. Validar esa relación ayuda a autenticar el sitio."
     },
     {
       "numeroOriginal": 10,
@@ -177,7 +177,7 @@
         "D. Todas las anteriores son incorrectas."
       ],
       "respuesta_correcta": "A. Digital Signature Algorithm",
-      "explicacion": "DSA significa Digital Signature Algorithm. Es un algoritmo de clave pública destinado a crear y verificar firmas digitales: la clave privada genera la firma y la clave pública permite comprobar su autenticidad."
+      "explicacion": "DSA significa Digital Signature Algorithm. Sirve para firmar y verificar, no para cifrar el contenido. El firmante utiliza una clave privada, y otra persona puede comprobar con la clave pública que la firma corresponde al mensaje recibido."
     }
   ]
 }

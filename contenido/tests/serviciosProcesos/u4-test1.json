@@ -103,7 +103,7 @@
         "D. Un protocolo de transporte seguro"
       ],
       "respuesta_correcta": "C. Un protocolo del nivel de aplicación para la encriptación de los datos",
-      "explicacion": "TLS protege los datos intercambiados por las aplicaciones mediante cifrado, autenticación e integridad. Habitualmente se sitúa sobre TCP y por debajo del protocolo de aplicación, permitiendo versiones seguras como HTTPS, SMTPS o IMAPS. SSL es su antecesor y ya no debe utilizarse en sistemas actuales."
+      "explicacion": "TLS añade cifrado, autenticación e integridad a una comunicación. Se sitúa entre un protocolo como HTTP y un transporte fiable, normalmente TCP. Por ejemplo, HTTPS es HTTP protegido por TLS. SSL fue su antecesor; para proteger datagramas UDP existe DTLS."
     },
     {
       "numeroOriginal": 5,
@@ -129,7 +129,7 @@
         "D. Ninguna es correcta"
       ],
       "respuesta_correcta": "D. Ninguna es correcta",
-      "explicacion": "POP3 permite que un cliente acceda a un buzón y descargue sus mensajes. No incorpora por definición filtros antispam, no se encarga de transferir correo entre servidores —función propia de SMTP— y tampoco ofrece la gestión de varias carpetas remotas característica de IMAP."
+      "explicacion": "POP3 permite recuperar mensajes de un buzón desde un cliente. Por ejemplo, una aplicación puede descargar correos para leerlos localmente. SMTP sirve para enviar y transferir mensajes, mientras que IMAP permite gestionar carpetas del buzón en el servidor."
     },
     {
       "numeroOriginal": 7,
@@ -168,7 +168,7 @@
         "D. POST"
       ],
       "respuesta_correcta": "A. URL",
-      "explicacion": "La clase java.net.URL representa una dirección de un recurso y permite abrir una conexión con él mediante openConnection() o acceder a su contenido. GET y POST son métodos de HTTP, no clases de Java, y URL_class no es una clase estándar."
+      "explicacion": "java.net.URL representa la dirección de un recurso. En código Java que utiliza esta API, openConnection() prepara la conexión con ese recurso. GET y POST describen qué operación HTTP se solicita, por lo que cumplen una función distinta de identificar su dirección."
     },
     {
       "numeroOriginal": 10,

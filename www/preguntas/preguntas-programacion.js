@@ -189,7 +189,7 @@ const preguntasProgramacion = [
             "D. Puede no haber ninguna clase."
         ],
         "respuesta_correcta": "C. Tiene que haber un método main.",
-        "explicacion": "Una aplicación Java ejecutable necesita un punto de entrada. La JVM comienza la ejecución en el método `public static void main(String[] args)`. El código Java se organiza en clases, pero no es obligatorio definir paquetes ni utilizar una clase con un nombre concreto."
+        "explicacion": "Al lanzar una aplicación Java independiente, el punto de entrada habitual es un método main. La forma clásica es public static void main(String[] args). Desde Java 25 también se permiten formas simplificadas, como void main() en un archivo fuente compacto. Definir un paquete es opcional."
     },
     {
         "id": 17,
@@ -585,7 +585,7 @@ const preguntasProgramacion = [
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "C. Iterativa.",
-      "explicacion": "La estructura iterativa es la encargada de crear un bucle en el que se repite la ejecución de un conjunto de instrucciones de forma cíclica mientras se siga cumpliendo una condición dada."
+      "explicacion": "La iteración repite un bloque mientras se mantenga la condición del bucle o queden elementos que recorrer. Por ejemplo, un for puede sumar los importes de todos los artículos de un pedido. Una estructura de selección, como if, decide si se ejecuta una rama."
     },
     {
       "id": 50,
@@ -621,7 +621,7 @@ const preguntasProgramacion = [
           "D. Ninguno de los anteriores, las clases no se instancian."
         ],
         "respuesta_correcta": "A. Es cierto.",
-        "explicacion": "Una clase funciona como plantilla para crear objetos. A partir de ella pueden instanciarse tantos objetos como necesite la aplicación, dentro de los límites de memoria y recursos disponibles."
+        "explicacion": "La clase define una estructura común y cada instancia tiene su propio estado. Por ejemplo, puedes crear dos objetos Cuenta con saldos distintos a partir de la misma clase. El número de instancias no lo fija la definición; depende de las necesidades y de la memoria disponible."
     },
     {
         "id": 53,
@@ -717,7 +717,7 @@ const preguntasProgramacion = [
           "D. Todas las anteriores son incorrectas."
         ],
         "respuesta_correcta": "C. Herencia polimorfa.",
-        "explicacion": "Las formas de polimorfismo que reconoce la teoría descrita son la asignación polimorfa y la ejecución polimorfa. La 'herencia polimorfa' es un término inventado en este contexto y no es correcto."
+        "explicacion": "La asignación polimorfa permite que una referencia de tipo Figura apunte a un Circulo. La ejecución polimorfa hace que figura.dibujar() invoque el método de Circulo en tiempo de ejecución. La herencia puede establecer esa relación de tipos, pero aquí no se clasifica como una tercera forma."
     },
     {
         "id": 61,
@@ -741,7 +741,7 @@ const preguntasProgramacion = [
           "D. Todas las anteriores son incorrectas."
         ],
         "respuesta_correcta": "B. Código máquina.",
-        "explicacion": "El código máquina es el nivel más bajo de programación, consistente en un conjunto de instrucciones binarias que el hardware (microprocesador) de la computadora puede entender y ejecutar directamente."
+        "explicacion": "El código máquina está formado por instrucciones que el procesador puede ejecutar directamente. Por ejemplo, una instrucción puede sumar dos registros. El código fuente necesita traducción o interpretación, y el bytecode de Java está pensado para la máquina virtual, no para una CPU concreta."
       },
       {
         "id": 63,
@@ -753,7 +753,7 @@ const preguntasProgramacion = [
           "D. Ninguno de los anteriores es correcto."
         ],
         "respuesta_correcta": "B. El código intermedio.",
-        "explicacion": "Al igual que Java utiliza el 'bytecode' como código intermedio, la tecnología .NET de Microsoft compila su código fuente a un código intermedio que denomina CIL (Common Intermediate Language) o MSIL."
+        "explicacion": "CIL es el lenguaje intermedio generado al compilar para .NET. Por ejemplo, el código C# de un método puede compilarse a CIL y el entorno de ejecución lo traduce a instrucciones máquina cuando corresponde. MSIL es una denominación histórica del mismo concepto."
       },
       {
         "id": 64,
@@ -813,7 +813,7 @@ const preguntasProgramacion = [
           "D. JRE."
         ],
         "respuesta_correcta": "C. OpenJDK.",
-        "explicacion": "OpenJDK es la implementación libre y de código abierto de la plataforma Java (el JDK) y se distribuye bajo la licencia GNU General Public License, versión 2 (GPLv2)."
+        "explicacion": "OpenJDK se distribuye bajo GPL versión 2 con la excepción Classpath en las partes correspondientes. Esto distingue la licencia de la implementación del JDK de la de un programa que utiliza sus bibliotecas. El hecho de compilar con OpenJDK no convierte por sí solo tu aplicación en GPL."
       },
       {
         "id": 69,
@@ -862,7 +862,7 @@ const preguntasProgramacion = [
             "D. Variables."
           ],
           "respuesta_correcta": "C. Operadores.",
-          "explicacion": "Estos símbolos son operadores utilizados en Java para realizar diferentes tipos de operaciones: relacionales (<), aritméticas (%), lógicas (!) y lógicas condicionales (||)."
+          "explicacion": "Estos símbolos realizan operaciones sobre valores. En Java, 3 < 5 compara, 7 % 3 obtiene el resto 1, !activo invierte un booleano y a || b es verdadero si alguna condición lo es. Si a ya es verdadera, || no necesita evaluar b."
         },
         {
           "id": 73,
@@ -898,7 +898,7 @@ const preguntasProgramacion = [
             "D. Todas las anteriores son correctas."
           ],
           "respuesta_correcta": "D. Todas las anteriores son correctas.",
-          "explicacion": "En Java existen tres formas válidas para iniciar comentarios: de una sola línea usando '//', de múltiples líneas usando '/*' y comentarios de documentación (Javadoc) usando '/**'."
+          "explicacion": "En Java, // comenta hasta el final de la línea, /* abre un comentario de bloque que termina con */ y /** inicia un comentario de documentación. Por ejemplo, Javadoc puede generar documentación de un método a partir de ese tercer tipo."
         },
         {
           "id": 76,
@@ -1248,7 +1248,7 @@ const preguntasProgramacion = [
         "D. No puede ser instanciada, pero sí empleada para la herencia."
       ],
       "respuesta_correcta": "D. No puede ser instanciada, pero sí empleada para la herencia.",
-      "explicacion": "Una clase que se declara utilizando la palabra clave 'abstract' sirve como modelo o plantilla base incompleta. Por este motivo, el compilador de Java prohíbe crear objetos (instanciar) directamente de ella, permitiendo su uso exclusivamente como clase padre de la que heredar."
+      "explicacion": "No se puede hacer new Figura() si Figura es abstracta. Sí se puede crear una subclase concreta, como Circulo, y guardar el objeto en una variable de tipo Figura. Esto permite compartir código y definir qué operaciones deben proporcionar las subclases."
     },
     {
       "id": 105,
@@ -1260,7 +1260,7 @@ const preguntasProgramacion = [
         "D. Todas las anteriores son correctas."
       ],
       "respuesta_correcta": "B. Los constructores no pueden ser heredados directamente.",
-      "explicacion": "En Java, los constructores son miembros de inicialización especiales y la regla fundamental es que las subclases no los heredan. Si una clase hija quiere hacer uso del proceso de construcción de su clase padre, debe invocarlo de manera manual mediante la palabra clave 'super()'."
+      "explicacion": "Una subclase declara sus propios constructores. Al crear un objeto se ejecuta también un constructor de la superclase. Si no hay una llamada explícita a otro constructor y existe un constructor superior sin parámetros accesible, Java añade la llamada a super() de forma implícita."
     },
     {
       "id": 106,
@@ -1272,7 +1272,7 @@ const preguntasProgramacion = [
         "D. $overwrite."
       ],
       "respuesta_correcta": "A. @override.",
-      "explicacion": "Para indicar explícitamente al compilador (y a otros programadores) que estamos rediseñando un comportamiento heredado de la clase padre o de una interfaz, se debe utilizar la anotación estándar '@Override' justo en la línea superior a la firma del método."
+      "explicacion": "En Java se escribe @Override, con O mayúscula. La anotación permite que el compilador compruebe que el método sobrescribe o implementa otro. Por ejemplo, detecta una firma mal escrita. La sobrescritura depende de la firma y la relación de tipos, no de que se incluya la anotación."
     },
     {
       "id": 107,
@@ -1368,7 +1368,7 @@ const preguntasProgramacion = [
       "D. contains (String cadena)"
     ],
     "respuesta_correcta": "B. substring(int posiciónInicial, int posiciónFinal)",
-    "explicacion": "El método 'substring' de la clase String se utiliza específicamente para extraer o 'cortar' una porción de una cadena, indicándole el índice donde debe empezar y el índice donde debe terminar."
+    "explicacion": "substring(inicio, fin) devuelve el tramo que empieza en el índice inicio y termina antes de fin. Los índices empiezan en cero. Por ejemplo, \"programa\".substring(0, 3) devuelve \"pro\". La cadena original conserva su contenido."
   },
   {
     "id": 115,
@@ -1380,7 +1380,7 @@ const preguntasProgramacion = [
       "D. Todas las anteriores son falsas."
     ],
     "respuesta_correcta": "D. Todas las anteriores son falsas.",
-    "explicacion": "Todas son falsas porque en Java el tipo 'String' NO es un tipo primitivo (como sí lo son int o char). String es una Clase (un tipo de dato de referencia u objeto) que representa una secuencia de caracteres."
+    "explicacion": "String es una clase de Java. Una variable de ese tipo apunta a un objeto que representa texto, como \"DAM\". int y char sí son tipos primitivos. Al no ser String un primitivo, las tres descripciones que lo presentan como tal son incorrectas."
   },
   {
     "id": 116,
@@ -1392,7 +1392,7 @@ const preguntasProgramacion = [
       "D. String.parseString(10,5f);"
     ],
     "respuesta_correcta": "A. String.valueOf(10,5f);",
-    "explicacion": "Para convertir un valor numérico (en este caso un número con decimales o flotante indicado por la 'f') a un objeto de tipo texto, se utiliza el método estático 'valueOf' de la clase String."
+    "explicacion": "String.valueOf convierte un número a texto. En código Java, el separador decimal del literal es el punto, por lo que la llamada válida es String.valueOf(10.5f) y devuelve \"10.5\". La coma del enunciado representa la notación decimal habitual al escribir en español."
   },
   {
     "id": 117,
@@ -1440,7 +1440,7 @@ const preguntasProgramacion = [
       "D. Un objeto dinámico que almacena elementos de forma secuencial un número ilimitado de valores."
     ],
     "respuesta_correcta": "B. Un objeto estático que almacena elementos de forma secuencial un número limitado de valores.",
-    "explicacion": "Un array se define como una estructura de datos estática porque, al crearse, se le debe definir un límite de tamaño fijo en memoria y almacena los datos de un mismo tipo de manera secuencial o contigua."
+    "explicacion": "Un array tiene un tipo de elemento y una longitud fija desde que se crea. Por ejemplo, new int[3] reserva tres posiciones, con índices 0, 1 y 2. Puedes cambiar los valores de esas posiciones. Para aumentar la longitud necesitas otro array o una colección dinámica."
   },
 {
     "id": 121,
@@ -1572,7 +1572,7 @@ const preguntasProgramacion = [
       "D. Un código excepcional que se usa en casos especiales."
     ],
     "respuesta_correcta": "A. Un error producido en tiempo de ejecución y que altera el flujo normal del programa.",
-    "explicacion": "Una excepción en Java se define como un evento o error anómalo que ocurre durante el tiempo de ejecución (runtime) de un programa y que interrumpe o altera su flujo de instrucciones normal."
+    "explicacion": "Una excepción altera el flujo normal cuando el programa encuentra una situación que no puede gestionar en ese punto. Por ejemplo, si no puede abrir un archivo, puede lanzar IOException. Un bloque catch compatible puede responder al fallo sin que toda la aplicación tenga que finalizar."
   },
   {
     "id": 132,
@@ -1608,7 +1608,7 @@ const preguntasProgramacion = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "A. Invocar nuevas excepciones.",
-    "explicacion": "La instrucción 'throw' (en singular) se utiliza dentro del cuerpo de un método para instanciar, invocar o lanzar explícitamente una nueva excepción (ya sea estándar de Java o personalizada)."
+    "explicacion": "throw lanza un objeto de excepción. Por ejemplo, throw new IllegalArgumentException() interrumpe el flujo normal si se detecta un argumento inválido. new crea la excepción y throw la lanza. La palabra throws cumple otra función: declara excepciones en la firma."
   },
   {
     "id": 135,
@@ -1692,7 +1692,7 @@ const preguntasProgramacion = [
       "D. En la llamada a si misma, uno de los parametros es la propia llamada."
     ],
     "respuesta_correcta": "B. Existe dos metodos distintos que se llaman entre si.",
-    "explicacion": "En la recursividad cruzada o indirecta, el flujo no recae en un solo método llamándose a sí mismo, sino que existen dos métodos distintos que se llaman entre sí."
+    "explicacion": "En la recursividad indirecta, una función llama a otra y la cadena acaba volviendo a la primera. Por ejemplo, esPar(n) puede llamar a esImpar(n − 1), y esImpar hacer la llamada inversa. Ambas deben alcanzar un caso base, como n igual a cero."
   },
   {
     "id": 142,
@@ -1716,7 +1716,7 @@ const preguntasProgramacion = [
       "D. En unidades metricas."
     ],
     "respuesta_correcta": "A. Con la anotación Big-0 (Notación Asintótica o Notación Landau).",
-    "explicacion": "La complejidad algorítmica se puede medir de manera estándar en ciencias de la computación con la anotación Big-O (Notación Asintótica o Notación Landau)."
+    "explicacion": "La notación O grande describe cómo crece el coste al aumentar la entrada. Buscar un nombre recorriendo una lista de principio a fin puede requerir hasta n comparaciones, lo que da una cota O(n). Esta notación describe crecimiento, aunque cada ejecución concreta tarde más o menos."
   },
   {
     "id": 144,
@@ -1728,7 +1728,7 @@ const preguntasProgramacion = [
       "D. Ninguna de las anteriores."
     ],
     "respuesta_correcta": "A. El número de llamadas.",
-    "explicacion": "La diferencia entre la recursividad simple y múltiple depende directamente del número de llamadas que el método realiza sobre sí mismo dentro de su bloque de código."
+    "explicacion": "La recursividad es simple si cada activación realiza como máximo una llamada recursiva. Es múltiple si puede lanzar varias. Por ejemplo, el factorial reduce el problema una vez, mientras que la versión recursiva directa de Fibonacci calcula dos subproblemas."
   },
   {
     "id": 145,
@@ -1740,7 +1740,7 @@ const preguntasProgramacion = [
       "D. O(log n)"
     ],
     "respuesta_correcta": "C. O(n2)",
-    "explicacion": "Entre las opciones mostradas, el tiempo de ejecución cuadrático O(n2) es la opción menos eficiente y por tanto la peor para procesar grandes cantidades de datos."
+    "explicacion": "Entre las opciones, O(n²) es la que crece más rápido. Dos bucles anidados que recorren n elementos hacen aproximadamente cuatro veces más trabajo al duplicar n. La comparación describe entradas grandes y no depende del tiempo exacto de una ejecución concreta."
   },
   {
     "id": 146,
@@ -1764,7 +1764,7 @@ const preguntasProgramacion = [
       "D. Doble, anillada, simple o cruzada."
     ],
     "respuesta_correcta": "A. Simple, multiple, cruzada o anidada.",
-    "explicacion": "Los tipos principales de algoritmos recursivos que se estudian teóricamente son la recursividad simple, múltiple, cruzada (o indirecta) y anidada."
+    "explicacion": "Una llamada recursiva por paso da recursividad simple. Varias llamadas por paso dan recursividad múltiple, como en Fibonacci. Si una función vuelve a sí misma pasando por otra, es cruzada. Si una llamada recursiva recibe el resultado de otra como argumento, es anidada."
   },
   {
     "id": 148,
@@ -1776,7 +1776,7 @@ const preguntasProgramacion = [
       "D. Evita el abuso de sentencias de control y bucles."
     ],
     "respuesta_correcta": "B. Apenas consume memoria.",
-    "explicacion": "Decir que la recursividad 'apenas consume memoria' es falso, ya que su principal desventaja es que tiende a consumir muchísima memoria en la pila de llamadas del sistema (Call Stack)."
+    "explicacion": "Cada llamada recursiva activa puede conservar datos en la pila. Si una función se llama 1.000 veces antes de volver, acumula muchas llamadas pendientes y puede agotar la pila. En una versión iterativa equivalente puede bastar con unas pocas variables."
   },
   {
     "id": 149,
@@ -1836,7 +1836,7 @@ const preguntasProgramacion = [
         "D. Ninguna de las anteriores."
       ],
       "respuesta_correcta": "B. Stream",
-      "explicacion": "En el ecosistema de Java, un flujo de datos (ya sea de entrada o de salida) se denomina comúnmente 'Stream'. Es una abstracción lógica que representa una secuencia continua de datos enviada o recibida."
+      "explicacion": "Un flujo de entrada o salida transporta datos en secuencia. Por ejemplo, FileInputStream permite leer bytes de un archivo sin cargar todo de golpe. Conviene distinguir estos flujos de java.io de Stream de java.util.stream, que se usa para transformar y filtrar secuencias de elementos."
     },
     {
       "id": 154,
@@ -2100,7 +2100,7 @@ const preguntasProgramacion = [
             "D. Un tipo de base de datos orientada a objetos."
           ],
           "respuesta_correcta": "B. Un gestor de base de datos relacionales.",
-          "explicacion": "MariaDB es un potente Sistema Gestor de Bases de Datos Relacionales (RDBMS) de código abierto, muy popular por ser una bifurcación (fork) directa de MySQL."
+          "explicacion": "MariaDB es un gestor de bases de datos relacionales de código abierto surgido a partir de MySQL. Permite crear tablas, relacionarlas y consultarlas con SQL. Los dos gestores comparten parte de su historia, pero sus funciones y compatibilidad pueden variar entre versiones."
         },
         {
           "id": 176,
@@ -2160,7 +2160,7 @@ const preguntasProgramacion = [
             "D. Actualizar columnas."
           ],
           "respuesta_correcta": "B. Actualizar filas.",
-          "explicacion": "La cláusula UPDATE en el lenguaje SQL tiene como propósito exclusivo modificar o actualizar los datos contenidos en registros (filas) que ya existen previamente dentro de una tabla."
+          "explicacion": "UPDATE modifica filas que ya existen. Por ejemplo, UPDATE pedidos SET estado = 'pagado' WHERE id = 12 cambia el pedido 12. INSERT añade filas nuevas. Si omites WHERE al ejecutar UPDATE, la instrucción afecta a todas las filas de la tabla."
         },
         {
             "id": 181,

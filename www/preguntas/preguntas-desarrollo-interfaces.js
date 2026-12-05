@@ -1,6 +1,486 @@
 // Generado desde contenido/tests/desarrolloInterfaces/*.json. Ejecutar npm run build:content.
 const preguntasDesarrolloInterfaces = [
   {
+    "id": 1,
+    "pregunta": "¿Cuál de estas características es común a Illustrator y Photoshop?:",
+    "opciones": [
+      "A. Empleo de múltiples capas.",
+      "B. Inclusión de filtros, efectos, etc.",
+      "C. Permite la creación de una imagen desde cero.",
+      "D. Todas son correctas."
+    ],
+    "respuesta_correcta": "D. Todas son correctas.",
+    "explicacion": "Illustrator y Photoshop permiten crear un documento en blanco, separar el contenido en capas y aplicar efectos. Por ejemplo, ambos pueden dar sombra a un objeto en una capa independiente. Illustrator está orientado al dibujo vectorial, mientras que Photoshop se centra principalmente en la edición de imágenes de píxeles."
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cuál de estas secciones contiene los metadatos de un informe?:",
+    "opciones": [
+      "A. Page Header.",
+      "B. Column Header.",
+      "C. Column footer.",
+      "D. Ninguna de las anteriores es correcta."
+    ],
+    "respuesta_correcta": "A. Page Header.",
+    "explicacion": "`Page Header` es la cabecera de página de un informe. Puede mostrar información que identifica o contextualiza el documento, como el organismo y la fecha, para que siga visible al cambiar de página. `Column Header` contiene los nombres de las columnas y `Column Footer` puede mostrar sus subtotales."
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué actividad ha hecho destacar el lenguaje XML?:",
+    "opciones": [
+      "A. La representación de metadatos.",
+      "B. Medios de intercambio de contenidos.",
+      "C. Almacenamiento de contenidos.",
+      "D. Todas las anteriores son correctas."
+    ],
+    "respuesta_correcta": "D. Todas las anteriores son correctas.",
+    "explicacion": "XML representa datos estructurados mediante elementos y atributos. Un catálogo, por ejemplo, puede guardar cada libro junto con su autor y fecha, conservar esos campos como metadatos e intercambiar el mismo documento con otro sistema que conozca su estructura. Los tres usos son compatibles."
+  },
+  {
+    "id": 4,
+    "pregunta": "A qué dos fases pueden pasar un proyecto tras la etapa de planificación:",
+    "opciones": [
+      "A. Diseño y puesta en producción.",
+      "B. Puesta en producción y mantenimiento.",
+      "C. Diseño e implementación.",
+      "D. Planificación y diseño."
+    ],
+    "respuesta_correcta": "C. Diseño e implementación.",
+    "explicacion": "Tras planificar los objetivos y recursos, el diseño define cómo funcionará la aplicación y la implementación convierte ese diseño en código. Por ejemplo, primero se diseña el formulario de registro y después se programan sus campos y validaciones. La puesta en producción llega cuando la versión está lista para su uso."
+  },
+  {
+    "id": 5,
+    "pregunta": "A qué nos referimos con Ámbito:",
+    "opciones": [
+      "A. Atributo que permite la modificación de valores.",
+      "B. Determina en que parte de un programa un componente puede ser usado.",
+      "C. Almacenan valores internos para el uso de la clase u objeto mismo.",
+      "D. Ninguna de las anteriores."
+    ],
+    "respuesta_correcta": "B. Determina en que parte de un programa un componente puede ser usado.",
+    "explicacion": "El ámbito delimita la parte del programa donde es posible resolver un nombre. Por ejemplo, una variable local declarada dentro de un bloque `if` se puede usar dentro de ese bloque a partir de su declaración. Esto es distinto de modificar su valor o decidir si un miembro es `public` o `private`."
+  },
+  {
+    "id": 6,
+    "pregunta": "Cuál de esto no es un formato empleado por los ficheros de ayuda:",
+    "opciones": [
+      "A. IPJ",
+      "B. HLP",
+      "C. IPF",
+      "D. CHM"
+    ],
+    "respuesta_correcta": "A. IPJ",
+    "explicacion": "HLP y CHM se han usado para la ayuda de Windows, e IPF está asociado al sistema de ayuda de IBM. Un archivo IPJ, en cambio, puede ser un archivo de proyecto de Autodesk Inventor que guarda rutas de trabajo. Esa función es distinta de presentar documentación al usuario."
+  },
+  {
+    "id": 7,
+    "pregunta": "Cuál de las siguientes herramientas se utiliza para las pruebas automáticas:",
+    "opciones": [
+      "A. Visual Studio",
+      "B. JUnit.",
+      "C. Chrome",
+      "D. Eclipse."
+    ],
+    "respuesta_correcta": "B. JUnit.",
+    "explicacion": "JUnit es un marco para escribir y ejecutar pruebas automatizadas en Java. Por ejemplo, una prueba puede llamar a una función que calcula un descuento y comprobar con `assertEquals` que devuelve el importe esperado. Un IDE como Eclipse puede ejecutar pruebas de JUnit sin sustituir el marco."
+  },
+  {
+    "id": 8,
+    "pregunta": "Cuál de los siguientes no es un listener:",
+    "opciones": [
+      "A. KeyListener.",
+      "B. MotionKeyListener.",
+      "C. ActionListener.",
+      "D. Ninguna de las anteriores es correcta."
+    ],
+    "respuesta_correcta": "B. MotionKeyListener.",
+    "explicacion": "En la API estándar de Java, `KeyListener` recibe eventos del teclado y `ActionListener` recibe acciones como activar un botón. `MotionKeyListener` no es una interfaz estándar de AWT o Swing. Para detectar el movimiento del ratón existe `MouseMotionListener`."
+  },
+  {
+    "id": 9,
+    "pregunta": "CustomLayout permite establecer elementos:",
+    "opciones": [
+      "A. En una rejilla libre.",
+      "B. Con un botón central y otro en cada borde.",
+      "C. En elementos contiguos.",
+      "D. Ninguna de las anteriores es correcta."
+    ],
+    "respuesta_correcta": "D. Ninguna de las anteriores es correcta.",
+    "explicacion": "Un gestor de disposición personalizado coloca los componentes según las reglas que implemente el desarrollador. En Swing, por ejemplo, puede calcular la posición mediante `LayoutManager`. La disposición de centro y bordes corresponde a `BorderLayout` y no define el comportamiento de un diseño personalizado."
+  },
+  {
+    "id": 10,
+    "pregunta": "El componente que permite incorporar un boton es:",
+    "opciones": [
+      "A. JButton.",
+      "B. JLabel.",
+      "C. JCheckBox",
+      "D. JComboBox"
+    ],
+    "respuesta_correcta": "A. JButton.",
+    "explicacion": "`JButton` crea un botón pulsable en Swing. Por ejemplo, un botón «Guardar» puede avisar a un `ActionListener` para iniciar la operación cuando se activa. `JLabel` muestra información, `JCheckBox` permite marcar una opción y `JComboBox` presenta una lista desplegable."
+  },
+  {
+    "id": 11,
+    "pregunta": "El diseño gráfico:",
+    "opciones": [
+      "A. Cumple una función puramente estética.",
+      "B. Puede poseer funcionalidad dentro de la interfaz si se usa bien.",
+      "C. Es innecesario y debe evitarse.",
+      "D. Todas son incorrectas."
+    ],
+    "respuesta_correcta": "B. Puede poseer funcionalidad dentro de la interfaz si se usa bien.",
+    "explicacion": "El diseño gráfico ayuda a entender y manejar una interfaz. Una jerarquía tipográfica puede separar títulos de instrucciones, y un icono de advertencia con texto puede señalar qué campo necesita revisión. La elección visual cumple una función cuando guía una acción o comunica el estado."
+  },
+  {
+    "id": 12,
+    "pregunta": "El sistema de control se lleva a cabo en:",
+    "opciones": [
+      "A. Durante la implementación.",
+      "B. Tras la creación de todos los módulos.",
+      "C. Durante toda la creación del proyecto.",
+      "D. Tras la creación completa del proyecto."
+    ],
+    "respuesta_correcta": "C. Durante toda la creación del proyecto.",
+    "explicacion": "El control acompaña todo el proyecto. Durante la planificación se revisan riesgos y objetivos, durante la implementación se detectan desviaciones y antes de la entrega se contrasta el resultado con los requisitos. Esperar al final retrasa la detección de problemas que ya podrían haberse corregido."
+  },
+  {
+    "id": 13,
+    "pregunta": "En SQL qué clausula se utiliza para especificar alguna condición de búsqueda:",
+    "opciones": [
+      "A. FROM.",
+      "B. SELECT.",
+      "C. WHERE.",
+      "D. SEARCH."
+    ],
+    "respuesta_correcta": "C. WHERE.",
+    "explicacion": "`WHERE` filtra filas según una condición. En `SELECT nombre FROM alumnos WHERE nota >= 5`, `SELECT` elige la columna, `FROM` identifica la tabla y `WHERE` hace que solo aparezcan quienes tienen una nota igual o superior a cinco."
+  },
+  {
+    "id": 14,
+    "pregunta": "Guía de referencia:",
+    "opciones": [
+      "A. Documentación para usuarios sin conocimiento técnico con instrucciones sobre el uso de las aplicaciones.",
+      "B. Documentación sobre un problema o proceso concreto.",
+      "C. Documentación para usuarios con conocimiento técnico sobre diversos errores y sus soluciones.",
+      "D. Documento que contiene información sobre la resolución de un problema de la aplicación."
+    ],
+    "respuesta_correcta": "C. Documentación para usuarios con conocimiento técnico sobre diversos errores y sus soluciones.",
+    "explicacion": "Una guía de referencia sirve para localizar datos técnicos concretos cuando ya se conoce el sistema. Puede reunir códigos de error, sus causas y soluciones. Por ejemplo, ante un fallo de conexión permite consultar el significado de un código y las opciones de configuración relevantes."
+  },
+  {
+    "id": 15,
+    "pregunta": "Illustrator es una aplicación especializada en:",
+    "opciones": [
+      "A. La visualización de imágenes.",
+      "B. La edición de imágenes.",
+      "C. La creación de imágenes.",
+      "D. Ninguna de las anteriores."
+    ],
+    "respuesta_correcta": "C. La creación de imágenes.",
+    "explicacion": "Illustrator está especializado en crear gráficos vectoriales a partir de formas y trazados, como logotipos o iconos. También permite modificarlos. Su especialidad se diferencia de la edición fotográfica de Photoshop, cuyo trabajo suele partir de imágenes formadas por píxeles."
+  },
+  {
+    "id": 16,
+    "pregunta": "La compresión de la imagen:",
+    "opciones": [
+      "A. Produce siempre una pérdida de calidad.",
+      "B. Puede producir pérdida de calidad o no según el medio empleado y el formato.",
+      "C. No produce pérdida de calidad.",
+      "D. Produce pérdida de calidad, pero se puede recuperar si se descomprime."
+    ],
+    "respuesta_correcta": "B. Puede producir pérdida de calidad o no según el medio empleado y el formato.",
+    "explicacion": "La compresión con pérdida descarta información para reducir el tamaño del archivo. Es habitual en JPEG y descomprimirlo no recupera lo descartado. La compresión sin pérdida, como la de PNG, permite reconstruir los valores originales de los píxeles."
+  },
+  {
+    "id": 17,
+    "pregunta": "La cualidad del color que se usa para describir que tan claro u oscuro puede ser:",
+    "opciones": [
+      "A. Saturación.",
+      "B. Matiz.",
+      "C. Brillo.",
+      "D. Opacidad"
+    ],
+    "respuesta_correcta": "C. Brillo.",
+    "explicacion": "El brillo describe en este contexto cuán claro u oscuro se percibe un color. Por ejemplo, en el modelo HSV el valor puede reducirse para oscurecer un rojo. El matiz identifica la familia del color, la saturación indica su intensidad cromática y la opacidad controla cuánto se ve el fondo."
+  },
+  {
+    "id": 18,
+    "pregunta": "La documentación posee las siguientes características:",
+    "opciones": [
+      "A. Ser una guía para los desarrolladores y otros agentes que se incorporan al proyecto.",
+      "B. Ser un registro para evitar errores en futuros proyectos.",
+      "C. Ser elemento de control que permite saber los cambios realizados por cada uno de los agentes.",
+      "D. Todas las anteriores son correctas."
+    ],
+    "respuesta_correcta": "D. Todas las anteriores son correctas.",
+    "explicacion": "La documentación facilita la incorporación al proyecto, conserva lo aprendido y ayuda a registrar decisiones y cambios. Por ejemplo, explicar por qué se sustituyó una biblioteca orienta al equipo actual y permite que un proyecto posterior evite repetir el mismo problema."
+  },
+  {
+    "id": 19,
+    "pregunta": "La Documentación técnica interna hace referencia a:",
+    "opciones": [
+      "A. El análisis de los resultados de las pruebas de la aplicación.",
+      "B. El histórico de proyectos anteriores.",
+      "C. La documentación referente al presupuesto empleado.",
+      "D. Todas las anteriores son incorrectas."
+    ],
+    "respuesta_correcta": "D. Todas las anteriores son incorrectas.",
+    "explicacion": "La documentación técnica interna explica cómo está construido y cómo se mantiene el sistema. Incluye elementos como la arquitectura, los módulos, el modelo de datos y la configuración. Los resultados de pruebas pueden acompañarla, pero el presupuesto y el historial de otros proyectos tienen propósitos distintos."
+  },
+  {
+    "id": 20,
+    "pregunta": "La evaluación heurística:",
+    "opciones": [
+      "A. Es llevado a cabo por los propios usuarios.",
+      "B. Es llevado a cabo por profesionales.",
+      "C. Es llevado a cabo por usuarios beta tester.",
+      "D. No es un tipo de evaluación."
+    ],
+    "respuesta_correcta": "B. Es llevado a cabo por profesionales.",
+    "explicacion": "En una evaluación heurística, evaluadores revisan la interfaz con principios de usabilidad. Por ejemplo, comprueban si la aplicación avisa de que un cambio se ha guardado. En una prueba de usuarios, en cambio, se observa a personas realizando tareas para conocer sus dificultades reales."
+  },
+  {
+    "id": 21,
+    "pregunta": "La firma digital tiene un método de codificación asimétrico que consta de dos claves denominadas:",
+    "opciones": [
+      "A. Pública y restringida.",
+      "B. Accesible y restringida.",
+      "C. Visible y privada.",
+      "D. Pública y privada."
+    ],
+    "respuesta_correcta": "D. Pública y privada.",
+    "explicacion": "En una firma digital asimétrica, quien firma usa su clave privada. Cualquier verificador que tenga la clave pública correspondiente puede comprobar la firma y detectar si el contenido se ha modificado. Por ejemplo, así se puede comprobar la procedencia e integridad de una actualización."
+  },
+  {
+    "id": 22,
+    "pregunta": "La resolución se determina por:",
+    "opciones": [
+      "A. Las ppp.",
+      "B. Las ppc.",
+      "C. Las pcr.",
+      "D. Las ppp divididas por el tamaño de la imagen."
+    ],
+    "respuesta_correcta": "A. Las ppp.",
+    "explicacion": "En este contexto, ppp significa píxeles por pulgada y expresa la densidad al asignar a la imagen un tamaño físico. Una imagen de 1200 píxeles de ancho impresa a 300 ppp mide 4 pulgadas de ancho. Las dimensiones en píxeles describen cuántas muestras tiene la imagen digital."
+  },
+  {
+    "id": 23,
+    "pregunta": "La sindicalización de contenidos usa el lenguaje:",
+    "opciones": [
+      "A. XHTML.",
+      "B. XSLT.",
+      "C. SVG.",
+      "D. RSS."
+    ],
+    "respuesta_correcta": "D. RSS.",
+    "explicacion": "RSS es un formato basado en XML que distribuye actualizaciones de un medio, blog u otro sitio. Un lector consulta el canal y muestra las nuevas entradas. XHTML sirve para estructurar contenido web, XSLT transforma XML y SVG describe gráficos vectoriales."
+  },
+  {
+    "id": 24,
+    "pregunta": "Las aplicaciones pueden poseer:",
+    "opciones": [
+      "A. Librerías.",
+      "B. Ejecutables.",
+      "C. Elementos multimedia.",
+      "D. Todas son correctas."
+    ],
+    "respuesta_correcta": "D. Todas son correctas.",
+    "explicacion": "Una aplicación puede distribuir un ejecutable que arranca el programa, bibliotecas que aportan funciones reutilizables y elementos multimedia que usa la interfaz. Por ejemplo, un editor de audio puede incluir el ejecutable, una biblioteca de decodificación e imágenes y sonidos de ejemplo."
+  },
+  {
+    "id": 25,
+    "pregunta": "Las clases de prototipo son:",
+    "opciones": [
+      "A. Ascendente, descendente y estacionario.",
+      "B. Evolutivo, elemental y hemisférico.",
+      "C. Lineal, oblicuo y circular.",
+      "D. Horizontal, vertical y diagonal."
+    ],
+    "respuesta_correcta": "D. Horizontal, vertical y diagonal.",
+    "explicacion": "Un prototipo horizontal muestra muchas pantallas con poco detalle. Uno vertical desarrolla un recorrido concreto con más profundidad. El diagonal combina amplitud y detalle selectivo. Por ejemplo, puede mostrar todas las áreas de una tienda y permitir simular en detalle solo la compra."
+  },
+  {
+    "id": 26,
+    "pregunta": "Los colores:",
+    "opciones": [
+      "A. No influyen en gran medida.",
+      "B. No conviene usar una única paleta de color.",
+      "C. Puede causar sensaciones y emociones según la paleta de color.",
+      "D. Todas las anteriores son incorrectas."
+    ],
+    "respuesta_correcta": "C. Puede causar sensaciones y emociones según la paleta de color.",
+    "explicacion": "Una paleta transmite sensaciones y ayuda a señalar estados. Por ejemplo, un acento cálido puede atraer la atención hacia una alerta. La interpretación depende del contexto, por lo que un error también debe identificarse mediante texto o un icono y contar con contraste suficiente."
+  },
+  {
+    "id": 27,
+    "pregunta": "Los eventos pueden ser, según su origen, de dos tipos:",
+    "opciones": [
+      "A. Simples o complejos.",
+      "B. Nativos o extranjeros.",
+      "C. Externos e internos.",
+      "D. Ascendentes o descendentes."
+    ],
+    "respuesta_correcta": "C. Externos e internos.",
+    "explicacion": "Un evento externo nace de algo ajeno a la lógica interna de la aplicación, como una pulsación. Uno interno se genera dentro del propio programa, por ejemplo cuando su temporizador vence y cambia un estado. Ambos pueden desencadenar acciones definidas por el desarrollador."
+  },
+  {
+    "id": 28,
+    "pregunta": "Los eventos:",
+    "opciones": [
+      "A. Son acciones que un programa detecta.",
+      "B. Son elementos que se ejecutan automáticamente.",
+      "C. Son elementos contenedores.",
+      "D. Son tipos de páginas secundarias."
+    ],
+    "respuesta_correcta": "A. Son acciones que un programa detecta.",
+    "explicacion": "Un evento comunica que ocurrió algo que el programa puede detectar. Un clic o el cambio de tamaño de una ventana son ejemplos. El manejador asociado decide cómo responder, como abrir un menú o volver a distribuir los componentes en pantalla."
+  },
+  {
+    "id": 29,
+    "pregunta": "Los informes generados a través de la propia aplicación son llamados:",
+    "opciones": [
+      "A. Indexados.",
+      "B. No indexados.",
+      "C. Incrustados.",
+      "D. No incrustados."
+    ],
+    "respuesta_correcta": "C. Incrustados.",
+    "explicacion": "Un informe incrustado se genera o se visualiza desde la propia aplicación. Por ejemplo, un programa de ventas ofrece un botón que muestra el resumen mensual a partir de sus datos. El usuario puede consultarlo en su flujo habitual sin abrir por separado un programa de informes."
+  },
+  {
+    "id": 30,
+    "pregunta": "Los layout son:",
+    "opciones": [
+      "A. Son acciones que un programa detecta.",
+      "B. Son elementos que se ejecutan automáticamente.",
+      "C. Son elementos contenedores.",
+      "D. Son tipos de páginas secundarias."
+    ],
+    "respuesta_correcta": "C. Son elementos contenedores.",
+    "explicacion": "En la terminología de la pregunta, un layout es la estructura que contiene y organiza componentes de la interfaz, por ejemplo una fila de botones. En Swing conviene distinguir el contenedor, como `JPanel`, del gestor de layout, como `BorderLayout`, que decide las posiciones."
+  },
+  {
+    "id": 31,
+    "pregunta": "MouseReleased es un evento que sucede cuando:",
+    "opciones": [
+      "A. Este evento se produce al colocar el puntero sobre un elemento.",
+      "B. Este evento se produce al soltar los botones del ratón.",
+      "C. Este evento se produce al hacer clic con el botón izquierdo del ratón sobre el control.",
+      "D. Ninguna es correcta."
+    ],
+    "respuesta_correcta": "B. Este evento se produce al soltar los botones del ratón.",
+    "explicacion": "`mouseReleased` se dispara al soltar el botón del ratón. `mousePressed` corresponde al momento de presionarlo y `mouseClicked` representa un clic cuando se cumplen sus condiciones. Pasar el puntero sobre un control se detecta mediante eventos como `mouseEntered` o `mouseMoved`."
+  },
+  {
+    "id": 32,
+    "pregunta": "Que es el sistema hexadecimal:",
+    "opciones": [
+      "A. Un sistema lingüístico que tan solo emplea como cifras \"0\" y \"1\".",
+      "B. Sistema de numeración con base en el número 6.",
+      "C. Sistema de numeración con base en el número 16.",
+      "D. Sistema de numeración con base en el número 60."
+    ],
+    "respuesta_correcta": "C. Sistema de numeración con base en el número 16.",
+    "explicacion": "El sistema hexadecimal tiene base 16 y usa los símbolos 0–9 y A–F. Cada posición representa una potencia de 16. Por ejemplo, `2A` en hexadecimal vale `2 × 16 + 10 = 42` en decimal, y un dígito hexadecimal permite representar cuatro bits."
+  },
+  {
+    "id": 33,
+    "pregunta": "Qué gráfico es adecuado para expresar porcentajes:",
+    "opciones": [
+      "A. Gráficas de barras verticales.",
+      "B. Gráficas de barras horizontales.",
+      "C. Gráficas de líneas.",
+      "D. Gráficas circulares."
+    ],
+    "respuesta_correcta": "D. Gráficas circulares.",
+    "explicacion": "Un gráfico circular muestra cómo se reparte un total en partes que suman el 100 %. Por ejemplo, puede representar tres categorías con cuotas del 50 %, 30 % y 20 %. Si se comparan porcentajes independientes o valores muy parecidos, un gráfico de barras suele ser más fácil de leer."
+  },
+  {
+    "id": 34,
+    "pregunta": "Qué organización crea estándares internacionales:",
+    "opciones": [
+      "A. ISE.",
+      "B. ISO.",
+      "C. ESO.",
+      "D. ISOS."
+    ],
+    "respuesta_correcta": "B. ISO.",
+    "explicacion": "ISO es la Organización Internacional de Normalización. Reúne organismos nacionales para desarrollar normas internacionales consensuadas. Por ejemplo, ISO 9001 establece requisitos para sistemas de gestión de la calidad que pueden aplicar organizaciones de distintos sectores."
+  },
+  {
+    "id": 35,
+    "pregunta": "Que son las pruebas de caja blanca:",
+    "opciones": [
+      "A. Pruebas llevadas a cabo por los usuarios.",
+      "B. Pruebas llevadas a cabo por herramientas.",
+      "C. Pruebas que se llevan a cabo sobre el código.",
+      "D. Todas las anteriores son incorrectas."
+    ],
+    "respuesta_correcta": "C. Pruebas que se llevan a cabo sobre el código.",
+    "explicacion": "Las pruebas de caja blanca se diseñan conociendo la estructura interna del código. Por ejemplo, si un método tiene un `if` con dos ramas, se puede preparar una entrada para recorrer cada una. La caja negra obtiene sus casos del comportamiento esperado sin basarse en esa estructura."
+  },
+  {
+    "id": 36,
+    "pregunta": "Que tipos de etiquetas usa XML:",
+    "opciones": [
+      "A. De entrada, cierre y corte.",
+      "B. De apertura, cierre y limitadas.",
+      "C. De apertura, corte y vacías.",
+      "D. Todas las anteriores son incorrectas."
+    ],
+    "respuesta_correcta": "D. Todas las anteriores son incorrectas.",
+    "explicacion": "XML distingue etiquetas de apertura, de cierre y de elemento vacío. Por ejemplo, `<nombre>` abre un elemento, `</nombre>` lo cierra y `<salto/>` representa uno vacío. Las listas ofrecidas incluyen términos como «corte» o «limitadas», que no pertenecen a esas categorías."
+  },
+  {
+    "id": 37,
+    "pregunta": "Señala la opción incorrecta sobre una imagen vectorizada:",
+    "opciones": [
+      "A. Está formada mediante un conjunto de puntos de color llamados píxeles.",
+      "B. Se recomienda para iconos",
+      "C. No perderá calidad cuando su tamaño se agrande o se acerque la imagen.",
+      "D. Ninguna de las anteriores."
+    ],
+    "respuesta_correcta": "A. Está formada mediante un conjunto de puntos de color llamados píxeles.",
+    "explicacion": "Una imagen vectorial se describe mediante formas, líneas y curvas matemáticas. Por ejemplo, un icono SVG conserva sus contornos al escalarlo. Una fotografía de mapa de bits sí está formada por píxeles y puede perder nitidez al ampliarse por encima de sus dimensiones originales."
+  },
+  {
+    "id": 38,
+    "pregunta": "Un asistente de instalación:",
+    "opciones": [
+      "A. Da una mayor libertad dándonos más opciones para que los usuarios elijan.",
+      "B. Permite una instalación rápida y sencilla, pero limitando el acceso acciones para usuarios novatos.",
+      "C. Permite el empaquetado de archivos.",
+      "D. Ninguna de las anteriores es correcta."
+    ],
+    "respuesta_correcta": "B. Permite una instalación rápida y sencilla, pero limitando el acceso acciones para usuarios novatos.",
+    "explicacion": "Un asistente de instalación guía al usuario con pantallas sucesivas y suele ofrecer una configuración recomendada. Por ejemplo, puede proponer una carpeta de destino y ofrecer opciones avanzadas por separado. Su función es dirigir la instalación. El empaquetado se realiza al preparar el instalador."
+  },
+  {
+    "id": 39,
+    "pregunta": "Un ejecutable:",
+    "opciones": [
+      "A. Archivo binario que es interpretado como un programa por el ordenador.",
+      "B. Paquete usado en sistemas basados en Debian, como Ubuntu o Kubuntu.",
+      "C. Paquetes sin compresión destinados a una lectura lineal e indivisible.",
+      "D. Ninguna de las anteriores es correcta."
+    ],
+    "respuesta_correcta": "A. Archivo binario que es interpretado como un programa por el ordenador.",
+    "explicacion": "Un ejecutable binario contiene código y datos en un formato que el sistema operativo puede cargar como programa, como un `.exe` de Windows. Un paquete `.deb` prepara archivos para su instalación y puede contener un ejecutable. Además, algunos sistemas pueden ejecutar scripts con un intérprete."
+  },
+  {
+    "id": 40,
+    "pregunta": "Una versión ALFA:",
+    "opciones": [
+      "A. Es una versión destinada a pruebas por parte de los desarrolladores.",
+      "B. Es la primera versión que se entrega al cliente.",
+      "C. Es la última versión del proyecto y se implementa como definitiva.",
+      "D. Ninguna de las anteriores es correcta."
+    ],
+    "respuesta_correcta": "A. Es una versión destinada a pruebas por parte de los desarrolladores.",
+    "explicacion": "Una versión alfa es una versión temprana que suele usarse para pruebas internas y puede tener funciones incompletas. Por ejemplo, el equipo prueba el flujo principal antes de ampliar las pruebas en una beta. La alfa todavía no es la versión definitiva para producción."
+  },
+  {
     "id": 41,
     "pregunta": "El diseño gráfico:",
     "opciones": [
@@ -526,7 +1006,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Componente del lenguaje XML que instancia mediante un valor particular, un atributo, el cual es de carácter general."
     ],
     "respuesta_correcta": "A. En informática es la acción detectada por un programa en función de la cual es posible ejecutar una respuesta.",
-    "explicacion": "Un evento representa una acción o cambio que el programa puede detectar, como pulsar un botón, mover el ratón o terminar una carga. Un manejador o listener recibe el evento y ejecuta la respuesta asociada."
+    "explicacion": "Un evento comunica que ha ocurrido algo que la aplicación puede detectar. Por ejemplo, al pulsar «Guardar» se genera un evento y el manejador asociado valida y guarda el formulario. La pulsación y el código que responde a ella son partes distintas."
   },
   {
     "id": 85,
@@ -538,7 +1018,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Atributo= Valor/"
     ],
     "respuesta_correcta": "C. Atributo=\"Valor\"",
-    "explicacion": "En XML, un atributo se escribe con su nombre, el signo igual y un valor delimitado por comillas: nombre=\"valor\". Las comillas son obligatorias y el atributo se sitúa dentro de la etiqueta de apertura o de elemento vacío."
+    "explicacion": "En XML se escribe el atributo dentro de la etiqueta, con un nombre, un signo igual y un valor entre comillas. Por ejemplo, <libro idioma=\"es\"> añade el atributo idioma al elemento libro. Se admiten comillas dobles o simples si se usan de forma coherente."
   },
   {
     "id": 86,
@@ -562,7 +1042,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Adobe Dreamweaver CC y Visual Studio Code."
     ],
     "respuesta_correcta": "B. Atom y Visual Studio Code.",
-    "explicacion": "Atom incorporó colaboración mediante Teletype y Visual Studio Code ofrece sesiones compartidas mediante Live Share. Estas herramientas permiten que varias personas trabajen sobre el mismo código y vean los cambios en tiempo real."
+    "explicacion": "Atom incorporó Teletype para que varias personas editaran juntas. Visual Studio Code ofrece Live Share, que también permite compartir sesiones de trabajo. Atom es un ejemplo histórico porque el proyecto fue archivado; sirve para distinguir la edición compartida de enviar versiones del archivo."
   },
   {
     "id": 88,
@@ -586,7 +1066,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Ninguna es correcta."
     ],
     "respuesta_correcta": "B. Este evento se produce al pulsar los botones del ratón.",
-    "explicacion": "MouseDown se dispara en el momento en que se presiona un botón del ratón sobre un elemento. Ocurre antes de soltarlo y se diferencia de click, que normalmente representa una pulsación y liberación completas."
+    "explicacion": "MouseDown se genera al presionar un botón del ratón, antes de soltarlo. Por ejemplo, se puede usar para empezar a arrastrar un elemento y terminar la interacción al soltarlo. Un clic suele requerir que se completen la pulsación y la liberación."
   },
   {
     "id": 90,
@@ -598,7 +1078,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Todas las anteriores son incorrectas."
     ],
     "respuesta_correcta": "D. Todas las anteriores son incorrectas.",
-    "explicacion": "XML utiliza etiquetas de apertura, etiquetas de cierre y etiquetas de elemento vacío. Las tres primeras opciones sustituyen alguno de esos nombres por términos que no corresponden a la sintaxis XML, como entrada, corte o limitadas."
+    "explicacion": "XML usa etiquetas de apertura, de cierre y de elemento vacío. Por ejemplo, <titulo> abre el elemento y </titulo> lo cierra. <salto/> representa un elemento vacío. «Corte» y «limitadas» no son nombres de estas categorías de etiquetas."
   },
   {
     "id": 91,
@@ -622,7 +1102,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Produce pérdida de calidad, pero se puede recuperar si se descomprime."
     ],
     "respuesta_correcta": "B. Puede producir pérdida de calidad o no según el medio empleado y el formato.",
-    "explicacion": "La compresión puede ser con pérdida, cuando elimina información para reducir más el archivo, o sin pérdida, cuando permite reconstruir los datos originales. El resultado depende del formato y del método de compresión utilizado."
+    "explicacion": "La compresión sin pérdida permite recuperar todos los datos de la imagen, como ocurre con PNG. La compresión con pérdida descarta parte de la información para ahorrar espacio, como hace el JPEG habitual. Descomprimir un JPEG no recupera los detalles que se eliminaron."
   },
   {
     "id": 93,
@@ -646,7 +1126,7 @@ const preguntasDesarrolloInterfaces = [
       "D. 32 bits."
     ],
     "respuesta_correcta": "B. 16 bits.",
-    "explicacion": "Con n bits pueden representarse 2ⁿ valores diferentes. Como 2¹⁶ equivale a 65 536, una profundidad de 16 bits permite representar esa cantidad de valores de color."
+    "explicacion": "Con n bits se pueden representar 2ⁿ valores. Por eso 16 bits permiten 65.536 combinaciones de color. Por ejemplo, RGB565 usa 5 bits para rojo, 6 para verde y 5 para azul. La profundidad de color y las dimensiones en píxeles son conceptos distintos."
   },
   {
     "id": 95,
@@ -658,7 +1138,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Las ppp divididas por el tamaño de la imagen."
     ],
     "respuesta_correcta": "A. Las ppp.",
-    "explicacion": "Las ppp indican cuántos píxeles contiene una imagen por cada pulgada de longitud. Cuanto mayor es esta densidad, más detalle puede representar la imagen en el mismo tamaño físico."
+    "explicacion": "Los píxeles por pulgada indican cuántos píxeles se colocan en una pulgada física. Una imagen de 1200 píxeles de ancho ocupa 4 pulgadas a 300 ppp o 8 pulgadas a 150 ppp. El número de píxeles del archivo sigue siendo el mismo."
   },
   {
     "id": 96,
@@ -802,7 +1282,7 @@ const preguntasDesarrolloInterfaces = [
       "D. ISOS."
     ],
     "respuesta_correcta": "B. ISO.",
-    "explicacion": "ISO es la Organización Internacional de Normalización. Reúne a organismos nacionales y a especialistas de numerosos sectores para desarrollar estándares internacionales mediante un proceso basado en la participación y el consenso."
+    "explicacion": "ISO desarrolla normas internacionales mediante la colaboración de organismos nacionales de normalización. Por ejemplo, ISO 9001 establece requisitos para los sistemas de gestión de la calidad. El consenso en la norma permite que distintas organizaciones trabajen con criterios compartidos."
   },
   {
     "id": 108,
@@ -862,7 +1342,7 @@ const preguntasDesarrolloInterfaces = [
       "D. CHM"
     ],
     "respuesta_correcta": "A. IPJ",
-    "explicacion": "HLP y CHM se asocian a sistemas de ayuda de Windows, mientras que IPF es un formato fuente utilizado para crear ayuda en línea. IPJ no corresponde a uno de los formatos de fichero de ayuda considerados en esta clasificación."
+    "explicacion": "HLP y CHM se han usado como formatos de ayuda de Windows, e IPF está asociado a un sistema de producción de ayuda de IBM. IPJ es una extensión que usa Autodesk Inventor para guardar datos de proyecto, como las rutas a sus archivos."
   },
   {
     "id": 113,
@@ -946,7 +1426,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Todas las anteriores son correctas."
     ],
     "respuesta_correcta": "D. Todas las anteriores son correctas.",
-    "explicacion": "Una documentación mantenida al día facilita que nuevas personas comprendan el proyecto, conserva decisiones y aprendizajes para no repetir errores y deja trazabilidad sobre los cambios. Por tanto, cumple las tres funciones descritas."
+    "explicacion": "La documentación ayuda al equipo en tres momentos. Una guía de instalación facilita incorporar a alguien nuevo, un registro de decisiones evita repetir pruebas que ya fallaron y un historial de versiones permite saber qué cambió y quién lo modificó."
   },
   {
     "id": 120,
@@ -994,7 +1474,7 @@ const preguntasDesarrolloInterfaces = [
       "D. Gráficas circulares."
     ],
     "respuesta_correcta": "C. Gráficas de líneas.",
-    "explicacion": "Una gráfica de líneas representa puntos mediante coordenadas en los ejes X e Y y los conecta para mostrar su evolución o tendencia. El eje X suele expresar una secuencia, como el tiempo, y el eje Y la magnitud que se está comparando."
+    "explicacion": "Una gráfica de líneas coloca series de pares de valores en los ejes X e Y y une los puntos. Por ejemplo, puede mostrar los meses en X y las ventas en Y para visualizar su evolución. Otros gráficos también usan ejes; aquí importa cómo se representa una tendencia."
   },
   {
     "id": 124,
@@ -1018,7 +1498,7 @@ const preguntasDesarrolloInterfaces = [
       "D. SEARCH."
     ],
     "respuesta_correcta": "B. SELECT.",
-    "explicacion": "En una consulta básica, SELECT indica qué datos se desean obtener. FROM señala su origen y WHERE aplica condiciones para filtrar filas. SEARCH no es la sentencia utilizada para iniciar una consulta de selección en SQL."
+    "explicacion": "SELECT introduce los datos que quieres recuperar. Por ejemplo, SELECT nombre FROM clientes WHERE activo = TRUE solicita los nombres de los clientes activos. FROM indica de dónde salen los datos y WHERE decide qué filas se incluyen."
   },
   {
     "id": 126,
@@ -1030,7 +1510,7 @@ const preguntasDesarrolloInterfaces = [
       "D. No incrustados."
     ],
     "respuesta_correcta": "C. Incrustados.",
-    "explicacion": "Un informe incrustado está integrado en la aplicación que lo genera o presenta. La persona puede consultarlo dentro del propio flujo del programa, sin tratarlo como una herramienta independiente separada de la interfaz principal."
+    "explicacion": "Un informe incrustado se consulta dentro de la aplicación que lo integra. Por ejemplo, una tienda puede abrir desde su panel un informe de ventas del último mes sin que la persona cambie de herramienta. El informe forma parte del flujo de trabajo de la propia aplicación."
   },
   {
     "id": 127,

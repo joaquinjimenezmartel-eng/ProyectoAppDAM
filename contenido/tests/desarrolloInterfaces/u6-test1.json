@@ -63,7 +63,7 @@
         "D. Produce pérdida de calidad, pero se puede recuperar si se descomprime."
       ],
       "respuesta_correcta": "B. Puede producir pérdida de calidad o no según el medio empleado y el formato.",
-      "explicacion": "La compresión puede ser con pérdida, cuando elimina información para reducir más el archivo, o sin pérdida, cuando permite reconstruir los datos originales. El resultado depende del formato y del método de compresión utilizado."
+      "explicacion": "La compresión sin pérdida permite recuperar todos los datos de la imagen, como ocurre con PNG. La compresión con pérdida descarta parte de la información para ahorrar espacio, como hace el JPEG habitual. Descomprimir un JPEG no recupera los detalles que se eliminaron."
     },
     {
       "numeroOriginal": 3,
@@ -89,7 +89,7 @@
         "D. 32 bits."
       ],
       "respuesta_correcta": "B. 16 bits.",
-      "explicacion": "Con n bits pueden representarse 2ⁿ valores diferentes. Como 2¹⁶ equivale a 65 536, una profundidad de 16 bits permite representar esa cantidad de valores de color."
+      "explicacion": "Con n bits se pueden representar 2ⁿ valores. Por eso 16 bits permiten 65.536 combinaciones de color. Por ejemplo, RGB565 usa 5 bits para rojo, 6 para verde y 5 para azul. La profundidad de color y las dimensiones en píxeles son conceptos distintos."
     },
     {
       "numeroOriginal": 5,
@@ -102,7 +102,7 @@
         "D. Las ppp divididas por el tamaño de la imagen."
       ],
       "respuesta_correcta": "A. Las ppp.",
-      "explicacion": "Las ppp indican cuántos píxeles contiene una imagen por cada pulgada de longitud. Cuanto mayor es esta densidad, más detalle puede representar la imagen en el mismo tamaño físico."
+      "explicacion": "Los píxeles por pulgada indican cuántos píxeles se colocan en una pulgada física. Una imagen de 1200 píxeles de ancho ocupa 4 pulgadas a 300 ppp o 8 pulgadas a 150 ppp. El número de píxeles del archivo sigue siendo el mismo."
     },
     {
       "numeroOriginal": 6,

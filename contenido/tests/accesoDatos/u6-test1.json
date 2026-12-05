@@ -75,7 +75,7 @@
         "D. Es una etiqueta de XML."
       ],
       "respuesta_correcta": "B. Es la representación de un documento XML en forma arbórea.",
-      "explicacion": "El DOM representa la estructura lógica de un documento XML como una jerarquía de nodos. Esta organización permite recorrer el árbol y consultar, añadir, modificar o eliminar elementos, atributos y contenido."
+      "explicacion": "DOM convierte un documento XML en un árbol navegable. En <libro><titulo>Álgebra</titulo></libro>, libro es el elemento padre de titulo. La aplicación puede localizar el nodo titulo, leer su contenido o modificarlo sin tener que buscar la etiqueta como texto."
     },
     {
       "numeroOriginal": 2,
@@ -88,7 +88,7 @@
         "D. No se puede validar un documento."
       ],
       "respuesta_correcta": "C. Por esquemas XML",
-      "explicacion": "Un esquema XML define qué elementos y atributos se permiten, su orden, sus tipos y otras restricciones. Validar consiste en comprobar que el documento cumple esas reglas, además de estar bien formado."
+      "explicacion": "Un esquema XML define qué elementos se permiten y qué reglas deben cumplir. Por ejemplo, puede exigir un precio decimal dentro de producto. Un documento con las etiquetas bien cerradas pero con «gratis» en ese campo está bien formado y puede ser inválido respecto al esquema."
     },
     {
       "numeroOriginal": 3,
@@ -101,7 +101,7 @@
         "D. Selecciona el nodo raíz."
       ],
       "respuesta_correcta": "B. Selecciona los nodos hijos “Empleados” del nodo padre “Departamento”.",
-      "explicacion": "La barra inicial indica una ruta absoluta desde la raíz del documento. Primero se selecciona el elemento Departamento y después sus elementos hijo Empleados, por lo que la expresión apunta a esos nodos dentro de Departamento."
+      "explicacion": "La primera barra hace que XPath empiece en la raíz del documento. /Departamento/Empleados selecciona los elementos Empleados que sean hijos directos del elemento raíz Departamento. Si Empleados está dentro de un nivel intermedio, esa ruta no lo selecciona."
     },
     {
       "numeroOriginal": 4,
@@ -114,7 +114,7 @@
         "D. Ninguna de las respuestas anteriores es correcta."
       ],
       "respuesta_correcta": "A. Nodos representando un sistema jerárquico.",
-      "explicacion": "Un documento XML organiza sus elementos mediante relaciones de padre e hijo. El elemento raíz contiene ramas formadas por otros elementos, texto, atributos y nodos adicionales, creando una estructura jerárquica."
+      "explicacion": "Los elementos de un XML forman una jerarquía. En <pedido><cliente>Ana</cliente></pedido>, pedido es el elemento raíz y cliente es su hijo. «Ana» es el contenido de cliente. Los atributos aportan información al elemento al que están asociados."
     },
     {
       "numeroOriginal": 5,
@@ -127,7 +127,7 @@
         "D. Obtiene los atributos de los nodos hijos."
       ],
       "respuesta_correcta": "A. Obtiene una lista de nodos hijos.",
-      "explicacion": "getChildNodes() devuelve un NodeList con todos los hijos directos del nodo. Si el nodo no tiene hijos, devuelve una lista vacía; no devuelve el padre, el valor ni los atributos."
+      "explicacion": "getChildNodes() devuelve una lista de los hijos directos de un nodo DOM. Por ejemplo, sobre <lista><item>A</item></lista> devuelve el elemento item. La lista también puede incluir nodos de texto si el documento conserva saltos o espacios entre las etiquetas."
     },
     {
       "numeroOriginal": 6,
@@ -140,7 +140,7 @@
         "D. JAXB"
       ],
       "respuesta_correcta": "A. DOM",
-      "explicacion": "DOM carga y representa el documento mediante un árbol de nodos que puede recorrerse y modificarse. SAX procesa eventos durante una lectura secuencial, XPath selecciona partes del árbol y JAXB enlaza XML con objetos Java."
+      "explicacion": "DOM construye un árbol en memoria para que puedas ir de un nodo a otro y modificarlo. SAX avisa mediante eventos al leer el documento de principio a fin. Si quieres recorrer y editar varios apartados de un XML pequeño, tener el árbol disponible facilita el trabajo."
     },
     {
       "numeroOriginal": 7,
@@ -153,7 +153,7 @@
         "D. Ninguna de las respuestas anteriores es correcta."
       ],
       "respuesta_correcta": "C. Un lenguaje de marcas.",
-      "explicacion": "XML es un lenguaje de marcas extensible utilizado para estructurar e intercambiar información. Permite definir etiquetas que describen el significado y la organización de los datos, pero no es un lenguaje de programación."
+      "explicacion": "XML es un lenguaje de marcas extensible para estructurar información. Por ejemplo, <pedido id=\"7\"><total>12</total></pedido> describe un pedido y su total mediante etiquetas y atributos. Esos datos pueden intercambiarse entre sistemas que entiendan la estructura."
     },
     {
       "numeroOriginal": 8,
@@ -166,7 +166,7 @@
         "D. Ninguna de las respuestas anteriores es correcta."
       ],
       "respuesta_correcta": "A. Un lenguaje de consulta y navegación para XML",
-      "explicacion": "XPath es un lenguaje de expresiones para localizar y seleccionar partes de un documento XML. Permite navegar por relaciones como padre, hijo o descendiente y aplicar condiciones sobre nodos y valores."
+      "explicacion": "XPath selecciona partes de un documento estructurado como árbol. Por ejemplo, /catalogo/libro[@id='2'] busca el libro con id 2 que cuelga del catálogo. La ruta indica por dónde navegar y el filtro entre corchetes limita los nodos devueltos."
     },
     {
       "numeroOriginal": 9,
@@ -179,7 +179,7 @@
         "D. Generar clases a partir de un schema XML"
       ],
       "respuesta_correcta": "D. Generar clases a partir de un schema XML",
-      "explicacion": "El compilador de binding de JAXB recibe un esquema XML y genera las clases Java correspondientes. Esas clases permiten convertir datos XML en objetos Java y volver a producir XML siguiendo la estructura definida por el esquema."
+      "explicacion": "El compilador de JAXB puede partir de un esquema XSD y generar clases Java con la estructura correspondiente. Por ejemplo, un tipo Pedido del esquema puede convertirse en una clase Pedido. Después JAXB permite leer un XML como objetos y generar XML a partir de ellos."
     },
     {
       "numeroOriginal": 10,
@@ -192,7 +192,7 @@
         "D. Generar clases en java a partir de un documento XML."
       ],
       "respuesta_correcta": "C. Es una plantilla para crear documento XML, HTML, CSV, ...",
-      "explicacion": "Una hoja de estilo XSLT contiene reglas y plantillas que transforman un árbol XML en otro resultado. Puede generar XML, HTML o texto; una salida textual puede utilizarse para producir formatos como CSV."
+      "explicacion": "Una hoja XSLT define reglas para producir una salida a partir de XML. Por ejemplo, puede recorrer los elementos libro y crear una tabla HTML con sus títulos. También puede emitir otro documento XML o texto con los campos separados por comas para generar CSV."
     }
   ]
 }

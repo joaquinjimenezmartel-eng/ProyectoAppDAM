@@ -90,7 +90,7 @@
         "D. Gráficas circulares."
       ],
       "respuesta_correcta": "C. Gráficas de líneas.",
-      "explicacion": "Una gráfica de líneas representa puntos mediante coordenadas en los ejes X e Y y los conecta para mostrar su evolución o tendencia. El eje X suele expresar una secuencia, como el tiempo, y el eje Y la magnitud que se está comparando."
+      "explicacion": "Una gráfica de líneas coloca series de pares de valores en los ejes X e Y y une los puntos. Por ejemplo, puede mostrar los meses en X y las ventas en Y para visualizar su evolución. Otros gráficos también usan ejes; aquí importa cómo se representa una tendencia."
     },
     {
       "numeroOriginal": 4,
@@ -116,7 +116,7 @@
         "D. SEARCH."
       ],
       "respuesta_correcta": "B. SELECT.",
-      "explicacion": "En una consulta básica, SELECT indica qué datos se desean obtener. FROM señala su origen y WHERE aplica condiciones para filtrar filas. SEARCH no es la sentencia utilizada para iniciar una consulta de selección en SQL."
+      "explicacion": "SELECT introduce los datos que quieres recuperar. Por ejemplo, SELECT nombre FROM clientes WHERE activo = TRUE solicita los nombres de los clientes activos. FROM indica de dónde salen los datos y WHERE decide qué filas se incluyen."
     },
     {
       "numeroOriginal": 6,
@@ -129,7 +129,7 @@
         "D. No incrustados."
       ],
       "respuesta_correcta": "C. Incrustados.",
-      "explicacion": "Un informe incrustado está integrado en la aplicación que lo genera o presenta. La persona puede consultarlo dentro del propio flujo del programa, sin tratarlo como una herramienta independiente separada de la interfaz principal."
+      "explicacion": "Un informe incrustado se consulta dentro de la aplicación que lo integra. Por ejemplo, una tienda puede abrir desde su panel un informe de ventas del último mes sin que la persona cambie de herramienta. El informe forma parte del flujo de trabajo de la propia aplicación."
     },
     {
       "numeroOriginal": 7,

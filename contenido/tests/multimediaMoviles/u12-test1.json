@@ -90,7 +90,7 @@
         "D. El eje Z"
       ],
       "respuesta_correcta": "D. El eje Z",
-      "explicacion": "Una escena 2D utiliza los ejes X e Y para representar anchura y altura. Una escena 3D añade el eje Z, que representa la profundidad y permite mover objetos hacia delante o hacia atrás respecto a la cámara."
+      "explicacion": "En dos dimensiones, X e Y permiten mover un objeto horizontal o verticalmente. En tres dimensiones, Z añade una dirección de profundidad. Por ejemplo, un objeto puede acercarse a la cámara sin desplazarse hacia un borde de la pantalla."
     },
     {
       "numeroOriginal": 4,
@@ -142,7 +142,7 @@
         "D. GL_PRINT_STRIP"
       ],
       "respuesta_correcta": "A. GL_LINE_LOOP",
-      "explicacion": "GL_LINE_LOOP interpreta los vértices como una línea continua y añade un último segmento que conecta el vértice final con el primero. Las otras constantes mostradas no son modos de trazado válidos de OpenGL."
+      "explicacion": "GL_LINE_LOOP dibuja segmentos entre vértices consecutivos y cierra la figura uniendo el último con el primero. Con cuatro vértices colocados en los vértices de un rectángulo, dibuja el contorno completo. GL_LINE_STRIP dejaría sin añadir el segmento de cierre."
     },
     {
       "numeroOriginal": 8,

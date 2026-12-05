@@ -124,7 +124,7 @@
         "D. La variante HTTPS encripta la información para que esta no sea interceptada."
       ],
       "respuesta_correcta": "D. La variante HTTPS encripta la información para que esta no sea interceptada.",
-      "explicacion": "HTTPS protege la comunicación HTTP mediante TLS. La información viaja cifrada entre el cliente y el servidor, lo que dificulta que un tercero pueda leerla o modificarla durante el transporte."
+      "explicacion": "HTTPS protege los datos de HTTP durante el tránsito mediante TLS. Por ejemplo, un intermediario de red no debería poder leer el contenido enviado en una conexión correctamente establecida. Además del cifrado, TLS comprueba la integridad y normalmente autentica al servidor."
     },
     {
       "numeroOriginal": 6,

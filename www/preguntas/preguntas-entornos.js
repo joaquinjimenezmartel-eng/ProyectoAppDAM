@@ -53,7 +53,7 @@ const preguntasEntornos = [
     "JDK"
   ],
   correcta: 0,
-  explicacion: "`javac` es el compilador incluido en el JDK. Traduce los archivos fuente `.java` a archivos `.class` con *bytecode*, que después ejecuta la máquina virtual de Java. No debe confundirse con el comando `java`, que inicia la JVM para ejecutar una clase ya compilada."},
+  explicacion: "javac compila el código fuente Java y produce archivos .class con bytecode. Por ejemplo, javac Saludo.java puede generar Saludo.class. El comando java ejecuta la clase mediante la máquina virtual. Las versiones modernas también permiten lanzar directamente determinados archivos fuente."},
 
 { id: 6,
   pregunta: "El diagrama de casos de uso permite:",
@@ -75,7 +75,7 @@ const preguntasEntornos = [
     "El privado"
   ],
   correcta: 3,
-  explicacion: "En un diagrama de clases UML, el signo `-` indica visibilidad privada. El atributo u operación solo es accesible desde la propia clase, lo que ayuda a encapsular su estado y controlar cómo se modifica. Como referencia, `+` significa público y `#` protegido."},
+  explicacion: "En UML, el signo menos indica visibilidad privada. Por ejemplo, «−saldo» señala que el atributo se maneja dentro de la clase Cuenta; su interfaz pública puede exponer «+depositar». El signo más indica visibilidad pública y el signo almohadilla, protegida."},
 
 { id: 8,
   pregunta: "El proceso de reestructuración interna del código, generalmente para optimizar el comportamiento del código sin modificarlo, se llama:",
@@ -108,7 +108,7 @@ const preguntasEntornos = [
     "Las dos primeras son correctas"
   ],
   correcta: 0,
-  explicacion: "`int` es un tipo de dato destinado a números enteros, sin parte decimal. En Java ocupa 32 bits y representa valores positivos, negativos y cero dentro de un rango definido. Para cantidades con fracción se utilizan tipos como `float` o `double`; por eso `int` no almacena valores como `3,5`."},
+  explicacion: "int representa enteros. Por ejemplo, sirve para contar 12 mensajes o guardar una variación de −3 unidades. En Java es un tipo de 32 bits con signo y no conserva fracciones. Para una medida con decimales puede usarse double, según la precisión requerida."},
 
 { id: 11,
   pregunta: "En el lenguaje UML, los atributos de una clase se representan en:",
@@ -185,7 +185,7 @@ const preguntasEntornos = [
     "Eliminar un programa"
   ],
   correcta: 0,
-  explicacion: "Como usar un colador gigante en la leche del desayuno para quitarle todos los grumos malos. La depuración, o proceso de 'debugging', es la fase del desarrollo dedicada exclusivamente a aislar, trazar paso a paso y resolver bugs (errores de lógica, fallos en tiempo de ejecución o defectos de sintaxis no capturados por el compilador) para restablecer la correcta ejecución del algoritmo."},
+  explicacion: "Depurar consiste en reproducir un fallo, localizar su causa y comprobar la corrección. Por ejemplo, si un total sale mal, puedes poner un punto de interrupción en el cálculo y revisar los valores en cada paso. Las pruebas detectan el fallo y después ayudan a verificar que la corrección funciona."},
 
 { id: 18,
   pregunta: "La fase en la que se definen los procesos específicos que van a seguir cada una de las fases de ejecución de la aplicación es:",
@@ -218,7 +218,7 @@ const preguntasEntornos = [
     "Círculo vacío"
   ],
   correcta: 1,
-  explicacion: "La agregación UML representa una relación todo-parte débil mediante un rombo vacío situado en el extremo del todo. Las partes pueden existir independientemente del objeto agregado. La composición utiliza un rombo relleno y expresa una dependencia de ciclo de vida más fuerte entre el todo y sus partes."},
+  explicacion: "En una agregación UML, el rombo vacío se dibuja junto al todo. Por ejemplo, un equipo puede tener integrantes que también pueden existir fuera de él. El rombo relleno corresponde a la composición y expresa una dependencia más fuerte de las partes respecto al todo."},
 
 { id: 21,
   pregunta: "La UML es:",
@@ -361,7 +361,7 @@ const preguntasEntornos = [
     "Centralizados o distribuidos"
   ],
   correcta: 3,
-  explicacion: "Los sistemas de control de versiones se clasifican en centralizados y distribuidos. En un sistema centralizado, como SVN, existe un repositorio principal compartido. En uno distribuido, como Git, cada desarrollador puede disponer de una copia completa del repositorio y de su historial."},
+  explicacion: "En un sistema centralizado como SVN, el historial compartido se guarda en el servidor central. En uno distribuido como Git, una copia completa contiene el historial y permite registrar commits localmente. Por ejemplo, puedes hacer un commit sin red y enviarlo después al remoto."},
 
 { id: 34,
   pregunta: "Los tipos de diagramas que pueden desarrollarse por UML se dividen en:",
@@ -502,7 +502,7 @@ const preguntasEntornos = [
     "Software desarrollado."
   ],
   correcta: 2,
-  explicacion: "El software específico o a medida se diseña a partir de los requisitos particulares de una organización o usuario. Puede adaptarse estrechamente a sus procesos, pero suele exigir más análisis, coste y mantenimiento que un producto estándar destinado a muchos clientes."
+  explicacion: "El software específico se diseña para requisitos de un cliente. Por ejemplo, una clínica puede necesitar una agenda conectada a sus sistemas de citas. Un programa estándar puede cubrir funciones comunes; el software a medida permite adaptar procesos concretos y exige mantener esa adaptación."
 },
 
 {
@@ -580,7 +580,7 @@ const preguntasEntornos = [
     "Ninguna de las anteriores es correcta"
   ],
   correcta: 0,
-  explicacion: "Un módulo puede desactivarse para impedir que se cargue conservando sus archivos y, normalmente, su configuración; también puede desinstalarse para retirar sus componentes del sistema. La desactivación facilita volver a habilitarlo, mientras que la desinstalación es apropiada cuando ya no se necesita."
+  explicacion: "Desactivar un módulo evita que se cargue y suele conservar su instalación. Desinstalarlo retira los componentes instalados según la plataforma. Por ejemplo, puedes desactivar temporalmente una extensión para diagnosticar un fallo y volver a activarla después."
 },
 
 {
@@ -918,7 +918,7 @@ const preguntasEntornos = [
     "Soluciones prefabricadas para problemas comunes."
   ],
   correcta: 3,
-  explicacion: "Un patrón de diseño describe una solución general y reutilizable para un problema de diseño que aparece con frecuencia. No es código terminado para copiar sin cambios: define participantes, relaciones y consecuencias que deben adaptarse al contexto. *Observer* y *Factory Method* son ejemplos conocidos."
+  explicacion: "Un patrón de diseño describe una solución adaptable a un problema que se repite. Por ejemplo, Observer permite avisar a varias vistas cuando cambian unos datos sin que el objeto observado tenga que conocer cada vista concreta. El patrón guía el diseño, no entrega una implementación cerrada."
 },
 
 {
@@ -931,7 +931,7 @@ const preguntasEntornos = [
     "Centralizados o distribuidos."
   ],
   correcta: 3,
-  explicacion: "Un sistema de control de versiones centralizado mantiene un repositorio principal al que acceden los miembros del equipo. Un sistema distribuido permite que cada persona trabaje con una copia completa del repositorio y su historial. SVN y Git son ejemplos habituales de ambos modelos, respectivamente."
+  explicacion: "Con un sistema centralizado como SVN se consulta y registra el historial compartido en un servidor. Con uno distribuido como Git, una copia completa permite consultar el historial o hacer un commit local incluso sin red. El remoto sirve para compartir los cambios con el equipo."
 },
 
 {
@@ -970,7 +970,7 @@ const preguntasEntornos = [
     "A y B don correctas."
   ],
   correcta: 2,
-  explicacion: "Un diagrama de casos de uso representa qué servicios ofrece un sistema y qué actores externos participan en ellos. Muestra el límite del sistema, los actores y sus relaciones con los casos de uso, pero no describe el orden temporal de los mensajes ni la implementación interna de cada función."
+  explicacion: "Un diagrama de casos de uso muestra qué objetivos pueden alcanzar los actores con un sistema. Por ejemplo, un cliente puede «Consultar pedidos» en una tienda. Los actores y sus objetivos aparecen en el diagrama, mientras que el orden de los mensajes se estudia en un diagrama de secuencia."
 },
 
 {
@@ -1243,7 +1243,7 @@ const preguntasEntornos = [
     "Todas las anteriores son correctas."
   ],
   correcta: 3,
-  explicacion: "En un diagrama de secuencia UML, una línea de vida representa la participación de un actor u objeto a lo largo de una interacción. El tiempo avanza de arriba hacia abajo y los mensajes se dibujan entre líneas de vida. Cada una ocupa una columna distinta, por lo que también se representan en paralelo."
+  explicacion: "Cada línea de vida representa un participante en una interacción UML. Por ejemplo, en una compra pueden aparecer Cliente, Aplicación y Servicio de pagos en tres columnas. Los mensajes se dibujan entre sus líneas y se leen de arriba abajo para seguir la secuencia."
 },
 
 {

@@ -109,7 +109,7 @@
         "D. CHM"
       ],
       "respuesta_correcta": "A. IPJ",
-      "explicacion": "HLP y CHM se asocian a sistemas de ayuda de Windows, mientras que IPF es un formato fuente utilizado para crear ayuda en línea. IPJ no corresponde a uno de los formatos de fichero de ayuda considerados en esta clasificación."
+      "explicacion": "HLP y CHM se han usado como formatos de ayuda de Windows, e IPF está asociado a un sistema de producción de ayuda de IBM. IPJ es una extensión que usa Autodesk Inventor para guardar datos de proyecto, como las rutas a sus archivos."
     },
     {
       "numeroOriginal": 3,
@@ -200,7 +200,7 @@
         "D. Todas las anteriores son correctas."
       ],
       "respuesta_correcta": "D. Todas las anteriores son correctas.",
-      "explicacion": "Una documentación mantenida al día facilita que nuevas personas comprendan el proyecto, conserva decisiones y aprendizajes para no repetir errores y deja trazabilidad sobre los cambios. Por tanto, cumple las tres funciones descritas."
+      "explicacion": "La documentación ayuda al equipo en tres momentos. Una guía de instalación facilita incorporar a alguien nuevo, un registro de decisiones evita repetir pruebas que ya fallaron y un historial de versiones permite saber qué cambió y quién lo modificó."
     },
     {
       "numeroOriginal": 10,
